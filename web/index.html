@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PharmaBot - RAG pharmacy assistant</title>
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%232fd4a7'/><text x='32' y='45' font-size='36' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='%2304121a'>Rx</text></svg>">
+</head>
+<body>
+<div class="hero shell">
+
+  <header>
+    <div class="bar">
+      <div class="brand">
+        <div class="rx">Rx</div>
+        <div><b>PharmaBot</b><span>Retrieval-augmented medicine assistant</span></div>
+      </div>
+      <span class="pill"><i class="dot"></i> <span id="status">Loading engine</span></span>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <span class="pill" style="background:rgba(54,182,255,.08);border-color:rgba(54,182,255,.3);color:#8fcdff">
+        Single curated dataset &middot; Hybrid RAG &middot; Every answer cited
+      </span>
+      <h1>Ask anything about a medicine.<br><em>Get a cited answer, not a guess.</em></h1>
+      <p class="lede">
+        PharmaBot answers from one curated pharmacy dataset and shows the exact section behind
+        every sentence. It recognises generic names, Indian brand names, misspellings and
+        Hinglish, checks drug interactions against a structured table, and refuses to answer
+        when the dataset cannot support it.
+      </p>
+
+      <div class="cta">
+        <a class="btn btn-main" href="chat.html">Open PharmaBot &nbsp;&rarr;</a>
+        <a class="btn btn-ghost" href="chat.html#explorer">Browse the dataset</a>
+      </div>
+
+      <div class="statgrid" id="stats">
+        <div class="stat"><b id="s-med">&mdash;</b><span>Medicines</span></div>
+        <div class="stat"><b id="s-chunk">&mdash;</b><span>Retrievable chunks</span></div>
+        <div class="stat"><b id="s-cond">&mdash;</b><span>Conditions indexed</span></div>
+        <div class="stat"><b id="s-int">&mdash;</b><span>Interaction pairs</span></div>
+      </div>
+
+      <ul class="feat">
+        <li><i class="tick">&#10003;</i><span><b>Hybrid retrieval.</b> BM25 for precision, character n-grams for typos, reciprocal rank fusion to combine them, plus metadata boosts from an intent router.</span></li>
+        <li><i class="tick">&#10003;</i><span><b>No hallucination path.</b> The default answer composer only quotes the dataset, so a drug fact cannot be invented. An LLM can be switched on to polish wording, under the same gates.</span></li>
+        <li><i class="tick">&#10003;</i><span><b>Refuses safely.</b> Personal dosing advice, red-flag emergencies and self-harm questions are blocked before retrieval even runs.</span></li>
+        <li><i class="tick">&#10003;</i><span><b>Runs anywhere.</b> No internet, no API key, no model download, no pip install required.</span></li>
+      </ul>
+    </section>
+
+    <section class="preview">
+      <div class="scrn">
+        <div class="tb"><i></i><i></i><i></i><em>pharmabot &mdash; chat</em></div>
+        <div class="body">
+          <div class="bub u">can i take ibuprofen with ramipril?</div>
+          <div class="bub b">
+            <b>Interaction check: Ibuprofen + Ramipril</b><br><br>
+            <span class="sev major">MAJOR</span> Reduced antihypertensive effect and a
+            substantially higher risk of acute kidney injury.<br><br>
+            The dataset lists a major interaction here. This combination needs a prescriber's
+            judgement, not a self-decision.
+            <div class="srcmini"><b>Ibuprofen &middot; Drug interactions</b><b>Ramipril &middot; Warnings</b></div>
+          </div>
+          <div class="bub u">dolo 650 kis kaam aati hai</div>
+          <div class="bub b">
+            <b>Paracetamol (Acetaminophen)</b> is an analgesic and antipyretic. It is used for
+            fever, headache, body ache and mild to moderate pain <span class="cite">1</span>.
+            Common Indian brands include Dolo 650, Crocin and Calpol.
+          </div>
+          <div class="bub u">how much should I take for my fever?</div>
+          <div class="bub b" style="border-color:rgba(255,179,60,.4);background:rgba(255,179,60,.07)">
+            I can't give personal medical advice. I can tell you what the label says &mdash; try
+            &ldquo;what is the usual adult dose of paracetamol?&rdquo;
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Educational reference only &middot; not medical advice &middot; always confirm against the current product label</span>
+    <span id="engine" class="mono">&mdash;</span>
+  </footer>
+</div>
+
+<script>
+fetch('api/stats').then(r=>r.json()).then(s=>{
+  const f=n=>n.toLocaleString();
+  document.getElementById('s-med').textContent=f(s.medicines);
+  document.getElementById('s-chunk').textContent=f(s.chunks);
+  document.getElementById('s-cond').textContent=f(s.conditions);
+  document.getElementById('s-int').textContent=f(s.interaction_pairs);
+  document.getElementById('status').textContent='Engine ready';
+  document.getElementById('engine').textContent=
+    'v'+s.version+' | rankers: '+s.rankers.join(' + ')+' | llm: '+s.llm;
+}).catch(()=>{document.getElementById('status').textContent='Engine offline';});
+</script>
+</body>
+</html>

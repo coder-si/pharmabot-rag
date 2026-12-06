@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PharmaBot</title>
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%232fd4a7'/><text x='32' y='45' font-size='36' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='%2304121a'>Rx</text></svg>">
+</head>
+<body>
+<div class="app">
+
+  <div class="top">
+    <a class="brand" href="index.html" style="gap:10px">
+      <div class="rx" style="width:32px;height:32px;font-size:14px">Rx</div>
+      <div><b style="font-size:16px">PharmaBot</b></div>
+    </a>
+    <nav class="tabs">
+      <button class="tab on" data-view="chat">Chat</button>
+      <button class="tab" data-view="interact">Interaction checker</button>
+      <button class="tab" data-view="explorer">Dataset</button>
+      <button class="tab" data-view="metrics">Accuracy</button>
+    </nav>
+    <div class="topright">
+      <span class="chip" id="chip-rank">&mdash;</span>
+      <span class="chip" id="chip-llm">&mdash;</span>
+      <button class="tab" id="clear" title="Clear the conversation">Clear</button>
+    </div>
+  </div>
+
+  <!-- ================= CHAT ================= -->
+  <div class="main" id="view-chat">
+    <div class="pane" id="pane">
+      <div class="empty" id="empty">
+        <div class="rx" style="margin:0 auto;width:52px;height:52px;font-size:23px">Rx</div>
+        <h2>What would you like to know?</h2>
+        <p>Ask about any of the <b id="n-med">&mdash;</b> medicines in the dataset: uses, how it
+           works, label doses, side effects, warnings, contraindications, interactions, pregnancy
+           and breastfeeding, kidney and liver adjustment, storage, overdose or price.</p>
+
+        <div class="grp">
+          <h4>Try a question</h4>
+          <div class="chips" id="examples"></div>
+        </div>
+        <div class="grp">
+          <h4>It also handles</h4>
+          <div class="chips" id="examples2"></div>
+        </div>
+      </div>
+      <div class="thread" id="thread"></div>
+
+      <div class="composer">
+        <div class="cbox">
+          <textarea id="q" rows="1" placeholder="Ask about a medicine, a condition, or two medicines together..."></textarea>
+          <button class="send" id="send" title="Send">&#10148;</button>
+        </div>
+        <div class="hint">PharmaBot answers only from its dataset and cites every section.
+          It will not tell you what you personally should take. Not medical advice.</div>
+      </div>
+    </div>
+
+    <aside class="side" id="side">
+      <div class="sblock">
+        <h4 class="sh">Pipeline for this answer</h4>
+        <div class="flow" id="flow"><div class="step skip"><i class="ix">1</i><span>Ask a question to see the pipeline run.</span></div></div>
+      </div>
+      <div class="sblock" id="blk-detect" style="display:none">
+        <h4 class="sh">What the router detected</h4>
+        <div class="detect" id="detect"></div>
+      </div>
+      <div class="sblock" id="blk-conf" style="display:none">
+        <h4 class="sh">Confidence</h4>
+        <div class="gauge"><i id="confbar"></i></div>
+        <div class="kv"><span id="conflabel">&mdash;</span><b id="confval">&mdash;</b></div>
+      </div>
+      <div class="sblock" id="blk-rank" style="display:none">
+        <h4 class="sh">Top hit per ranker</h4>
+        <div id="rankers"></div>
+      </div>
+      <div class="sblock">
+        <h4 class="sh">Dataset</h4>
+        <div id="sidestats"></div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ============ INTERACTION CHECKER ============ -->
+  <div class="main wide hidden" id="view-interact">
+    <div class="pane">
+      <div class="toolbar">
+        <input class="inp" id="ix-input" placeholder="Type medicines separated by commas - e.g. warfarin, clarithromycin, ibuprofen">
+        <button class="btn btn-main" id="ix-go" style="padding:11px 22px;font-size:14px">Check</button>
+      </div>
+      <div class="chips" style="max-width:1100px;margin:0 auto 18px" id="ix-examples"></div>
+      <div class="ixgrid" id="ix-out"></div>
+      <div class="foot">The checker compares every pair against the dataset's structured
+        interaction table. An empty result means the dataset lists no interaction for that pair,
+        which is not the same as proving the combination is safe.</div>
+    </div>
+  </div>
+
+  <!-- ============ DATASET EXPLORER ============ -->
+  <div class="main wide hidden" id="view-explorer">
+    <div class="pane">
+      <div class="toolbar">
+        <input class="inp" id="ex-q" placeholder="Search medicines, brands or conditions...">
+        <select class="sel" id="ex-mode">
+          <option value="drugs">Medicines</option>
+          <option value="conditions">Conditions</option>
+        </select>
+        <span class="chip" id="ex-count">&mdash;</span>
+      </div>
+      <div class="tblwrap"><div style="max-height:calc(100vh - 190px);overflow:auto">
+        <table class="dt" id="ex-table"></table>
+      </div></div>
+      <div class="foot" id="ex-prov"></div>
+    </div>
+  </div>
+
+  <!-- ============ ACCURACY ============ -->
+  <div class="main wide hidden" id="view-metrics">
+    <div class="pane">
+      <div class="metrics" id="m-grid"></div>
+      <h4 class="sh" style="max-width:1100px;margin:6px auto 10px">Dataset build report</h4>
+      <pre class="rep" id="m-report">Run python scripts/build_dataset.py to generate the report.</pre>
+      <h4 class="sh" style="max-width:1100px;margin:22px auto 10px">Evaluation</h4>
+      <pre class="rep" id="m-eval">Run python eval/run_eval.py to generate measured accuracy figures.</pre>
+    </div>
+  </div>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>

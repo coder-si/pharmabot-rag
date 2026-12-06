@@ -1,0 +1,5280 @@
+[
+ {
+  "drug": "Paracetamol (Acetaminophen)",
+  "drug_slug": "paracetamol",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "Regular high-dose paracetamol (more than 2 g/day for several days) can raise INR and bleeding risk; occasional single doses are considered safe"
+ },
+ {
+  "drug": "Paracetamol (Acetaminophen)",
+  "drug_slug": "paracetamol",
+  "interacts_with": "Alcohol",
+  "severity": "major",
+  "effect": "Chronic alcohol use induces CYP2E1 and depletes glutathione, greatly increasing the risk of liver injury even at near-normal doses"
+ },
+ {
+  "drug": "Paracetamol (Acetaminophen)",
+  "drug_slug": "paracetamol",
+  "interacts_with": "Isoniazid",
+  "severity": "moderate",
+  "effect": "Increases formation of the toxic NAPQI metabolite, raising hepatotoxicity risk"
+ },
+ {
+  "drug": "Paracetamol (Acetaminophen)",
+  "drug_slug": "paracetamol",
+  "interacts_with": "Carbamazepine",
+  "severity": "moderate",
+  "effect": "Enzyme induction increases toxic metabolite formation"
+ },
+ {
+  "drug": "Paracetamol (Acetaminophen)",
+  "drug_slug": "paracetamol",
+  "interacts_with": "Phenytoin",
+  "severity": "moderate",
+  "effect": "Enzyme induction increases toxic metabolite formation and reduces analgesic effect"
+ },
+ {
+  "drug": "Paracetamol (Acetaminophen)",
+  "drug_slug": "paracetamol",
+  "interacts_with": "Rifampicin",
+  "severity": "moderate",
+  "effect": "Enzyme induction increases hepatotoxicity risk"
+ },
+ {
+  "drug": "Paracetamol (Acetaminophen)",
+  "drug_slug": "paracetamol",
+  "interacts_with": "Metoclopramide",
+  "severity": "minor",
+  "effect": "Speeds gastric emptying and paracetamol absorption (used deliberately in migraine)"
+ },
+ {
+  "drug": "Ibuprofen",
+  "drug_slug": "ibuprofen",
+  "interacts_with": "Aspirin (low dose)",
+  "severity": "major",
+  "effect": "Ibuprofen can blunt the cardioprotective antiplatelet effect of aspirin and adds gastrointestinal bleeding risk; separate dosing or choose another analgesic"
+ },
+ {
+  "drug": "Ibuprofen",
+  "drug_slug": "ibuprofen",
+  "interacts_with": "Warfarin",
+  "severity": "major",
+  "effect": "Markedly increased bleeding risk through platelet inhibition and gastric irritation"
+ },
+ {
+  "drug": "Ibuprofen",
+  "drug_slug": "ibuprofen",
+  "interacts_with": "ACE inhibitors and ARBs",
+  "severity": "major",
+  "effect": "Reduced antihypertensive effect and a substantially higher risk of acute kidney injury"
+ },
+ {
+  "drug": "Ibuprofen",
+  "drug_slug": "ibuprofen",
+  "interacts_with": "Diuretics",
+  "severity": "major",
+  "effect": "Reduced diuretic effect; with an ACE inhibitor or ARB this forms the triple whammy for kidney injury"
+ },
+ {
+  "drug": "Ibuprofen",
+  "drug_slug": "ibuprofen",
+  "interacts_with": "Lithium",
+  "severity": "major",
+  "effect": "Reduced renal lithium clearance leading to lithium toxicity"
+ },
+ {
+  "drug": "Ibuprofen",
+  "drug_slug": "ibuprofen",
+  "interacts_with": "Methotrexate",
+  "severity": "major",
+  "effect": "Reduced renal clearance of methotrexate, increasing its toxicity, especially at high doses"
+ },
+ {
+  "drug": "Ibuprofen",
+  "drug_slug": "ibuprofen",
+  "interacts_with": "Corticosteroids",
+  "severity": "major",
+  "effect": "Several-fold increase in the risk of peptic ulcer and gastrointestinal bleeding"
+ },
+ {
+  "drug": "Ibuprofen",
+  "drug_slug": "ibuprofen",
+  "interacts_with": "SSRIs such as sertraline",
+  "severity": "moderate",
+  "effect": "Additive impairment of platelet function, increasing gastrointestinal bleeding risk"
+ },
+ {
+  "drug": "Ibuprofen",
+  "drug_slug": "ibuprofen",
+  "interacts_with": "Ciclosporin and tacrolimus",
+  "severity": "major",
+  "effect": "Additive nephrotoxicity"
+ },
+ {
+  "drug": "Ibuprofen",
+  "drug_slug": "ibuprofen",
+  "interacts_with": "Quinolone antibiotics",
+  "severity": "moderate",
+  "effect": "May lower seizure threshold"
+ },
+ {
+  "drug": "Aspirin (Acetylsalicylic acid)",
+  "drug_slug": "aspirin",
+  "interacts_with": "Warfarin and other anticoagulants",
+  "severity": "major",
+  "effect": "Greatly increased risk of major and intracranial bleeding; only combined when a specialist judges the benefit to outweigh it"
+ },
+ {
+  "drug": "Aspirin (Acetylsalicylic acid)",
+  "drug_slug": "aspirin",
+  "interacts_with": "Clopidogrel, ticagrelor, prasugrel",
+  "severity": "major",
+  "effect": "Dual antiplatelet therapy is often intentional after a stent, but bleeding risk is substantially higher"
+ },
+ {
+  "drug": "Aspirin (Acetylsalicylic acid)",
+  "drug_slug": "aspirin",
+  "interacts_with": "Ibuprofen and other NSAIDs",
+  "severity": "major",
+  "effect": "Added bleeding and ulcer risk; ibuprofen can also blunt aspirin's cardioprotective effect"
+ },
+ {
+  "drug": "Aspirin (Acetylsalicylic acid)",
+  "drug_slug": "aspirin",
+  "interacts_with": "Methotrexate",
+  "severity": "major",
+  "effect": "Reduced renal excretion of methotrexate with increased toxicity"
+ },
+ {
+  "drug": "Aspirin (Acetylsalicylic acid)",
+  "drug_slug": "aspirin",
+  "interacts_with": "ACE inhibitors and diuretics",
+  "severity": "moderate",
+  "effect": "Reduced antihypertensive and diuretic effect; higher risk of renal impairment"
+ },
+ {
+  "drug": "Aspirin (Acetylsalicylic acid)",
+  "drug_slug": "aspirin",
+  "interacts_with": "Oral hypoglycaemics and insulin",
+  "severity": "moderate",
+  "effect": "High-dose salicylates can enhance the glucose-lowering effect"
+ },
+ {
+  "drug": "Aspirin (Acetylsalicylic acid)",
+  "drug_slug": "aspirin",
+  "interacts_with": "Valproate",
+  "severity": "moderate",
+  "effect": "Displacement from protein binding raises free valproate levels"
+ },
+ {
+  "drug": "Aspirin (Acetylsalicylic acid)",
+  "drug_slug": "aspirin",
+  "interacts_with": "Alcohol",
+  "severity": "major",
+  "effect": "Markedly increased gastric bleeding risk"
+ },
+ {
+  "drug": "Aspirin (Acetylsalicylic acid)",
+  "drug_slug": "aspirin",
+  "interacts_with": "Probenecid",
+  "severity": "moderate",
+  "effect": "Salicylates antagonise the uricosuric effect"
+ },
+ {
+  "drug": "Diclofenac",
+  "drug_slug": "diclofenac",
+  "interacts_with": "Warfarin and anticoagulants",
+  "severity": "major",
+  "effect": "Greatly increased bleeding risk"
+ },
+ {
+  "drug": "Diclofenac",
+  "drug_slug": "diclofenac",
+  "interacts_with": "Low-dose aspirin",
+  "severity": "major",
+  "effect": "Added gastrointestinal bleeding risk with no cardiovascular benefit"
+ },
+ {
+  "drug": "Diclofenac",
+  "drug_slug": "diclofenac",
+  "interacts_with": "ACE inhibitors, ARBs and diuretics",
+  "severity": "major",
+  "effect": "Reduced effect and markedly increased risk of acute kidney injury"
+ },
+ {
+  "drug": "Diclofenac",
+  "drug_slug": "diclofenac",
+  "interacts_with": "Lithium",
+  "severity": "major",
+  "effect": "Raised lithium levels and toxicity"
+ },
+ {
+  "drug": "Diclofenac",
+  "drug_slug": "diclofenac",
+  "interacts_with": "Methotrexate",
+  "severity": "major",
+  "effect": "Reduced clearance and increased methotrexate toxicity"
+ },
+ {
+  "drug": "Diclofenac",
+  "drug_slug": "diclofenac",
+  "interacts_with": "Corticosteroids",
+  "severity": "major",
+  "effect": "Much higher ulcer and bleeding risk"
+ },
+ {
+  "drug": "Diclofenac",
+  "drug_slug": "diclofenac",
+  "interacts_with": "Ciclosporin and tacrolimus",
+  "severity": "major",
+  "effect": "Additive nephrotoxicity"
+ },
+ {
+  "drug": "Diclofenac",
+  "drug_slug": "diclofenac",
+  "interacts_with": "Other NSAIDs",
+  "severity": "major",
+  "effect": "No added benefit, additive toxicity; never combine two NSAIDs"
+ },
+ {
+  "drug": "Diclofenac",
+  "drug_slug": "diclofenac",
+  "interacts_with": "SSRIs",
+  "severity": "moderate",
+  "effect": "Additive bleeding risk"
+ },
+ {
+  "drug": "Aceclofenac",
+  "drug_slug": "aceclofenac",
+  "interacts_with": "Warfarin and anticoagulants",
+  "severity": "major",
+  "effect": "Increased bleeding risk"
+ },
+ {
+  "drug": "Aceclofenac",
+  "drug_slug": "aceclofenac",
+  "interacts_with": "ACE inhibitors, ARBs, diuretics",
+  "severity": "major",
+  "effect": "Reduced effect and higher risk of acute kidney injury"
+ },
+ {
+  "drug": "Aceclofenac",
+  "drug_slug": "aceclofenac",
+  "interacts_with": "Methotrexate",
+  "severity": "major",
+  "effect": "Increased methotrexate toxicity"
+ },
+ {
+  "drug": "Aceclofenac",
+  "drug_slug": "aceclofenac",
+  "interacts_with": "Lithium",
+  "severity": "major",
+  "effect": "Raised lithium levels"
+ },
+ {
+  "drug": "Aceclofenac",
+  "drug_slug": "aceclofenac",
+  "interacts_with": "Corticosteroids",
+  "severity": "major",
+  "effect": "Increased ulcer and bleeding risk"
+ },
+ {
+  "drug": "Aceclofenac",
+  "drug_slug": "aceclofenac",
+  "interacts_with": "Other NSAIDs",
+  "severity": "major",
+  "effect": "Additive toxicity with no benefit"
+ },
+ {
+  "drug": "Aceclofenac",
+  "drug_slug": "aceclofenac",
+  "interacts_with": "Antidiabetic drugs",
+  "severity": "minor",
+  "effect": "Blood glucose may be altered; monitor"
+ },
+ {
+  "drug": "Naproxen",
+  "drug_slug": "naproxen",
+  "interacts_with": "Warfarin and anticoagulants",
+  "severity": "major",
+  "effect": "Increased bleeding risk"
+ },
+ {
+  "drug": "Naproxen",
+  "drug_slug": "naproxen",
+  "interacts_with": "Low-dose aspirin",
+  "severity": "major",
+  "effect": "Additive gastrointestinal risk"
+ },
+ {
+  "drug": "Naproxen",
+  "drug_slug": "naproxen",
+  "interacts_with": "ACE inhibitors, ARBs, diuretics",
+  "severity": "major",
+  "effect": "Reduced effect and risk of acute kidney injury"
+ },
+ {
+  "drug": "Naproxen",
+  "drug_slug": "naproxen",
+  "interacts_with": "Lithium",
+  "severity": "major",
+  "effect": "Raised lithium concentration and toxicity"
+ },
+ {
+  "drug": "Naproxen",
+  "drug_slug": "naproxen",
+  "interacts_with": "Methotrexate",
+  "severity": "major",
+  "effect": "Increased methotrexate toxicity"
+ },
+ {
+  "drug": "Naproxen",
+  "drug_slug": "naproxen",
+  "interacts_with": "Corticosteroids",
+  "severity": "major",
+  "effect": "Increased ulcer risk"
+ },
+ {
+  "drug": "Naproxen",
+  "drug_slug": "naproxen",
+  "interacts_with": "SSRIs",
+  "severity": "moderate",
+  "effect": "Additive bleeding risk"
+ },
+ {
+  "drug": "Naproxen",
+  "drug_slug": "naproxen",
+  "interacts_with": "Probenecid",
+  "severity": "moderate",
+  "effect": "Raises naproxen levels"
+ },
+ {
+  "drug": "Mefenamic acid",
+  "drug_slug": "mefenamic_acid",
+  "interacts_with": "Warfarin and anticoagulants",
+  "severity": "major",
+  "effect": "Increased bleeding risk"
+ },
+ {
+  "drug": "Mefenamic acid",
+  "drug_slug": "mefenamic_acid",
+  "interacts_with": "ACE inhibitors, ARBs, diuretics",
+  "severity": "major",
+  "effect": "Reduced effect and risk of acute kidney injury"
+ },
+ {
+  "drug": "Mefenamic acid",
+  "drug_slug": "mefenamic_acid",
+  "interacts_with": "Lithium",
+  "severity": "major",
+  "effect": "Raised lithium levels"
+ },
+ {
+  "drug": "Mefenamic acid",
+  "drug_slug": "mefenamic_acid",
+  "interacts_with": "Methotrexate",
+  "severity": "major",
+  "effect": "Increased methotrexate toxicity"
+ },
+ {
+  "drug": "Mefenamic acid",
+  "drug_slug": "mefenamic_acid",
+  "interacts_with": "Corticosteroids",
+  "severity": "major",
+  "effect": "Increased ulcer risk"
+ },
+ {
+  "drug": "Mefenamic acid",
+  "drug_slug": "mefenamic_acid",
+  "interacts_with": "Other NSAIDs",
+  "severity": "major",
+  "effect": "Additive toxicity"
+ },
+ {
+  "drug": "Mefenamic acid",
+  "drug_slug": "mefenamic_acid",
+  "interacts_with": "Quinolones",
+  "severity": "moderate",
+  "effect": "Possible additive lowering of the seizure threshold"
+ },
+ {
+  "drug": "Etoricoxib",
+  "drug_slug": "etoricoxib",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "Modest INR increase; monitor INR closely when starting or stopping"
+ },
+ {
+  "drug": "Etoricoxib",
+  "drug_slug": "etoricoxib",
+  "interacts_with": "ACE inhibitors, ARBs, diuretics",
+  "severity": "major",
+  "effect": "Reduced antihypertensive effect and risk of renal impairment"
+ },
+ {
+  "drug": "Etoricoxib",
+  "drug_slug": "etoricoxib",
+  "interacts_with": "Lithium",
+  "severity": "major",
+  "effect": "Raised lithium levels"
+ },
+ {
+  "drug": "Etoricoxib",
+  "drug_slug": "etoricoxib",
+  "interacts_with": "Methotrexate",
+  "severity": "moderate",
+  "effect": "Increased methotrexate toxicity at high doses"
+ },
+ {
+  "drug": "Etoricoxib",
+  "drug_slug": "etoricoxib",
+  "interacts_with": "Rifampicin",
+  "severity": "moderate",
+  "effect": "Reduces etoricoxib levels by about 65 percent"
+ },
+ {
+  "drug": "Etoricoxib",
+  "drug_slug": "etoricoxib",
+  "interacts_with": "Oral contraceptives",
+  "severity": "moderate",
+  "effect": "Etoricoxib raises ethinylestradiol levels; consider thrombotic risk"
+ },
+ {
+  "drug": "Etoricoxib",
+  "drug_slug": "etoricoxib",
+  "interacts_with": "Low-dose aspirin",
+  "severity": "moderate",
+  "effect": "Negates the gastrointestinal advantage of COX-2 selectivity"
+ },
+ {
+  "drug": "Tramadol",
+  "drug_slug": "tramadol",
+  "interacts_with": "SSRIs and SNRIs such as sertraline, fluoxetine, venlafaxine, duloxetine",
+  "severity": "major",
+  "effect": "Serotonin syndrome and increased seizure risk"
+ },
+ {
+  "drug": "Tramadol",
+  "drug_slug": "tramadol",
+  "interacts_with": "MAO inhibitors",
+  "severity": "contraindicated",
+  "effect": "Contraindicated; risk of severe serotonin syndrome and hypertensive crisis"
+ },
+ {
+  "drug": "Tramadol",
+  "drug_slug": "tramadol",
+  "interacts_with": "Linezolid",
+  "severity": "major",
+  "effect": "Serotonergic interaction; risk of serotonin syndrome"
+ },
+ {
+  "drug": "Tramadol",
+  "drug_slug": "tramadol",
+  "interacts_with": "Triptans such as sumatriptan",
+  "severity": "moderate",
+  "effect": "Additive serotonergic effect"
+ },
+ {
+  "drug": "Tramadol",
+  "drug_slug": "tramadol",
+  "interacts_with": "Benzodiazepines, alcohol, other CNS depressants",
+  "severity": "major",
+  "effect": "Profound sedation and respiratory depression"
+ },
+ {
+  "drug": "Tramadol",
+  "drug_slug": "tramadol",
+  "interacts_with": "Carbamazepine",
+  "severity": "moderate",
+  "effect": "Markedly reduces tramadol levels and its effect"
+ },
+ {
+  "drug": "Tramadol",
+  "drug_slug": "tramadol",
+  "interacts_with": "Ondansetron",
+  "severity": "moderate",
+  "effect": "May reduce tramadol analgesia"
+ },
+ {
+  "drug": "Tramadol",
+  "drug_slug": "tramadol",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "Occasional INR elevation; monitor"
+ },
+ {
+  "drug": "Tramadol",
+  "drug_slug": "tramadol",
+  "interacts_with": "Bupropion",
+  "severity": "major",
+  "effect": "Additive lowering of the seizure threshold"
+ },
+ {
+  "drug": "Tramadol",
+  "drug_slug": "tramadol",
+  "interacts_with": "Quinidine, fluoxetine, paroxetine (CYP2D6 inhibitors)",
+  "severity": "moderate",
+  "effect": "Block conversion to the active M1 metabolite, reducing analgesia"
+ },
+ {
+  "drug": "Morphine",
+  "drug_slug": "morphine",
+  "interacts_with": "Benzodiazepines and Z-drugs",
+  "severity": "major",
+  "effect": "Profound sedation, respiratory depression, coma and death; combine only when unavoidable, at reduced doses"
+ },
+ {
+  "drug": "Morphine",
+  "drug_slug": "morphine",
+  "interacts_with": "Alcohol",
+  "severity": "major",
+  "effect": "Additive CNS and respiratory depression"
+ },
+ {
+  "drug": "Morphine",
+  "drug_slug": "morphine",
+  "interacts_with": "Gabapentin and pregabalin",
+  "severity": "major",
+  "effect": "Increased risk of respiratory depression and of opioid-related death"
+ },
+ {
+  "drug": "Morphine",
+  "drug_slug": "morphine",
+  "interacts_with": "MAO inhibitors",
+  "severity": "contraindicated",
+  "effect": "Risk of severe hypertension, hyperpyrexia and coma"
+ },
+ {
+  "drug": "Morphine",
+  "drug_slug": "morphine",
+  "interacts_with": "Other opioids",
+  "severity": "major",
+  "effect": "Additive respiratory depression; mixed agonist-antagonists such as pentazocine can precipitate withdrawal"
+ },
+ {
+  "drug": "Morphine",
+  "drug_slug": "morphine",
+  "interacts_with": "Antipsychotics and antihistamines",
+  "severity": "moderate",
+  "effect": "Additive sedation and hypotension"
+ },
+ {
+  "drug": "Morphine",
+  "drug_slug": "morphine",
+  "interacts_with": "Rifampicin",
+  "severity": "moderate",
+  "effect": "Reduces morphine levels and effect"
+ },
+ {
+  "drug": "Morphine",
+  "drug_slug": "morphine",
+  "interacts_with": "Metoclopramide",
+  "severity": "minor",
+  "effect": "Morphine antagonises its prokinetic effect"
+ },
+ {
+  "drug": "Codeine phosphate",
+  "drug_slug": "codeine",
+  "interacts_with": "Benzodiazepines, alcohol, other CNS depressants",
+  "severity": "major",
+  "effect": "Profound sedation and respiratory depression"
+ },
+ {
+  "drug": "Codeine phosphate",
+  "drug_slug": "codeine",
+  "interacts_with": "CYP2D6 inhibitors such as fluoxetine, paroxetine, quinidine, bupropion",
+  "severity": "moderate",
+  "effect": "Block conversion to morphine, so codeine does not relieve pain"
+ },
+ {
+  "drug": "Codeine phosphate",
+  "drug_slug": "codeine",
+  "interacts_with": "MAO inhibitors",
+  "severity": "contraindicated",
+  "effect": "Risk of severe reactions; avoid within 14 days"
+ },
+ {
+  "drug": "Codeine phosphate",
+  "drug_slug": "codeine",
+  "interacts_with": "Other opioids",
+  "severity": "major",
+  "effect": "Additive respiratory depression"
+ },
+ {
+  "drug": "Codeine phosphate",
+  "drug_slug": "codeine",
+  "interacts_with": "Antimuscarinics and loperamide",
+  "severity": "moderate",
+  "effect": "Additive constipation and risk of ileus"
+ },
+ {
+  "drug": "Codeine phosphate",
+  "drug_slug": "codeine",
+  "interacts_with": "Metoclopramide and domperidone",
+  "severity": "minor",
+  "effect": "Codeine antagonises their prokinetic effect"
+ },
+ {
+  "drug": "Amoxicillin",
+  "drug_slug": "amoxicillin",
+  "interacts_with": "Methotrexate",
+  "severity": "major",
+  "effect": "Reduced renal clearance of methotrexate with increased toxicity"
+ },
+ {
+  "drug": "Amoxicillin",
+  "drug_slug": "amoxicillin",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "Occasional INR elevation through altered gut flora; monitor INR"
+ },
+ {
+  "drug": "Amoxicillin",
+  "drug_slug": "amoxicillin",
+  "interacts_with": "Allopurinol",
+  "severity": "moderate",
+  "effect": "Increased frequency of rash"
+ },
+ {
+  "drug": "Amoxicillin",
+  "drug_slug": "amoxicillin",
+  "interacts_with": "Oral contraceptives",
+  "severity": "moderate",
+  "effect": "Theoretical reduction in efficacy through altered gut flora; additional precautions are generally advised for the course and 7 days after"
+ },
+ {
+  "drug": "Amoxicillin",
+  "drug_slug": "amoxicillin",
+  "interacts_with": "Probenecid",
+  "severity": "moderate",
+  "effect": "Reduces renal excretion and raises amoxicillin levels (sometimes used deliberately)"
+ },
+ {
+  "drug": "Amoxicillin",
+  "drug_slug": "amoxicillin",
+  "interacts_with": "Live typhoid vaccine",
+  "severity": "moderate",
+  "effect": "Antibiotics inactivate the oral live vaccine"
+ },
+ {
+  "drug": "Amoxicillin + Clavulanic acid (Co-amoxiclav)",
+  "drug_slug": "amoxicillin_clavulanate",
+  "interacts_with": "Methotrexate",
+  "severity": "major",
+  "effect": "Reduced clearance with increased toxicity"
+ },
+ {
+  "drug": "Amoxicillin + Clavulanic acid (Co-amoxiclav)",
+  "drug_slug": "amoxicillin_clavulanate",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "INR may rise; monitor"
+ },
+ {
+  "drug": "Amoxicillin + Clavulanic acid (Co-amoxiclav)",
+  "drug_slug": "amoxicillin_clavulanate",
+  "interacts_with": "Allopurinol",
+  "severity": "moderate",
+  "effect": "Increased rash frequency"
+ },
+ {
+  "drug": "Amoxicillin + Clavulanic acid (Co-amoxiclav)",
+  "drug_slug": "amoxicillin_clavulanate",
+  "interacts_with": "Oral contraceptives",
+  "severity": "moderate",
+  "effect": "Possible reduced efficacy; use additional precautions"
+ },
+ {
+  "drug": "Amoxicillin + Clavulanic acid (Co-amoxiclav)",
+  "drug_slug": "amoxicillin_clavulanate",
+  "interacts_with": "Probenecid",
+  "severity": "moderate",
+  "effect": "Raises amoxicillin levels; not recommended with this combination"
+ },
+ {
+  "drug": "Amoxicillin + Clavulanic acid (Co-amoxiclav)",
+  "drug_slug": "amoxicillin_clavulanate",
+  "interacts_with": "Mycophenolate",
+  "severity": "moderate",
+  "effect": "Reduced mycophenolate exposure"
+ },
+ {
+  "drug": "Azithromycin",
+  "drug_slug": "azithromycin",
+  "interacts_with": "Other QT-prolonging drugs: ondansetron, fluoroquinolones, antipsychotics, hydroxychloroquine, domperidone",
+  "severity": "major",
+  "effect": "Additive QT prolongation and risk of torsades de pointes"
+ },
+ {
+  "drug": "Azithromycin",
+  "drug_slug": "azithromycin",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "INR may rise; monitor closely"
+ },
+ {
+  "drug": "Azithromycin",
+  "drug_slug": "azithromycin",
+  "interacts_with": "Digoxin",
+  "severity": "moderate",
+  "effect": "Raised digoxin levels through altered gut flora and P-glycoprotein inhibition"
+ },
+ {
+  "drug": "Azithromycin",
+  "drug_slug": "azithromycin",
+  "interacts_with": "Ciclosporin and tacrolimus",
+  "severity": "moderate",
+  "effect": "Raised levels; monitor"
+ },
+ {
+  "drug": "Azithromycin",
+  "drug_slug": "azithromycin",
+  "interacts_with": "Antacids containing aluminium or magnesium",
+  "severity": "minor",
+  "effect": "Reduce peak azithromycin levels; separate by 2 hours"
+ },
+ {
+  "drug": "Azithromycin",
+  "drug_slug": "azithromycin",
+  "interacts_with": "Statins",
+  "severity": "minor",
+  "effect": "Small increase in myopathy risk (much less than with clarithromycin)"
+ },
+ {
+  "drug": "Azithromycin",
+  "drug_slug": "azithromycin",
+  "interacts_with": "Colchicine",
+  "severity": "moderate",
+  "effect": "Raised colchicine levels"
+ },
+ {
+  "drug": "Cefixime",
+  "drug_slug": "cefixime",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "INR may rise; monitor"
+ },
+ {
+  "drug": "Cefixime",
+  "drug_slug": "cefixime",
+  "interacts_with": "Loop diuretics and aminoglycosides",
+  "severity": "moderate",
+  "effect": "Additive nephrotoxicity"
+ },
+ {
+  "drug": "Cefixime",
+  "drug_slug": "cefixime",
+  "interacts_with": "Antacids and H2 blockers",
+  "severity": "minor",
+  "effect": "May slightly reduce absorption"
+ },
+ {
+  "drug": "Cefixime",
+  "drug_slug": "cefixime",
+  "interacts_with": "Probenecid",
+  "severity": "moderate",
+  "effect": "Raises cefixime levels"
+ },
+ {
+  "drug": "Cefixime",
+  "drug_slug": "cefixime",
+  "interacts_with": "Live typhoid vaccine",
+  "severity": "moderate",
+  "effect": "Inactivated by antibiotics"
+ },
+ {
+  "drug": "Ceftriaxone",
+  "drug_slug": "ceftriaxone",
+  "interacts_with": "Intravenous calcium-containing solutions (including Ringer's lactate)",
+  "severity": "contraindicated",
+  "effect": "Precipitation; fatal in neonates. Do not mix or give through the same line without thorough flushing"
+ },
+ {
+  "drug": "Ceftriaxone",
+  "drug_slug": "ceftriaxone",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "INR may rise through reduced vitamin K synthesis by gut flora"
+ },
+ {
+  "drug": "Ceftriaxone",
+  "drug_slug": "ceftriaxone",
+  "interacts_with": "Aminoglycosides",
+  "severity": "moderate",
+  "effect": "Additive nephrotoxicity; also physically incompatible in the same syringe"
+ },
+ {
+  "drug": "Ceftriaxone",
+  "drug_slug": "ceftriaxone",
+  "interacts_with": "Loop diuretics",
+  "severity": "moderate",
+  "effect": "Additive nephrotoxicity"
+ },
+ {
+  "drug": "Ceftriaxone",
+  "drug_slug": "ceftriaxone",
+  "interacts_with": "Live typhoid vaccine",
+  "severity": "moderate",
+  "effect": "Inactivated by antibiotics"
+ },
+ {
+  "drug": "Cefuroxime",
+  "drug_slug": "cefuroxime",
+  "interacts_with": "Antacids, H2 blockers and proton pump inhibitors",
+  "severity": "moderate",
+  "effect": "Raise gastric pH and reduce oral absorption of cefuroxime axetil; separate doses"
+ },
+ {
+  "drug": "Cefuroxime",
+  "drug_slug": "cefuroxime",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "INR may rise; monitor"
+ },
+ {
+  "drug": "Cefuroxime",
+  "drug_slug": "cefuroxime",
+  "interacts_with": "Aminoglycosides and loop diuretics",
+  "severity": "moderate",
+  "effect": "Additive nephrotoxicity"
+ },
+ {
+  "drug": "Cefuroxime",
+  "drug_slug": "cefuroxime",
+  "interacts_with": "Probenecid",
+  "severity": "moderate",
+  "effect": "Raises cefuroxime levels"
+ },
+ {
+  "drug": "Cefalexin (Cephalexin)",
+  "drug_slug": "cephalexin",
+  "interacts_with": "Metformin",
+  "severity": "moderate",
+  "effect": "Cefalexin can raise metformin levels by competing for renal tubular secretion"
+ },
+ {
+  "drug": "Cefalexin (Cephalexin)",
+  "drug_slug": "cephalexin",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "INR may rise; monitor"
+ },
+ {
+  "drug": "Cefalexin (Cephalexin)",
+  "drug_slug": "cephalexin",
+  "interacts_with": "Probenecid",
+  "severity": "moderate",
+  "effect": "Raises cefalexin levels"
+ },
+ {
+  "drug": "Cefalexin (Cephalexin)",
+  "drug_slug": "cephalexin",
+  "interacts_with": "Aminoglycosides",
+  "severity": "moderate",
+  "effect": "Additive nephrotoxicity"
+ },
+ {
+  "drug": "Cefalexin (Cephalexin)",
+  "drug_slug": "cephalexin",
+  "interacts_with": "Zinc supplements",
+  "severity": "minor",
+  "effect": "Reduce cefalexin absorption; separate by 3 hours"
+ },
+ {
+  "drug": "Ciprofloxacin",
+  "drug_slug": "ciprofloxacin",
+  "interacts_with": "Tizanidine",
+  "severity": "contraindicated",
+  "effect": "Ciprofloxacin markedly raises tizanidine levels causing severe hypotension and sedation; contraindicated"
+ },
+ {
+  "drug": "Ciprofloxacin",
+  "drug_slug": "ciprofloxacin",
+  "interacts_with": "Theophylline",
+  "severity": "major",
+  "effect": "Greatly increased theophylline levels with risk of seizures and arrhythmia"
+ },
+ {
+  "drug": "Ciprofloxacin",
+  "drug_slug": "ciprofloxacin",
+  "interacts_with": "Antacids, iron, zinc, calcium, sucralfate, multivitamins and dairy",
+  "severity": "major",
+  "effect": "Chelation markedly reduces absorption; take ciprofloxacin 2 hours before or 6 hours after"
+ },
+ {
+  "drug": "Ciprofloxacin",
+  "drug_slug": "ciprofloxacin",
+  "interacts_with": "Warfarin",
+  "severity": "major",
+  "effect": "INR may rise substantially; monitor closely"
+ },
+ {
+  "drug": "Ciprofloxacin",
+  "drug_slug": "ciprofloxacin",
+  "interacts_with": "NSAIDs",
+  "severity": "moderate",
+  "effect": "May increase the risk of seizures"
+ },
+ {
+  "drug": "Ciprofloxacin",
+  "drug_slug": "ciprofloxacin",
+  "interacts_with": "Corticosteroids",
+  "severity": "major",
+  "effect": "Substantially increased risk of tendon rupture"
+ },
+ {
+  "drug": "Ciprofloxacin",
+  "drug_slug": "ciprofloxacin",
+  "interacts_with": "QT-prolonging drugs",
+  "severity": "major",
+  "effect": "Additive risk of torsades de pointes"
+ },
+ {
+  "drug": "Ciprofloxacin",
+  "drug_slug": "ciprofloxacin",
+  "interacts_with": "Sulfonylureas and insulin",
+  "severity": "moderate",
+  "effect": "Risk of severe hypoglycaemia"
+ },
+ {
+  "drug": "Ciprofloxacin",
+  "drug_slug": "ciprofloxacin",
+  "interacts_with": "Caffeine",
+  "severity": "minor",
+  "effect": "Reduced clearance, more jitteriness and insomnia"
+ },
+ {
+  "drug": "Ciprofloxacin",
+  "drug_slug": "ciprofloxacin",
+  "interacts_with": "Methotrexate",
+  "severity": "moderate",
+  "effect": "Reduced clearance with increased toxicity"
+ },
+ {
+  "drug": "Levofloxacin",
+  "drug_slug": "levofloxacin",
+  "interacts_with": "Antacids, iron, zinc, calcium, sucralfate, multivitamins",
+  "severity": "major",
+  "effect": "Chelation reduces absorption; take levofloxacin 2 hours before or after"
+ },
+ {
+  "drug": "Levofloxacin",
+  "drug_slug": "levofloxacin",
+  "interacts_with": "Warfarin",
+  "severity": "major",
+  "effect": "INR may rise; monitor closely"
+ },
+ {
+  "drug": "Levofloxacin",
+  "drug_slug": "levofloxacin",
+  "interacts_with": "Corticosteroids",
+  "severity": "major",
+  "effect": "Greatly increased tendon rupture risk"
+ },
+ {
+  "drug": "Levofloxacin",
+  "drug_slug": "levofloxacin",
+  "interacts_with": "QT-prolonging drugs including ondansetron, antipsychotics, amiodarone",
+  "severity": "major",
+  "effect": "Additive torsades risk"
+ },
+ {
+  "drug": "Levofloxacin",
+  "drug_slug": "levofloxacin",
+  "interacts_with": "Sulfonylureas and insulin",
+  "severity": "major",
+  "effect": "Risk of severe hypoglycaemia"
+ },
+ {
+  "drug": "Levofloxacin",
+  "drug_slug": "levofloxacin",
+  "interacts_with": "NSAIDs",
+  "severity": "moderate",
+  "effect": "Increased seizure risk"
+ },
+ {
+  "drug": "Levofloxacin",
+  "drug_slug": "levofloxacin",
+  "interacts_with": "Ciclosporin",
+  "severity": "moderate",
+  "effect": "Levels may rise"
+ },
+ {
+  "drug": "Levofloxacin",
+  "drug_slug": "levofloxacin",
+  "interacts_with": "Theophylline",
+  "severity": "moderate",
+  "effect": "Less interaction than ciprofloxacin but monitor"
+ },
+ {
+  "drug": "Ofloxacin",
+  "drug_slug": "ofloxacin",
+  "interacts_with": "Antacids, iron, zinc, calcium, sucralfate",
+  "severity": "major",
+  "effect": "Chelation reduces absorption; separate by 2 hours"
+ },
+ {
+  "drug": "Ofloxacin",
+  "drug_slug": "ofloxacin",
+  "interacts_with": "Warfarin",
+  "severity": "major",
+  "effect": "INR may rise"
+ },
+ {
+  "drug": "Ofloxacin",
+  "drug_slug": "ofloxacin",
+  "interacts_with": "Corticosteroids",
+  "severity": "major",
+  "effect": "Increased tendon rupture risk"
+ },
+ {
+  "drug": "Ofloxacin",
+  "drug_slug": "ofloxacin",
+  "interacts_with": "QT-prolonging drugs",
+  "severity": "major",
+  "effect": "Additive arrhythmia risk"
+ },
+ {
+  "drug": "Ofloxacin",
+  "drug_slug": "ofloxacin",
+  "interacts_with": "NSAIDs",
+  "severity": "moderate",
+  "effect": "Increased seizure risk"
+ },
+ {
+  "drug": "Ofloxacin",
+  "drug_slug": "ofloxacin",
+  "interacts_with": "Theophylline",
+  "severity": "moderate",
+  "effect": "Raised theophylline levels"
+ },
+ {
+  "drug": "Ofloxacin",
+  "drug_slug": "ofloxacin",
+  "interacts_with": "Antidiabetic drugs",
+  "severity": "moderate",
+  "effect": "Risk of hypoglycaemia"
+ },
+ {
+  "drug": "Doxycycline",
+  "drug_slug": "doxycycline",
+  "interacts_with": "Antacids, iron, zinc, calcium, magnesium, dairy products",
+  "severity": "major",
+  "effect": "Chelation markedly reduces absorption; separate by 2 to 3 hours"
+ },
+ {
+  "drug": "Doxycycline",
+  "drug_slug": "doxycycline",
+  "interacts_with": "Warfarin",
+  "severity": "major",
+  "effect": "Enhanced anticoagulant effect; monitor INR"
+ },
+ {
+  "drug": "Doxycycline",
+  "drug_slug": "doxycycline",
+  "interacts_with": "Oral contraceptives",
+  "severity": "moderate",
+  "effect": "Possible reduced efficacy; additional precautions advised"
+ },
+ {
+  "drug": "Doxycycline",
+  "drug_slug": "doxycycline",
+  "interacts_with": "Carbamazepine, phenytoin, rifampicin, barbiturates",
+  "severity": "moderate",
+  "effect": "Enzyme induction shortens doxycycline half-life and reduces its effect"
+ },
+ {
+  "drug": "Doxycycline",
+  "drug_slug": "doxycycline",
+  "interacts_with": "Isotretinoin and other retinoids",
+  "severity": "major",
+  "effect": "Additive risk of benign intracranial hypertension; avoid the combination"
+ },
+ {
+  "drug": "Doxycycline",
+  "drug_slug": "doxycycline",
+  "interacts_with": "Penicillins",
+  "severity": "minor",
+  "effect": "Bacteriostatic action may antagonise bactericidal penicillins (clinically minor)"
+ },
+ {
+  "drug": "Doxycycline",
+  "drug_slug": "doxycycline",
+  "interacts_with": "Methoxyflurane",
+  "severity": "contraindicated",
+  "effect": "Risk of fatal nephrotoxicity"
+ },
+ {
+  "drug": "Metronidazole",
+  "drug_slug": "metronidazole",
+  "interacts_with": "Alcohol",
+  "severity": "major",
+  "effect": "Disulfiram-like reaction with flushing, vomiting, tachycardia and hypotension; avoid during treatment and for 48 hours after"
+ },
+ {
+  "drug": "Metronidazole",
+  "drug_slug": "metronidazole",
+  "interacts_with": "Warfarin",
+  "severity": "major",
+  "effect": "Marked potentiation of anticoagulation; INR can rise sharply, so monitor closely and often reduce the warfarin dose"
+ },
+ {
+  "drug": "Metronidazole",
+  "drug_slug": "metronidazole",
+  "interacts_with": "Lithium",
+  "severity": "major",
+  "effect": "Raised lithium levels and toxicity"
+ },
+ {
+  "drug": "Metronidazole",
+  "drug_slug": "metronidazole",
+  "interacts_with": "Phenytoin",
+  "severity": "moderate",
+  "effect": "Raised phenytoin levels"
+ },
+ {
+  "drug": "Metronidazole",
+  "drug_slug": "metronidazole",
+  "interacts_with": "Disulfiram",
+  "severity": "contraindicated",
+  "effect": "Risk of acute psychosis and confusion; do not combine"
+ },
+ {
+  "drug": "Metronidazole",
+  "drug_slug": "metronidazole",
+  "interacts_with": "Phenobarbital and rifampicin",
+  "severity": "moderate",
+  "effect": "Enzyme induction reduces metronidazole levels"
+ },
+ {
+  "drug": "Metronidazole",
+  "drug_slug": "metronidazole",
+  "interacts_with": "Busulfan",
+  "severity": "major",
+  "effect": "Greatly increased busulfan toxicity"
+ },
+ {
+  "drug": "Metronidazole",
+  "drug_slug": "metronidazole",
+  "interacts_with": "Ciclosporin",
+  "severity": "moderate",
+  "effect": "Raised ciclosporin levels"
+ },
+ {
+  "drug": "Metronidazole",
+  "drug_slug": "metronidazole",
+  "interacts_with": "5-fluorouracil",
+  "severity": "moderate",
+  "effect": "Increased toxicity"
+ },
+ {
+  "drug": "Nitrofurantoin",
+  "drug_slug": "nitrofurantoin",
+  "interacts_with": "Antacids containing magnesium trisilicate",
+  "severity": "moderate",
+  "effect": "Reduce nitrofurantoin absorption; separate doses"
+ },
+ {
+  "drug": "Nitrofurantoin",
+  "drug_slug": "nitrofurantoin",
+  "interacts_with": "Probenecid and sulfinpyrazone",
+  "severity": "moderate",
+  "effect": "Reduce urinary excretion, lowering efficacy and raising systemic toxicity"
+ },
+ {
+  "drug": "Nitrofurantoin",
+  "drug_slug": "nitrofurantoin",
+  "interacts_with": "Quinolone antibiotics",
+  "severity": "moderate",
+  "effect": "Possible antagonism of antibacterial effect"
+ },
+ {
+  "drug": "Nitrofurantoin",
+  "drug_slug": "nitrofurantoin",
+  "interacts_with": "Live typhoid vaccine",
+  "severity": "moderate",
+  "effect": "Inactivated by antibiotics"
+ },
+ {
+  "drug": "Co-trimoxazole (Sulfamethoxazole + Trimethoprim)",
+  "drug_slug": "cotrimoxazole",
+  "interacts_with": "ACE inhibitors, ARBs, spironolactone, potassium supplements",
+  "severity": "major",
+  "effect": "Serious and sometimes fatal hyperkalaemia, particularly in the elderly"
+ },
+ {
+  "drug": "Co-trimoxazole (Sulfamethoxazole + Trimethoprim)",
+  "drug_slug": "cotrimoxazole",
+  "interacts_with": "Warfarin",
+  "severity": "major",
+  "effect": "Marked potentiation of anticoagulation; INR can rise steeply"
+ },
+ {
+  "drug": "Co-trimoxazole (Sulfamethoxazole + Trimethoprim)",
+  "drug_slug": "cotrimoxazole",
+  "interacts_with": "Methotrexate",
+  "severity": "contraindicated",
+  "effect": "Additive antifolate effect with severe myelosuppression; avoid the combination"
+ },
+ {
+  "drug": "Co-trimoxazole (Sulfamethoxazole + Trimethoprim)",
+  "drug_slug": "cotrimoxazole",
+  "interacts_with": "Phenytoin",
+  "severity": "moderate",
+  "effect": "Raised phenytoin levels"
+ },
+ {
+  "drug": "Co-trimoxazole (Sulfamethoxazole + Trimethoprim)",
+  "drug_slug": "cotrimoxazole",
+  "interacts_with": "Sulfonylureas",
+  "severity": "moderate",
+  "effect": "Risk of hypoglycaemia"
+ },
+ {
+  "drug": "Co-trimoxazole (Sulfamethoxazole + Trimethoprim)",
+  "drug_slug": "cotrimoxazole",
+  "interacts_with": "Ciclosporin",
+  "severity": "moderate",
+  "effect": "Reduced ciclosporin levels and additive nephrotoxicity"
+ },
+ {
+  "drug": "Co-trimoxazole (Sulfamethoxazole + Trimethoprim)",
+  "drug_slug": "cotrimoxazole",
+  "interacts_with": "Digoxin",
+  "severity": "moderate",
+  "effect": "Raised digoxin levels"
+ },
+ {
+  "drug": "Co-trimoxazole (Sulfamethoxazole + Trimethoprim)",
+  "drug_slug": "cotrimoxazole",
+  "interacts_with": "Dofetilide",
+  "severity": "contraindicated",
+  "effect": "QT prolongation; contraindicated"
+ },
+ {
+  "drug": "Co-trimoxazole (Sulfamethoxazole + Trimethoprim)",
+  "drug_slug": "cotrimoxazole",
+  "interacts_with": "Azathioprine",
+  "severity": "major",
+  "effect": "Additive myelosuppression"
+ },
+ {
+  "drug": "Co-trimoxazole (Sulfamethoxazole + Trimethoprim)",
+  "drug_slug": "cotrimoxazole",
+  "interacts_with": "Amiodarone",
+  "severity": "major",
+  "effect": "QT prolongation"
+ },
+ {
+  "drug": "Clarithromycin",
+  "drug_slug": "clarithromycin",
+  "interacts_with": "Simvastatin and lovastatin",
+  "severity": "contraindicated",
+  "effect": "Severe rise in statin levels with rhabdomyolysis; contraindicated. Atorvastatin should be dose-reduced and rosuvastatin or pravastatin preferred"
+ },
+ {
+  "drug": "Clarithromycin",
+  "drug_slug": "clarithromycin",
+  "interacts_with": "Colchicine",
+  "severity": "contraindicated",
+  "effect": "Potentially fatal colchicine toxicity, especially with renal impairment"
+ },
+ {
+  "drug": "Clarithromycin",
+  "drug_slug": "clarithromycin",
+  "interacts_with": "Ergot alkaloids",
+  "severity": "contraindicated",
+  "effect": "Acute ergotism with vasospasm and ischaemia"
+ },
+ {
+  "drug": "Clarithromycin",
+  "drug_slug": "clarithromycin",
+  "interacts_with": "Calcium channel blockers such as amlodipine, verapamil, diltiazem",
+  "severity": "major",
+  "effect": "Profound hypotension, bradycardia and acute kidney injury, particularly in the elderly"
+ },
+ {
+  "drug": "Clarithromycin",
+  "drug_slug": "clarithromycin",
+  "interacts_with": "Warfarin",
+  "severity": "major",
+  "effect": "Marked rise in INR and bleeding risk"
+ },
+ {
+  "drug": "Clarithromycin",
+  "drug_slug": "clarithromycin",
+  "interacts_with": "Digoxin",
+  "severity": "major",
+  "effect": "Raised digoxin levels and toxicity"
+ },
+ {
+  "drug": "Clarithromycin",
+  "drug_slug": "clarithromycin",
+  "interacts_with": "Midazolam and other benzodiazepines",
+  "severity": "major",
+  "effect": "Prolonged and deepened sedation"
+ },
+ {
+  "drug": "Clarithromycin",
+  "drug_slug": "clarithromycin",
+  "interacts_with": "Ciclosporin and tacrolimus",
+  "severity": "major",
+  "effect": "Raised levels and nephrotoxicity"
+ },
+ {
+  "drug": "Clarithromycin",
+  "drug_slug": "clarithromycin",
+  "interacts_with": "QT-prolonging drugs",
+  "severity": "major",
+  "effect": "Additive torsades risk"
+ },
+ {
+  "drug": "Clarithromycin",
+  "drug_slug": "clarithromycin",
+  "interacts_with": "Sulfonylureas and insulin",
+  "severity": "moderate",
+  "effect": "Risk of severe hypoglycaemia"
+ },
+ {
+  "drug": "Clarithromycin",
+  "drug_slug": "clarithromycin",
+  "interacts_with": "Rifampicin",
+  "severity": "moderate",
+  "effect": "Reduces clarithromycin levels markedly"
+ },
+ {
+  "drug": "Clarithromycin",
+  "drug_slug": "clarithromycin",
+  "interacts_with": "Theophylline",
+  "severity": "moderate",
+  "effect": "Raised theophylline levels"
+ },
+ {
+  "drug": "Clindamycin",
+  "drug_slug": "clindamycin",
+  "interacts_with": "Neuromuscular blocking agents",
+  "severity": "major",
+  "effect": "Enhanced neuromuscular blockade; relevant during anaesthesia"
+ },
+ {
+  "drug": "Clindamycin",
+  "drug_slug": "clindamycin",
+  "interacts_with": "Erythromycin and macrolides",
+  "severity": "moderate",
+  "effect": "Antagonism at overlapping ribosomal binding sites; avoid combining"
+ },
+ {
+  "drug": "Clindamycin",
+  "drug_slug": "clindamycin",
+  "interacts_with": "Loperamide and other antimotility drugs",
+  "severity": "major",
+  "effect": "Can worsen C. difficile colitis; avoid if diarrhoea develops"
+ },
+ {
+  "drug": "Clindamycin",
+  "drug_slug": "clindamycin",
+  "interacts_with": "Strong CYP3A4 inducers such as rifampicin",
+  "severity": "moderate",
+  "effect": "Reduce clindamycin levels"
+ },
+ {
+  "drug": "Clindamycin",
+  "drug_slug": "clindamycin",
+  "interacts_with": "Strong CYP3A4 inhibitors",
+  "severity": "moderate",
+  "effect": "Raise clindamycin levels"
+ },
+ {
+  "drug": "Linezolid",
+  "drug_slug": "linezolid",
+  "interacts_with": "SSRIs, SNRIs, tricyclics, mirtazapine, trazodone",
+  "severity": "major",
+  "effect": "Serotonin syndrome; avoid or monitor very closely with antidepressant washout where feasible"
+ },
+ {
+  "drug": "Linezolid",
+  "drug_slug": "linezolid",
+  "interacts_with": "Tramadol, pethidine, fentanyl",
+  "severity": "major",
+  "effect": "Serotonin syndrome"
+ },
+ {
+  "drug": "Linezolid",
+  "drug_slug": "linezolid",
+  "interacts_with": "Monoamine oxidase inhibitors",
+  "severity": "contraindicated",
+  "effect": "Contraindicated; severe hypertensive and serotonergic reactions"
+ },
+ {
+  "drug": "Linezolid",
+  "drug_slug": "linezolid",
+  "interacts_with": "Triptans such as sumatriptan",
+  "severity": "major",
+  "effect": "Serotonin syndrome"
+ },
+ {
+  "drug": "Linezolid",
+  "drug_slug": "linezolid",
+  "interacts_with": "Sympathomimetics: pseudoephedrine, phenylephrine, dopamine, adrenaline",
+  "severity": "major",
+  "effect": "Exaggerated pressor response and hypertensive crisis"
+ },
+ {
+  "drug": "Linezolid",
+  "drug_slug": "linezolid",
+  "interacts_with": "Tyramine-rich foods: aged cheese, soy sauce, tap beer, fermented foods",
+  "severity": "moderate",
+  "effect": "Hypertensive reaction; limit intake to under 100 mg tyramine per meal"
+ },
+ {
+  "drug": "Linezolid",
+  "drug_slug": "linezolid",
+  "interacts_with": "Rifampicin",
+  "severity": "moderate",
+  "effect": "Reduces linezolid exposure substantially"
+ },
+ {
+  "drug": "Linezolid",
+  "drug_slug": "linezolid",
+  "interacts_with": "Insulin and oral hypoglycaemics",
+  "severity": "moderate",
+  "effect": "Risk of hypoglycaemia"
+ },
+ {
+  "drug": "Vancomycin",
+  "drug_slug": "vancomycin",
+  "interacts_with": "Aminoglycosides such as gentamicin and amikacin",
+  "severity": "major",
+  "effect": "Additive nephrotoxicity and ototoxicity"
+ },
+ {
+  "drug": "Vancomycin",
+  "drug_slug": "vancomycin",
+  "interacts_with": "Piperacillin-tazobactam",
+  "severity": "major",
+  "effect": "Substantially increased risk of acute kidney injury"
+ },
+ {
+  "drug": "Vancomycin",
+  "drug_slug": "vancomycin",
+  "interacts_with": "Loop diuretics",
+  "severity": "moderate",
+  "effect": "Additive ototoxicity and nephrotoxicity"
+ },
+ {
+  "drug": "Vancomycin",
+  "drug_slug": "vancomycin",
+  "interacts_with": "Amphotericin B, ciclosporin, contrast media, NSAIDs",
+  "severity": "major",
+  "effect": "Additive nephrotoxicity"
+ },
+ {
+  "drug": "Vancomycin",
+  "drug_slug": "vancomycin",
+  "interacts_with": "Neuromuscular blocking agents",
+  "severity": "moderate",
+  "effect": "Enhanced blockade"
+ },
+ {
+  "drug": "Vancomycin",
+  "drug_slug": "vancomycin",
+  "interacts_with": "Anaesthetic agents",
+  "severity": "moderate",
+  "effect": "Increased risk of infusion reactions and hypotension during anaesthesia"
+ },
+ {
+  "drug": "Gentamicin",
+  "drug_slug": "gentamicin",
+  "interacts_with": "Vancomycin",
+  "severity": "major",
+  "effect": "Additive nephrotoxicity and ototoxicity"
+ },
+ {
+  "drug": "Gentamicin",
+  "drug_slug": "gentamicin",
+  "interacts_with": "Loop diuretics such as furosemide",
+  "severity": "major",
+  "effect": "Markedly increased ototoxicity"
+ },
+ {
+  "drug": "Gentamicin",
+  "drug_slug": "gentamicin",
+  "interacts_with": "Amphotericin B, ciclosporin, cisplatin, contrast media, NSAIDs",
+  "severity": "major",
+  "effect": "Additive nephrotoxicity"
+ },
+ {
+  "drug": "Gentamicin",
+  "drug_slug": "gentamicin",
+  "interacts_with": "Neuromuscular blocking agents and magnesium sulphate",
+  "severity": "major",
+  "effect": "Potentiated neuromuscular blockade with risk of respiratory paralysis"
+ },
+ {
+  "drug": "Gentamicin",
+  "drug_slug": "gentamicin",
+  "interacts_with": "Beta-lactams",
+  "severity": "moderate",
+  "effect": "Synergy is used deliberately, but the drugs are physically incompatible and must not be mixed in the same syringe or line"
+ },
+ {
+  "drug": "Gentamicin",
+  "drug_slug": "gentamicin",
+  "interacts_with": "Cephalosporins",
+  "severity": "moderate",
+  "effect": "Possible additive nephrotoxicity"
+ },
+ {
+  "drug": "Isoniazid",
+  "drug_slug": "isoniazid",
+  "interacts_with": "Rifampicin",
+  "severity": "major",
+  "effect": "Combined use is standard but hepatotoxicity risk is additive and greater than either alone"
+ },
+ {
+  "drug": "Isoniazid",
+  "drug_slug": "isoniazid",
+  "interacts_with": "Phenytoin",
+  "severity": "major",
+  "effect": "Isoniazid inhibits phenytoin metabolism causing toxicity; monitor levels"
+ },
+ {
+  "drug": "Isoniazid",
+  "drug_slug": "isoniazid",
+  "interacts_with": "Carbamazepine",
+  "severity": "major",
+  "effect": "Raised carbamazepine levels and increased hepatotoxicity"
+ },
+ {
+  "drug": "Isoniazid",
+  "drug_slug": "isoniazid",
+  "interacts_with": "Alcohol",
+  "severity": "major",
+  "effect": "Greatly increased hepatotoxicity and faster isoniazid metabolism"
+ },
+ {
+  "drug": "Isoniazid",
+  "drug_slug": "isoniazid",
+  "interacts_with": "Paracetamol",
+  "severity": "moderate",
+  "effect": "Increased hepatotoxicity risk"
+ },
+ {
+  "drug": "Isoniazid",
+  "drug_slug": "isoniazid",
+  "interacts_with": "Valproate",
+  "severity": "moderate",
+  "effect": "Raised valproate levels"
+ },
+ {
+  "drug": "Isoniazid",
+  "drug_slug": "isoniazid",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "Enhanced anticoagulant effect"
+ },
+ {
+  "drug": "Isoniazid",
+  "drug_slug": "isoniazid",
+  "interacts_with": "Levodopa",
+  "severity": "moderate",
+  "effect": "Reduced effect of levodopa"
+ },
+ {
+  "drug": "Isoniazid",
+  "drug_slug": "isoniazid",
+  "interacts_with": "Antacids containing aluminium",
+  "severity": "moderate",
+  "effect": "Reduced isoniazid absorption; separate by at least an hour"
+ },
+ {
+  "drug": "Isoniazid",
+  "drug_slug": "isoniazid",
+  "interacts_with": "Tyramine-rich and histamine-rich foods such as aged cheese and some fish",
+  "severity": "moderate",
+  "effect": "Isoniazid is a weak MAO inhibitor; flushing, headache and palpitations can occur"
+ },
+ {
+  "drug": "Rifampicin (Rifampin)",
+  "drug_slug": "rifampicin",
+  "interacts_with": "Combined oral contraceptives and progestogen implants",
+  "severity": "major",
+  "effect": "Markedly reduced efficacy; use a non-hormonal method during treatment and for 4 weeks after"
+ },
+ {
+  "drug": "Rifampicin (Rifampin)",
+  "drug_slug": "rifampicin",
+  "interacts_with": "Warfarin",
+  "severity": "major",
+  "effect": "Greatly reduced anticoagulant effect; INR falls and the dose often needs doubling, then reducing again when rifampicin stops"
+ },
+ {
+  "drug": "Rifampicin (Rifampin)",
+  "drug_slug": "rifampicin",
+  "interacts_with": "Direct oral anticoagulants such as apixaban and rivaroxaban",
+  "severity": "major",
+  "effect": "Substantially reduced levels and risk of thrombosis; avoid the combination"
+ },
+ {
+  "drug": "Rifampicin (Rifampin)",
+  "drug_slug": "rifampicin",
+  "interacts_with": "Protease inhibitors and some antiretrovirals",
+  "severity": "major",
+  "effect": "Loss of antiretroviral efficacy; regimens must be adjusted by an HIV specialist"
+ },
+ {
+  "drug": "Rifampicin (Rifampin)",
+  "drug_slug": "rifampicin",
+  "interacts_with": "Tacrolimus and ciclosporin",
+  "severity": "major",
+  "effect": "Dramatically reduced levels and risk of graft rejection"
+ },
+ {
+  "drug": "Rifampicin (Rifampin)",
+  "drug_slug": "rifampicin",
+  "interacts_with": "Corticosteroids",
+  "severity": "major",
+  "effect": "Accelerated metabolism; doses often need doubling, and adrenal crisis can occur in replacement therapy"
+ },
+ {
+  "drug": "Rifampicin (Rifampin)",
+  "drug_slug": "rifampicin",
+  "interacts_with": "Oral hypoglycaemics such as glimepiride and gliclazide",
+  "severity": "major",
+  "effect": "Reduced effect and loss of glycaemic control"
+ },
+ {
+  "drug": "Rifampicin (Rifampin)",
+  "drug_slug": "rifampicin",
+  "interacts_with": "Phenytoin, carbamazepine, lamotrigine",
+  "severity": "major",
+  "effect": "Reduced antiepileptic levels with loss of seizure control"
+ },
+ {
+  "drug": "Rifampicin (Rifampin)",
+  "drug_slug": "rifampicin",
+  "interacts_with": "Azole antifungals",
+  "severity": "major",
+  "effect": "Mutual reduction in levels"
+ },
+ {
+  "drug": "Rifampicin (Rifampin)",
+  "drug_slug": "rifampicin",
+  "interacts_with": "Statins",
+  "severity": "moderate",
+  "effect": "Reduced statin levels"
+ },
+ {
+  "drug": "Rifampicin (Rifampin)",
+  "drug_slug": "rifampicin",
+  "interacts_with": "Levothyroxine",
+  "severity": "moderate",
+  "effect": "Increased requirement"
+ },
+ {
+  "drug": "Rifampicin (Rifampin)",
+  "drug_slug": "rifampicin",
+  "interacts_with": "Isoniazid",
+  "severity": "major",
+  "effect": "Additive hepatotoxicity, though the combination is standard and necessary"
+ },
+ {
+  "drug": "Pyrazinamide",
+  "drug_slug": "pyrazinamide",
+  "interacts_with": "Allopurinol and febuxostat",
+  "severity": "moderate",
+  "effect": "Pyrazinamide raises urate and antagonises urate-lowering therapy"
+ },
+ {
+  "drug": "Pyrazinamide",
+  "drug_slug": "pyrazinamide",
+  "interacts_with": "Isoniazid and rifampicin",
+  "severity": "major",
+  "effect": "Additive hepatotoxicity, though the combination is standard"
+ },
+ {
+  "drug": "Pyrazinamide",
+  "drug_slug": "pyrazinamide",
+  "interacts_with": "Probenecid",
+  "severity": "moderate",
+  "effect": "Mutual interference with urate excretion"
+ },
+ {
+  "drug": "Pyrazinamide",
+  "drug_slug": "pyrazinamide",
+  "interacts_with": "Ciclosporin",
+  "severity": "moderate",
+  "effect": "Reduced ciclosporin levels"
+ },
+ {
+  "drug": "Pyrazinamide",
+  "drug_slug": "pyrazinamide",
+  "interacts_with": "Oral hypoglycaemics",
+  "severity": "moderate",
+  "effect": "Glycaemic control may deteriorate"
+ },
+ {
+  "drug": "Ethambutol",
+  "drug_slug": "ethambutol",
+  "interacts_with": "Antacids containing aluminium hydroxide",
+  "severity": "moderate",
+  "effect": "Reduce ethambutol absorption; separate by at least 4 hours"
+ },
+ {
+  "drug": "Ethambutol",
+  "drug_slug": "ethambutol",
+  "interacts_with": "Other neurotoxic drugs such as isoniazid and linezolid",
+  "severity": "moderate",
+  "effect": "Additive risk of optic and peripheral neuropathy"
+ },
+ {
+  "drug": "Ethambutol",
+  "drug_slug": "ethambutol",
+  "interacts_with": "Allopurinol",
+  "severity": "moderate",
+  "effect": "Ethambutol raises urate and may antagonise urate-lowering therapy"
+ },
+ {
+  "drug": "Fluconazole",
+  "drug_slug": "fluconazole",
+  "interacts_with": "Warfarin",
+  "severity": "major",
+  "effect": "Markedly enhanced anticoagulation; INR can rise steeply, so monitor closely"
+ },
+ {
+  "drug": "Fluconazole",
+  "drug_slug": "fluconazole",
+  "interacts_with": "Phenytoin",
+  "severity": "major",
+  "effect": "Raised phenytoin levels and toxicity"
+ },
+ {
+  "drug": "Fluconazole",
+  "drug_slug": "fluconazole",
+  "interacts_with": "Sulfonylureas such as glimepiride and gliclazide",
+  "severity": "major",
+  "effect": "Risk of significant hypoglycaemia"
+ },
+ {
+  "drug": "Fluconazole",
+  "drug_slug": "fluconazole",
+  "interacts_with": "Simvastatin and atorvastatin",
+  "severity": "major",
+  "effect": "Raised statin levels with risk of myopathy and rhabdomyolysis"
+ },
+ {
+  "drug": "Fluconazole",
+  "drug_slug": "fluconazole",
+  "interacts_with": "Ciclosporin, tacrolimus, sirolimus",
+  "severity": "major",
+  "effect": "Raised levels and nephrotoxicity; monitor levels"
+ },
+ {
+  "drug": "Fluconazole",
+  "drug_slug": "fluconazole",
+  "interacts_with": "Amitriptyline and nortriptyline",
+  "severity": "moderate",
+  "effect": "Raised levels and QT prolongation"
+ },
+ {
+  "drug": "Fluconazole",
+  "drug_slug": "fluconazole",
+  "interacts_with": "QT-prolonging drugs: amiodarone, ondansetron, antipsychotics",
+  "severity": "major",
+  "effect": "Additive torsades risk"
+ },
+ {
+  "drug": "Fluconazole",
+  "drug_slug": "fluconazole",
+  "interacts_with": "Rifampicin",
+  "severity": "moderate",
+  "effect": "Reduces fluconazole levels"
+ },
+ {
+  "drug": "Fluconazole",
+  "drug_slug": "fluconazole",
+  "interacts_with": "Oral contraceptives",
+  "severity": "minor",
+  "effect": "Modest changes in hormone levels; clinical significance minor"
+ },
+ {
+  "drug": "Fluconazole",
+  "drug_slug": "fluconazole",
+  "interacts_with": "Midazolam",
+  "severity": "moderate",
+  "effect": "Prolonged sedation"
+ },
+ {
+  "drug": "Fluconazole",
+  "drug_slug": "fluconazole",
+  "interacts_with": "Carbamazepine",
+  "severity": "moderate",
+  "effect": "Raised carbamazepine levels"
+ },
+ {
+  "drug": "Itraconazole",
+  "drug_slug": "itraconazole",
+  "interacts_with": "Simvastatin, lovastatin",
+  "severity": "contraindicated",
+  "effect": "Severe rise in statin levels with rhabdomyolysis; contraindicated"
+ },
+ {
+  "drug": "Itraconazole",
+  "drug_slug": "itraconazole",
+  "interacts_with": "Cisapride, pimozide, quinidine, dofetilide, terfenadine",
+  "severity": "contraindicated",
+  "effect": "Fatal arrhythmias; contraindicated"
+ },
+ {
+  "drug": "Itraconazole",
+  "drug_slug": "itraconazole",
+  "interacts_with": "Ergot alkaloids",
+  "severity": "contraindicated",
+  "effect": "Acute ergotism; contraindicated"
+ },
+ {
+  "drug": "Itraconazole",
+  "drug_slug": "itraconazole",
+  "interacts_with": "Proton pump inhibitors, H2 blockers, antacids",
+  "severity": "major",
+  "effect": "Markedly reduce capsule absorption and cause treatment failure"
+ },
+ {
+  "drug": "Itraconazole",
+  "drug_slug": "itraconazole",
+  "interacts_with": "Rifampicin, phenytoin, carbamazepine",
+  "severity": "major",
+  "effect": "Dramatically reduce itraconazole levels; avoid the combination"
+ },
+ {
+  "drug": "Itraconazole",
+  "drug_slug": "itraconazole",
+  "interacts_with": "Warfarin",
+  "severity": "major",
+  "effect": "Enhanced anticoagulation"
+ },
+ {
+  "drug": "Itraconazole",
+  "drug_slug": "itraconazole",
+  "interacts_with": "Ciclosporin, tacrolimus, sirolimus",
+  "severity": "major",
+  "effect": "Markedly raised levels"
+ },
+ {
+  "drug": "Itraconazole",
+  "drug_slug": "itraconazole",
+  "interacts_with": "Oral midazolam and triazolam",
+  "severity": "contraindicated",
+  "effect": "Profound prolonged sedation; contraindicated"
+ },
+ {
+  "drug": "Itraconazole",
+  "drug_slug": "itraconazole",
+  "interacts_with": "Colchicine",
+  "severity": "major",
+  "effect": "Potentially fatal toxicity, particularly in renal impairment"
+ },
+ {
+  "drug": "Itraconazole",
+  "drug_slug": "itraconazole",
+  "interacts_with": "Calcium channel blockers",
+  "severity": "major",
+  "effect": "Raised levels, negative inotropic effect and oedema"
+ },
+ {
+  "drug": "Itraconazole",
+  "drug_slug": "itraconazole",
+  "interacts_with": "Direct oral anticoagulants",
+  "severity": "major",
+  "effect": "Raised levels and bleeding risk"
+ },
+ {
+  "drug": "Terbinafine",
+  "drug_slug": "terbinafine",
+  "interacts_with": "CYP2D6 substrates: metoprolol, propranolol, amitriptyline, nortriptyline, fluoxetine, paroxetine, risperidone, tamoxifen",
+  "severity": "major",
+  "effect": "Terbinafine inhibits CYP2D6 and raises their levels; tamoxifen activation is reduced"
+ },
+ {
+  "drug": "Terbinafine",
+  "drug_slug": "terbinafine",
+  "interacts_with": "Rifampicin",
+  "severity": "moderate",
+  "effect": "Reduces terbinafine levels substantially"
+ },
+ {
+  "drug": "Terbinafine",
+  "drug_slug": "terbinafine",
+  "interacts_with": "Cimetidine",
+  "severity": "moderate",
+  "effect": "Raises terbinafine levels"
+ },
+ {
+  "drug": "Terbinafine",
+  "drug_slug": "terbinafine",
+  "interacts_with": "Caffeine",
+  "severity": "minor",
+  "effect": "Reduced clearance"
+ },
+ {
+  "drug": "Terbinafine",
+  "drug_slug": "terbinafine",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "Occasional INR changes; monitor"
+ },
+ {
+  "drug": "Terbinafine",
+  "drug_slug": "terbinafine",
+  "interacts_with": "Ciclosporin",
+  "severity": "moderate",
+  "effect": "Reduced ciclosporin levels"
+ },
+ {
+  "drug": "Clotrimazole",
+  "drug_slug": "clotrimazole",
+  "interacts_with": "Latex condoms and diaphragms",
+  "severity": "moderate",
+  "effect": "Vaginal cream and pessary bases can damage latex, reducing contraceptive reliability for up to 5 days"
+ },
+ {
+  "drug": "Clotrimazole",
+  "drug_slug": "clotrimazole",
+  "interacts_with": "Topical tacrolimus or pimecrolimus",
+  "severity": "minor",
+  "effect": "No significant interaction, but diagnosis should be confirmed"
+ },
+ {
+  "drug": "Clotrimazole",
+  "drug_slug": "clotrimazole",
+  "interacts_with": "Oral tacrolimus or sirolimus",
+  "severity": "minor",
+  "effect": "Rare reports of raised levels with extensive topical or vaginal use"
+ },
+ {
+  "drug": "Aciclovir (Acyclovir)",
+  "drug_slug": "acyclovir",
+  "interacts_with": "Probenecid",
+  "severity": "moderate",
+  "effect": "Reduces renal excretion and raises aciclovir levels"
+ },
+ {
+  "drug": "Aciclovir (Acyclovir)",
+  "drug_slug": "acyclovir",
+  "interacts_with": "Nephrotoxic drugs: NSAIDs, aminoglycosides, ciclosporin, tacrolimus, amphotericin B",
+  "severity": "major",
+  "effect": "Additive nephrotoxicity"
+ },
+ {
+  "drug": "Aciclovir (Acyclovir)",
+  "drug_slug": "acyclovir",
+  "interacts_with": "Mycophenolate",
+  "severity": "moderate",
+  "effect": "Mutual increase in levels"
+ },
+ {
+  "drug": "Aciclovir (Acyclovir)",
+  "drug_slug": "acyclovir",
+  "interacts_with": "Theophylline",
+  "severity": "moderate",
+  "effect": "Raised theophylline levels"
+ },
+ {
+  "drug": "Aciclovir (Acyclovir)",
+  "drug_slug": "acyclovir",
+  "interacts_with": "Zidovudine",
+  "severity": "minor",
+  "effect": "Possible additive drowsiness and lethargy"
+ },
+ {
+  "drug": "Valaciclovir (Valacyclovir)",
+  "drug_slug": "valacyclovir",
+  "interacts_with": "Probenecid and cimetidine",
+  "severity": "moderate",
+  "effect": "Reduce renal clearance and raise aciclovir levels"
+ },
+ {
+  "drug": "Valaciclovir (Valacyclovir)",
+  "drug_slug": "valacyclovir",
+  "interacts_with": "Nephrotoxic drugs: NSAIDs, aminoglycosides, ciclosporin, tacrolimus",
+  "severity": "major",
+  "effect": "Additive nephrotoxicity"
+ },
+ {
+  "drug": "Valaciclovir (Valacyclovir)",
+  "drug_slug": "valacyclovir",
+  "interacts_with": "Mycophenolate",
+  "severity": "moderate",
+  "effect": "Mutual increase in levels"
+ },
+ {
+  "drug": "Oseltamivir",
+  "drug_slug": "oseltamivir",
+  "interacts_with": "Live attenuated influenza vaccine",
+  "severity": "moderate",
+  "effect": "Antiviral may reduce vaccine effectiveness; separate by 2 weeks before or 48 hours after"
+ },
+ {
+  "drug": "Oseltamivir",
+  "drug_slug": "oseltamivir",
+  "interacts_with": "Probenecid",
+  "severity": "moderate",
+  "effect": "Raises oseltamivir carboxylate levels by halving renal clearance"
+ },
+ {
+  "drug": "Oseltamivir",
+  "drug_slug": "oseltamivir",
+  "interacts_with": "Warfarin",
+  "severity": "minor",
+  "effect": "Occasional INR changes reported; monitor"
+ },
+ {
+  "drug": "Hydroxychloroquine",
+  "drug_slug": "hydroxychloroquine",
+  "interacts_with": "Digoxin",
+  "severity": "moderate",
+  "effect": "Raised digoxin levels"
+ },
+ {
+  "drug": "Hydroxychloroquine",
+  "drug_slug": "hydroxychloroquine",
+  "interacts_with": "Insulin and oral hypoglycaemics",
+  "severity": "major",
+  "effect": "Enhanced glucose lowering with risk of hypoglycaemia"
+ },
+ {
+  "drug": "Hydroxychloroquine",
+  "drug_slug": "hydroxychloroquine",
+  "interacts_with": "QT-prolonging drugs: azithromycin, fluoroquinolones, antipsychotics, amiodarone, ondansetron",
+  "severity": "major",
+  "effect": "Additive QT prolongation and arrhythmia risk"
+ },
+ {
+  "drug": "Hydroxychloroquine",
+  "drug_slug": "hydroxychloroquine",
+  "interacts_with": "Tamoxifen",
+  "severity": "major",
+  "effect": "Additive retinal toxicity; increases retinopathy risk about fivefold"
+ },
+ {
+  "drug": "Hydroxychloroquine",
+  "drug_slug": "hydroxychloroquine",
+  "interacts_with": "Ciclosporin",
+  "severity": "moderate",
+  "effect": "Raised ciclosporin levels"
+ },
+ {
+  "drug": "Hydroxychloroquine",
+  "drug_slug": "hydroxychloroquine",
+  "interacts_with": "Antacids and kaolin",
+  "severity": "moderate",
+  "effect": "Reduce absorption; separate by 4 hours"
+ },
+ {
+  "drug": "Hydroxychloroquine",
+  "drug_slug": "hydroxychloroquine",
+  "interacts_with": "Methotrexate",
+  "severity": "minor",
+  "effect": "Commonly combined deliberately in rheumatoid arthritis; monitor for additive toxicity"
+ },
+ {
+  "drug": "Hydroxychloroquine",
+  "drug_slug": "hydroxychloroquine",
+  "interacts_with": "Amiodarone",
+  "severity": "major",
+  "effect": "Additive QT and cardiomyopathy risk"
+ },
+ {
+  "drug": "Hydroxychloroquine",
+  "drug_slug": "hydroxychloroquine",
+  "interacts_with": "Praziquantel",
+  "severity": "moderate",
+  "effect": "Reduced praziquantel levels"
+ },
+ {
+  "drug": "Artemether + Lumefantrine",
+  "drug_slug": "artemether_lumefantrine",
+  "interacts_with": "QT-prolonging drugs: quinine, quinidine, amiodarone, antipsychotics, macrolides, fluoroquinolones, ondansetron",
+  "severity": "major",
+  "effect": "Additive QT prolongation and arrhythmia risk; avoid combining"
+ },
+ {
+  "drug": "Artemether + Lumefantrine",
+  "drug_slug": "artemether_lumefantrine",
+  "interacts_with": "Strong CYP3A4 inducers: rifampicin, efavirenz, carbamazepine, phenytoin",
+  "severity": "major",
+  "effect": "Markedly reduced lumefantrine levels and risk of treatment failure"
+ },
+ {
+  "drug": "Artemether + Lumefantrine",
+  "drug_slug": "artemether_lumefantrine",
+  "interacts_with": "Strong CYP3A4 inhibitors: ketoconazole, ritonavir, clarithromycin",
+  "severity": "major",
+  "effect": "Raised levels and QT risk"
+ },
+ {
+  "drug": "Artemether + Lumefantrine",
+  "drug_slug": "artemether_lumefantrine",
+  "interacts_with": "Hormonal contraceptives",
+  "severity": "moderate",
+  "effect": "Possible reduced contraceptive efficacy"
+ },
+ {
+  "drug": "Artemether + Lumefantrine",
+  "drug_slug": "artemether_lumefantrine",
+  "interacts_with": "Grapefruit juice",
+  "severity": "moderate",
+  "effect": "Raises lumefantrine levels"
+ },
+ {
+  "drug": "Artemether + Lumefantrine",
+  "drug_slug": "artemether_lumefantrine",
+  "interacts_with": "Metoprolol, imipramine, amitriptyline (CYP2D6 substrates)",
+  "severity": "moderate",
+  "effect": "Levels may rise"
+ },
+ {
+  "drug": "Albendazole",
+  "drug_slug": "albendazole",
+  "interacts_with": "Dexamethasone",
+  "severity": "moderate",
+  "effect": "Raises albendazole sulphoxide levels by about 50 percent; the combination is used deliberately in neurocysticercosis"
+ },
+ {
+  "drug": "Albendazole",
+  "drug_slug": "albendazole",
+  "interacts_with": "Praziquantel",
+  "severity": "moderate",
+  "effect": "Mutual increase in levels; often combined intentionally"
+ },
+ {
+  "drug": "Albendazole",
+  "drug_slug": "albendazole",
+  "interacts_with": "Cimetidine",
+  "severity": "moderate",
+  "effect": "Raises albendazole levels"
+ },
+ {
+  "drug": "Albendazole",
+  "drug_slug": "albendazole",
+  "interacts_with": "Carbamazepine, phenytoin, phenobarbital",
+  "severity": "moderate",
+  "effect": "Enzyme induction lowers albendazole levels and may cause treatment failure in tissue infection"
+ },
+ {
+  "drug": "Albendazole",
+  "drug_slug": "albendazole",
+  "interacts_with": "Ritonavir",
+  "severity": "moderate",
+  "effect": "Reduced albendazole levels"
+ },
+ {
+  "drug": "Ivermectin",
+  "drug_slug": "ivermectin",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "Occasional reports of raised INR; monitor"
+ },
+ {
+  "drug": "Ivermectin",
+  "drug_slug": "ivermectin",
+  "interacts_with": "P-glycoprotein inhibitors such as ciclosporin, verapamil, quinidine, ritonavir",
+  "severity": "moderate",
+  "effect": "May increase brain penetration and neurotoxicity risk"
+ },
+ {
+  "drug": "Ivermectin",
+  "drug_slug": "ivermectin",
+  "interacts_with": "Benzodiazepines and other GABAergic drugs",
+  "severity": "minor",
+  "effect": "Theoretical additive CNS depression"
+ },
+ {
+  "drug": "Ivermectin",
+  "drug_slug": "ivermectin",
+  "interacts_with": "Barbiturates and valproate",
+  "severity": "minor",
+  "effect": "Theoretical additive GABAergic effect"
+ },
+ {
+  "drug": "Permethrin",
+  "drug_slug": "permethrin",
+  "interacts_with": "Topical corticosteroids",
+  "severity": "moderate",
+  "effect": "Can mask scabies and allow it to spread; treat the scabies first, then use steroid for residual itch if needed"
+ },
+ {
+  "drug": "Permethrin",
+  "drug_slug": "permethrin",
+  "interacts_with": "Other topical treatments on the same area",
+  "severity": "minor",
+  "effect": "Apply separately and avoid layering products"
+ },
+ {
+  "drug": "Metformin",
+  "drug_slug": "metformin",
+  "interacts_with": "Iodinated contrast media",
+  "severity": "major",
+  "effect": "Risk of contrast-induced renal impairment causing metformin accumulation and lactic acidosis; withhold metformin at the time of imaging and for 48 hours, then recheck renal function"
+ },
+ {
+  "drug": "Metformin",
+  "drug_slug": "metformin",
+  "interacts_with": "Alcohol",
+  "severity": "major",
+  "effect": "Increases the risk of lactic acidosis and of hypoglycaemia; avoid binge drinking"
+ },
+ {
+  "drug": "Metformin",
+  "drug_slug": "metformin",
+  "interacts_with": "Diuretics, ACE inhibitors, ARBs and NSAIDs",
+  "severity": "major",
+  "effect": "Can precipitate acute kidney injury and thus metformin accumulation, especially when combined during illness"
+ },
+ {
+  "drug": "Metformin",
+  "drug_slug": "metformin",
+  "interacts_with": "Cimetidine, dolutegravir, ranolazine, vandetanib",
+  "severity": "moderate",
+  "effect": "Inhibit renal tubular secretion of metformin and raise its levels"
+ },
+ {
+  "drug": "Metformin",
+  "drug_slug": "metformin",
+  "interacts_with": "Insulin and sulfonylureas",
+  "severity": "moderate",
+  "effect": "Added hypoglycaemia risk; doses may need reducing"
+ },
+ {
+  "drug": "Metformin",
+  "drug_slug": "metformin",
+  "interacts_with": "Corticosteroids, thiazides, antipsychotics",
+  "severity": "moderate",
+  "effect": "Raise blood glucose and reduce metformin's effect"
+ },
+ {
+  "drug": "Metformin",
+  "drug_slug": "metformin",
+  "interacts_with": "Topiramate and acetazolamide",
+  "severity": "moderate",
+  "effect": "Additive risk of metabolic acidosis"
+ },
+ {
+  "drug": "Glimepiride",
+  "drug_slug": "glimepiride",
+  "interacts_with": "Insulin and other glucose-lowering drugs",
+  "severity": "major",
+  "effect": "Additive hypoglycaemia; reduce doses when combining"
+ },
+ {
+  "drug": "Glimepiride",
+  "drug_slug": "glimepiride",
+  "interacts_with": "Fluconazole, miconazole and other azoles",
+  "severity": "major",
+  "effect": "Inhibit CYP2C9 and markedly raise glimepiride levels, causing severe hypoglycaemia"
+ },
+ {
+  "drug": "Glimepiride",
+  "drug_slug": "glimepiride",
+  "interacts_with": "Co-trimoxazole",
+  "severity": "major",
+  "effect": "Inhibits CYP2C9 and raises hypoglycaemia risk"
+ },
+ {
+  "drug": "Glimepiride",
+  "drug_slug": "glimepiride",
+  "interacts_with": "Fluoroquinolones",
+  "severity": "major",
+  "effect": "Can cause marked hypoglycaemia"
+ },
+ {
+  "drug": "Glimepiride",
+  "drug_slug": "glimepiride",
+  "interacts_with": "Beta blockers, particularly non-selective",
+  "severity": "major",
+  "effect": "Mask the warning symptoms of hypoglycaemia such as tremor and palpitations, leaving sweating as the only clue"
+ },
+ {
+  "drug": "Glimepiride",
+  "drug_slug": "glimepiride",
+  "interacts_with": "Alcohol",
+  "severity": "major",
+  "effect": "Enhances and prolongs hypoglycaemia and impairs the warning symptoms"
+ },
+ {
+  "drug": "Glimepiride",
+  "drug_slug": "glimepiride",
+  "interacts_with": "NSAIDs, salicylates, warfarin, sulfonamides",
+  "severity": "moderate",
+  "effect": "Displace glimepiride from protein binding and increase its effect"
+ },
+ {
+  "drug": "Glimepiride",
+  "drug_slug": "glimepiride",
+  "interacts_with": "Rifampicin, carbamazepine, phenytoin",
+  "severity": "moderate",
+  "effect": "Enzyme induction reduces glimepiride levels and glycaemic control"
+ },
+ {
+  "drug": "Glimepiride",
+  "drug_slug": "glimepiride",
+  "interacts_with": "Corticosteroids, thiazides, antipsychotics, oral contraceptives",
+  "severity": "moderate",
+  "effect": "Raise blood glucose and antagonise glimepiride"
+ },
+ {
+  "drug": "Glimepiride",
+  "drug_slug": "glimepiride",
+  "interacts_with": "ACE inhibitors",
+  "severity": "moderate",
+  "effect": "May enhance glucose lowering"
+ },
+ {
+  "drug": "Gliclazide",
+  "drug_slug": "gliclazide",
+  "interacts_with": "Miconazole, including oral gel",
+  "severity": "contraindicated",
+  "effect": "Markedly potentiates gliclazide with severe hypoglycaemia; contraindicated"
+ },
+ {
+  "drug": "Gliclazide",
+  "drug_slug": "gliclazide",
+  "interacts_with": "Fluconazole and other azoles",
+  "severity": "major",
+  "effect": "Raise gliclazide levels and hypoglycaemia risk"
+ },
+ {
+  "drug": "Gliclazide",
+  "drug_slug": "gliclazide",
+  "interacts_with": "Insulin and other glucose-lowering drugs",
+  "severity": "major",
+  "effect": "Additive hypoglycaemia"
+ },
+ {
+  "drug": "Gliclazide",
+  "drug_slug": "gliclazide",
+  "interacts_with": "Beta blockers",
+  "severity": "major",
+  "effect": "Mask hypoglycaemia warning symptoms"
+ },
+ {
+  "drug": "Gliclazide",
+  "drug_slug": "gliclazide",
+  "interacts_with": "Alcohol",
+  "severity": "major",
+  "effect": "Prolongs hypoglycaemia and masks its symptoms"
+ },
+ {
+  "drug": "Gliclazide",
+  "drug_slug": "gliclazide",
+  "interacts_with": "Co-trimoxazole and fluoroquinolones",
+  "severity": "major",
+  "effect": "Increase hypoglycaemia risk"
+ },
+ {
+  "drug": "Gliclazide",
+  "drug_slug": "gliclazide",
+  "interacts_with": "Corticosteroids, thiazides, antipsychotics",
+  "severity": "moderate",
+  "effect": "Raise blood glucose"
+ },
+ {
+  "drug": "Gliclazide",
+  "drug_slug": "gliclazide",
+  "interacts_with": "Rifampicin and enzyme inducers",
+  "severity": "moderate",
+  "effect": "Reduce gliclazide effect"
+ },
+ {
+  "drug": "Gliclazide",
+  "drug_slug": "gliclazide",
+  "interacts_with": "NSAIDs and warfarin",
+  "severity": "moderate",
+  "effect": "Protein binding displacement increases effect"
+ },
+ {
+  "drug": "Sitagliptin",
+  "drug_slug": "sitagliptin",
+  "interacts_with": "Sulfonylureas and insulin",
+  "severity": "moderate",
+  "effect": "Increased hypoglycaemia risk; reduce the dose of the sulfonylurea or insulin when adding sitagliptin"
+ },
+ {
+  "drug": "Sitagliptin",
+  "drug_slug": "sitagliptin",
+  "interacts_with": "Digoxin",
+  "severity": "minor",
+  "effect": "Small rise in digoxin levels; clinically minor"
+ },
+ {
+  "drug": "Sitagliptin",
+  "drug_slug": "sitagliptin",
+  "interacts_with": "ACE inhibitors",
+  "severity": "moderate",
+  "effect": "Possible additive risk of angioedema"
+ },
+ {
+  "drug": "Sitagliptin",
+  "drug_slug": "sitagliptin",
+  "interacts_with": "Ciclosporin",
+  "severity": "minor",
+  "effect": "Modest rise in sitagliptin levels"
+ },
+ {
+  "drug": "Dapagliflozin",
+  "drug_slug": "dapagliflozin",
+  "interacts_with": "Diuretics, particularly loop diuretics",
+  "severity": "major",
+  "effect": "Additive volume depletion, hypotension and risk of acute kidney injury; the diuretic dose often needs reducing"
+ },
+ {
+  "drug": "Dapagliflozin",
+  "drug_slug": "dapagliflozin",
+  "interacts_with": "Insulin and sulfonylureas",
+  "severity": "major",
+  "effect": "Increased hypoglycaemia risk; reduce their dose, but avoid cutting insulin too sharply because that precipitates ketoacidosis"
+ },
+ {
+  "drug": "Dapagliflozin",
+  "drug_slug": "dapagliflozin",
+  "interacts_with": "ACE inhibitors and ARBs",
+  "severity": "moderate",
+  "effect": "Additive blood pressure lowering and initial eGFR dip; usually used together deliberately for renal protection"
+ },
+ {
+  "drug": "Dapagliflozin",
+  "drug_slug": "dapagliflozin",
+  "interacts_with": "NSAIDs",
+  "severity": "moderate",
+  "effect": "Additive risk of acute kidney injury"
+ },
+ {
+  "drug": "Dapagliflozin",
+  "drug_slug": "dapagliflozin",
+  "interacts_with": "Lithium",
+  "severity": "moderate",
+  "effect": "Reduced lithium levels through increased excretion; monitor"
+ },
+ {
+  "drug": "Dapagliflozin",
+  "drug_slug": "dapagliflozin",
+  "interacts_with": "Rifampicin",
+  "severity": "minor",
+  "effect": "Reduces dapagliflozin exposure"
+ },
+ {
+  "drug": "Empagliflozin",
+  "drug_slug": "empagliflozin",
+  "interacts_with": "Diuretics",
+  "severity": "major",
+  "effect": "Additive volume depletion and hypotension; reduce the diuretic dose"
+ },
+ {
+  "drug": "Empagliflozin",
+  "drug_slug": "empagliflozin",
+  "interacts_with": "Insulin and sulfonylureas",
+  "severity": "major",
+  "effect": "Increased hypoglycaemia risk; reduce their dose carefully without cutting insulin excessively"
+ },
+ {
+  "drug": "Empagliflozin",
+  "drug_slug": "empagliflozin",
+  "interacts_with": "ACE inhibitors and ARBs",
+  "severity": "moderate",
+  "effect": "Additive blood pressure effect; generally used together intentionally"
+ },
+ {
+  "drug": "Empagliflozin",
+  "drug_slug": "empagliflozin",
+  "interacts_with": "NSAIDs",
+  "severity": "moderate",
+  "effect": "Additive acute kidney injury risk"
+ },
+ {
+  "drug": "Empagliflozin",
+  "drug_slug": "empagliflozin",
+  "interacts_with": "Lithium",
+  "severity": "moderate",
+  "effect": "Reduced lithium levels"
+ },
+ {
+  "drug": "Pioglitazone",
+  "drug_slug": "pioglitazone",
+  "interacts_with": "Insulin",
+  "severity": "major",
+  "effect": "Markedly increased risk of oedema and heart failure; combine with caution and at reduced insulin dose"
+ },
+ {
+  "drug": "Pioglitazone",
+  "drug_slug": "pioglitazone",
+  "interacts_with": "Gemfibrozil",
+  "severity": "major",
+  "effect": "Strong CYP2C8 inhibition more than doubles pioglitazone exposure; limit pioglitazone to 15 mg daily"
+ },
+ {
+  "drug": "Pioglitazone",
+  "drug_slug": "pioglitazone",
+  "interacts_with": "Rifampicin",
+  "severity": "moderate",
+  "effect": "CYP2C8 induction substantially reduces pioglitazone levels and effect"
+ },
+ {
+  "drug": "Pioglitazone",
+  "drug_slug": "pioglitazone",
+  "interacts_with": "NSAIDs",
+  "severity": "moderate",
+  "effect": "Additive fluid retention"
+ },
+ {
+  "drug": "Pioglitazone",
+  "drug_slug": "pioglitazone",
+  "interacts_with": "Oral contraceptives",
+  "severity": "moderate",
+  "effect": "Possible reduced contraceptive levels"
+ },
+ {
+  "drug": "Pioglitazone",
+  "drug_slug": "pioglitazone",
+  "interacts_with": "Sulfonylureas and insulin",
+  "severity": "moderate",
+  "effect": "Hypoglycaemia risk from the combination"
+ },
+ {
+  "drug": "Insulin glargine",
+  "drug_slug": "insulin_glargine",
+  "interacts_with": "Sulfonylureas, meglitinides, GLP-1 agonists, SGLT2 inhibitors",
+  "severity": "major",
+  "effect": "Additive glucose lowering; insulin dose usually needs reducing"
+ },
+ {
+  "drug": "Insulin glargine",
+  "drug_slug": "insulin_glargine",
+  "interacts_with": "Beta blockers",
+  "severity": "major",
+  "effect": "Mask the adrenergic warning symptoms of hypoglycaemia and may prolong it"
+ },
+ {
+  "drug": "Insulin glargine",
+  "drug_slug": "insulin_glargine",
+  "interacts_with": "Alcohol",
+  "severity": "major",
+  "effect": "Unpredictable effect, often delayed hypoglycaemia several hours later"
+ },
+ {
+  "drug": "Insulin glargine",
+  "drug_slug": "insulin_glargine",
+  "interacts_with": "Corticosteroids",
+  "severity": "major",
+  "effect": "Substantially raise insulin requirements; anticipate dose increases when steroids start and reductions when they stop"
+ },
+ {
+  "drug": "Insulin glargine",
+  "drug_slug": "insulin_glargine",
+  "interacts_with": "Thiazide and loop diuretics, thyroid hormone, antipsychotics, oral contraceptives",
+  "severity": "moderate",
+  "effect": "Raise blood glucose and insulin requirements"
+ },
+ {
+  "drug": "Insulin glargine",
+  "drug_slug": "insulin_glargine",
+  "interacts_with": "ACE inhibitors, ARBs, fibrates, fluoxetine, MAO inhibitors",
+  "severity": "moderate",
+  "effect": "May enhance glucose lowering"
+ },
+ {
+  "drug": "Insulin glargine",
+  "drug_slug": "insulin_glargine",
+  "interacts_with": "Pioglitazone",
+  "severity": "major",
+  "effect": "Increased risk of oedema and heart failure in combination"
+ },
+ {
+  "drug": "Regular (soluble) human insulin",
+  "drug_slug": "insulin_regular",
+  "interacts_with": "Other glucose-lowering drugs",
+  "severity": "major",
+  "effect": "Additive hypoglycaemia; reduce doses"
+ },
+ {
+  "drug": "Regular (soluble) human insulin",
+  "drug_slug": "insulin_regular",
+  "interacts_with": "Beta blockers",
+  "severity": "major",
+  "effect": "Mask hypoglycaemia warning symptoms and may prolong episodes"
+ },
+ {
+  "drug": "Regular (soluble) human insulin",
+  "drug_slug": "insulin_regular",
+  "interacts_with": "Alcohol",
+  "severity": "major",
+  "effect": "Unpredictable, often delayed hypoglycaemia"
+ },
+ {
+  "drug": "Regular (soluble) human insulin",
+  "drug_slug": "insulin_regular",
+  "interacts_with": "Corticosteroids",
+  "severity": "major",
+  "effect": "Raise insulin requirements substantially"
+ },
+ {
+  "drug": "Regular (soluble) human insulin",
+  "drug_slug": "insulin_regular",
+  "interacts_with": "Thiazides, thyroid hormone, antipsychotics, sympathomimetics",
+  "severity": "moderate",
+  "effect": "Raise glucose and insulin requirements"
+ },
+ {
+  "drug": "Regular (soluble) human insulin",
+  "drug_slug": "insulin_regular",
+  "interacts_with": "ACE inhibitors, fibrates, MAO inhibitors, salicylates",
+  "severity": "moderate",
+  "effect": "May enhance glucose lowering"
+ },
+ {
+  "drug": "Oral Rehydration Salts (ORS)",
+  "drug_slug": "ors",
+  "interacts_with": "Antimotility drugs such as loperamide in children",
+  "severity": "major",
+  "effect": "Not recommended in young children with acute diarrhoea; risk of ileus and masking fluid loss"
+ },
+ {
+  "drug": "Oral Rehydration Salts (ORS)",
+  "drug_slug": "ors",
+  "interacts_with": "Potassium-sparing diuretics and ACE inhibitors",
+  "severity": "moderate",
+  "effect": "ORS contains potassium; consider in renal impairment"
+ },
+ {
+  "drug": "Oral Rehydration Salts (ORS)",
+  "drug_slug": "ors",
+  "interacts_with": "Milk or juice as the diluent",
+  "severity": "moderate",
+  "effect": "Alters osmolarity and electrolyte content; use water only"
+ },
+ {
+  "drug": "Amlodipine",
+  "drug_slug": "amlodipine",
+  "interacts_with": "Simvastatin",
+  "severity": "moderate",
+  "effect": "Amlodipine raises simvastatin levels; limit simvastatin to 20 mg daily"
+ },
+ {
+  "drug": "Amlodipine",
+  "drug_slug": "amlodipine",
+  "interacts_with": "Clarithromycin and erythromycin",
+  "severity": "major",
+  "effect": "CYP3A4 inhibition raises amlodipine levels causing profound hypotension and acute kidney injury, especially in the elderly"
+ },
+ {
+  "drug": "Amlodipine",
+  "drug_slug": "amlodipine",
+  "interacts_with": "Itraconazole and ketoconazole",
+  "severity": "major",
+  "effect": "Raised amlodipine levels and hypotension"
+ },
+ {
+  "drug": "Amlodipine",
+  "drug_slug": "amlodipine",
+  "interacts_with": "Diltiazem",
+  "severity": "moderate",
+  "effect": "Raises amlodipine levels"
+ },
+ {
+  "drug": "Amlodipine",
+  "drug_slug": "amlodipine",
+  "interacts_with": "Grapefruit juice",
+  "severity": "moderate",
+  "effect": "Modest increase in amlodipine levels"
+ },
+ {
+  "drug": "Amlodipine",
+  "drug_slug": "amlodipine",
+  "interacts_with": "Rifampicin, carbamazepine, phenytoin, St John's wort",
+  "severity": "moderate",
+  "effect": "Enzyme induction substantially reduces amlodipine levels and blood pressure control"
+ },
+ {
+  "drug": "Amlodipine",
+  "drug_slug": "amlodipine",
+  "interacts_with": "Ciclosporin and tacrolimus",
+  "severity": "moderate",
+  "effect": "Raised levels of the immunosuppressant"
+ },
+ {
+  "drug": "Amlodipine",
+  "drug_slug": "amlodipine",
+  "interacts_with": "Sildenafil and other PDE5 inhibitors",
+  "severity": "moderate",
+  "effect": "Additive hypotension"
+ },
+ {
+  "drug": "Amlodipine",
+  "drug_slug": "amlodipine",
+  "interacts_with": "NSAIDs",
+  "severity": "moderate",
+  "effect": "Reduced antihypertensive effect"
+ },
+ {
+  "drug": "Telmisartan",
+  "drug_slug": "telmisartan",
+  "interacts_with": "ACE inhibitors and aliskiren",
+  "severity": "major",
+  "effect": "Dual blockade causes hyperkalaemia, hypotension and renal failure with no added benefit; avoid"
+ },
+ {
+  "drug": "Telmisartan",
+  "drug_slug": "telmisartan",
+  "interacts_with": "Potassium-sparing diuretics such as spironolactone, potassium supplements, trimethoprim",
+  "severity": "major",
+  "effect": "Serious hyperkalaemia"
+ },
+ {
+  "drug": "Telmisartan",
+  "drug_slug": "telmisartan",
+  "interacts_with": "NSAIDs",
+  "severity": "major",
+  "effect": "Reduced antihypertensive effect and substantially increased risk of acute kidney injury, especially with a diuretic"
+ },
+ {
+  "drug": "Telmisartan",
+  "drug_slug": "telmisartan",
+  "interacts_with": "Lithium",
+  "severity": "major",
+  "effect": "Reduced lithium clearance and toxicity"
+ },
+ {
+  "drug": "Telmisartan",
+  "drug_slug": "telmisartan",
+  "interacts_with": "Digoxin",
+  "severity": "moderate",
+  "effect": "Telmisartan raises digoxin levels by about 20 percent"
+ },
+ {
+  "drug": "Telmisartan",
+  "drug_slug": "telmisartan",
+  "interacts_with": "Diuretics",
+  "severity": "moderate",
+  "effect": "Additive hypotension, particularly with the first dose"
+ },
+ {
+  "drug": "Telmisartan",
+  "drug_slug": "telmisartan",
+  "interacts_with": "Ciclosporin and tacrolimus",
+  "severity": "moderate",
+  "effect": "Additive hyperkalaemia and nephrotoxicity"
+ },
+ {
+  "drug": "Losartan",
+  "drug_slug": "losartan",
+  "interacts_with": "ACE inhibitors and aliskiren",
+  "severity": "major",
+  "effect": "Hyperkalaemia and renal failure without benefit; avoid"
+ },
+ {
+  "drug": "Losartan",
+  "drug_slug": "losartan",
+  "interacts_with": "Potassium-sparing diuretics, potassium supplements, trimethoprim",
+  "severity": "major",
+  "effect": "Hyperkalaemia"
+ },
+ {
+  "drug": "Losartan",
+  "drug_slug": "losartan",
+  "interacts_with": "NSAIDs",
+  "severity": "major",
+  "effect": "Reduced effect and increased risk of acute kidney injury"
+ },
+ {
+  "drug": "Losartan",
+  "drug_slug": "losartan",
+  "interacts_with": "Lithium",
+  "severity": "major",
+  "effect": "Raised lithium levels"
+ },
+ {
+  "drug": "Losartan",
+  "drug_slug": "losartan",
+  "interacts_with": "Fluconazole",
+  "severity": "moderate",
+  "effect": "Inhibits conversion to the active metabolite, reducing antihypertensive effect"
+ },
+ {
+  "drug": "Losartan",
+  "drug_slug": "losartan",
+  "interacts_with": "Rifampicin",
+  "severity": "moderate",
+  "effect": "Reduces losartan and active metabolite levels"
+ },
+ {
+  "drug": "Losartan",
+  "drug_slug": "losartan",
+  "interacts_with": "Diuretics",
+  "severity": "moderate",
+  "effect": "Additive hypotension"
+ },
+ {
+  "drug": "Ramipril",
+  "drug_slug": "ramipril",
+  "interacts_with": "ARBs and aliskiren",
+  "severity": "major",
+  "effect": "Dual blockade causes hyperkalaemia and renal failure with no benefit; avoid"
+ },
+ {
+  "drug": "Ramipril",
+  "drug_slug": "ramipril",
+  "interacts_with": "Sacubitril-valsartan",
+  "severity": "contraindicated",
+  "effect": "Contraindicated together; 36-hour washout required because of angioedema risk"
+ },
+ {
+  "drug": "Ramipril",
+  "drug_slug": "ramipril",
+  "interacts_with": "Potassium-sparing diuretics, potassium supplements, trimethoprim",
+  "severity": "major",
+  "effect": "Serious hyperkalaemia"
+ },
+ {
+  "drug": "Ramipril",
+  "drug_slug": "ramipril",
+  "interacts_with": "NSAIDs",
+  "severity": "major",
+  "effect": "Reduced antihypertensive effect and markedly increased risk of acute kidney injury with a diuretic"
+ },
+ {
+  "drug": "Ramipril",
+  "drug_slug": "ramipril",
+  "interacts_with": "Lithium",
+  "severity": "major",
+  "effect": "Raised lithium levels and toxicity"
+ },
+ {
+  "drug": "Ramipril",
+  "drug_slug": "ramipril",
+  "interacts_with": "Diuretics",
+  "severity": "moderate",
+  "effect": "First-dose hypotension; consider pausing the diuretic or starting at a low dose at bedtime"
+ },
+ {
+  "drug": "Ramipril",
+  "drug_slug": "ramipril",
+  "interacts_with": "Allopurinol, immunosuppressants, cytostatics",
+  "severity": "moderate",
+  "effect": "Increased risk of leucopenia"
+ },
+ {
+  "drug": "Ramipril",
+  "drug_slug": "ramipril",
+  "interacts_with": "Insulin and oral hypoglycaemics",
+  "severity": "moderate",
+  "effect": "May enhance glucose lowering"
+ },
+ {
+  "drug": "Ramipril",
+  "drug_slug": "ramipril",
+  "interacts_with": "Gliptins",
+  "severity": "moderate",
+  "effect": "Possible additive angioedema risk"
+ },
+ {
+  "drug": "Enalapril",
+  "drug_slug": "enalapril",
+  "interacts_with": "ARBs and aliskiren",
+  "severity": "major",
+  "effect": "Avoid dual blockade"
+ },
+ {
+  "drug": "Enalapril",
+  "drug_slug": "enalapril",
+  "interacts_with": "Sacubitril-valsartan",
+  "severity": "contraindicated",
+  "effect": "Contraindicated; 36-hour washout"
+ },
+ {
+  "drug": "Enalapril",
+  "drug_slug": "enalapril",
+  "interacts_with": "Potassium-sparing diuretics, potassium supplements, trimethoprim",
+  "severity": "major",
+  "effect": "Hyperkalaemia"
+ },
+ {
+  "drug": "Enalapril",
+  "drug_slug": "enalapril",
+  "interacts_with": "NSAIDs",
+  "severity": "major",
+  "effect": "Reduced effect and risk of acute kidney injury"
+ },
+ {
+  "drug": "Enalapril",
+  "drug_slug": "enalapril",
+  "interacts_with": "Lithium",
+  "severity": "major",
+  "effect": "Raised lithium levels"
+ },
+ {
+  "drug": "Enalapril",
+  "drug_slug": "enalapril",
+  "interacts_with": "Diuretics",
+  "severity": "moderate",
+  "effect": "First-dose hypotension"
+ },
+ {
+  "drug": "Enalapril",
+  "drug_slug": "enalapril",
+  "interacts_with": "Allopurinol and immunosuppressants",
+  "severity": "moderate",
+  "effect": "Risk of leucopenia"
+ },
+ {
+  "drug": "Metoprolol",
+  "drug_slug": "metoprolol",
+  "interacts_with": "Verapamil and diltiazem",
+  "severity": "major",
+  "effect": "Additive negative inotropic and conduction effects with risk of severe bradycardia, heart block and heart failure; intravenous verapamil with a beta blocker can be fatal"
+ },
+ {
+  "drug": "Metoprolol",
+  "drug_slug": "metoprolol",
+  "interacts_with": "Digoxin",
+  "severity": "moderate",
+  "effect": "Additive atrioventricular blockade and bradycardia"
+ },
+ {
+  "drug": "Metoprolol",
+  "drug_slug": "metoprolol",
+  "interacts_with": "Amiodarone",
+  "severity": "major",
+  "effect": "Additive bradycardia and conduction delay"
+ },
+ {
+  "drug": "Metoprolol",
+  "drug_slug": "metoprolol",
+  "interacts_with": "Clonidine",
+  "severity": "major",
+  "effect": "Abrupt clonidine withdrawal while on a beta blocker causes severe rebound hypertension; withdraw the beta blocker first"
+ },
+ {
+  "drug": "Metoprolol",
+  "drug_slug": "metoprolol",
+  "interacts_with": "Insulin and sulfonylureas",
+  "severity": "major",
+  "effect": "Mask hypoglycaemia symptoms and may prolong episodes"
+ },
+ {
+  "drug": "Metoprolol",
+  "drug_slug": "metoprolol",
+  "interacts_with": "Fluoxetine, paroxetine, bupropion, terbinafine, quinidine (CYP2D6 inhibitors)",
+  "severity": "major",
+  "effect": "Markedly raise metoprolol levels and risk bradycardia"
+ },
+ {
+  "drug": "Metoprolol",
+  "drug_slug": "metoprolol",
+  "interacts_with": "NSAIDs",
+  "severity": "moderate",
+  "effect": "Reduce antihypertensive effect"
+ },
+ {
+  "drug": "Metoprolol",
+  "drug_slug": "metoprolol",
+  "interacts_with": "Adrenaline",
+  "severity": "moderate",
+  "effect": "Unopposed alpha effect can cause severe hypertension; relevant in anaphylaxis management"
+ },
+ {
+  "drug": "Metoprolol",
+  "drug_slug": "metoprolol",
+  "interacts_with": "Rifampicin",
+  "severity": "moderate",
+  "effect": "Reduces metoprolol levels"
+ },
+ {
+  "drug": "Atenolol",
+  "drug_slug": "atenolol",
+  "interacts_with": "Verapamil and diltiazem",
+  "severity": "major",
+  "effect": "Severe bradycardia, heart block and heart failure"
+ },
+ {
+  "drug": "Atenolol",
+  "drug_slug": "atenolol",
+  "interacts_with": "Digoxin",
+  "severity": "moderate",
+  "effect": "Additive bradycardia and atrioventricular block"
+ },
+ {
+  "drug": "Atenolol",
+  "drug_slug": "atenolol",
+  "interacts_with": "Amiodarone",
+  "severity": "major",
+  "effect": "Additive bradycardia"
+ },
+ {
+  "drug": "Atenolol",
+  "drug_slug": "atenolol",
+  "interacts_with": "Clonidine",
+  "severity": "major",
+  "effect": "Severe rebound hypertension if clonidine is stopped abruptly; withdraw the beta blocker first"
+ },
+ {
+  "drug": "Atenolol",
+  "drug_slug": "atenolol",
+  "interacts_with": "Insulin and sulfonylureas",
+  "severity": "major",
+  "effect": "Mask hypoglycaemia symptoms; also worsen glucose tolerance"
+ },
+ {
+  "drug": "Atenolol",
+  "drug_slug": "atenolol",
+  "interacts_with": "NSAIDs",
+  "severity": "moderate",
+  "effect": "Reduced antihypertensive effect"
+ },
+ {
+  "drug": "Atenolol",
+  "drug_slug": "atenolol",
+  "interacts_with": "Adrenaline",
+  "severity": "moderate",
+  "effect": "Unopposed alpha stimulation with hypertension"
+ },
+ {
+  "drug": "Propranolol",
+  "drug_slug": "propranolol",
+  "interacts_with": "Verapamil and diltiazem",
+  "severity": "major",
+  "effect": "Severe bradycardia, heart block and heart failure"
+ },
+ {
+  "drug": "Propranolol",
+  "drug_slug": "propranolol",
+  "interacts_with": "Insulin and sulfonylureas",
+  "severity": "major",
+  "effect": "Mask and prolong hypoglycaemia and impair recovery from it"
+ },
+ {
+  "drug": "Propranolol",
+  "drug_slug": "propranolol",
+  "interacts_with": "Salbutamol and other beta-2 agonists",
+  "severity": "major",
+  "effect": "Mutual antagonism; propranolol blocks bronchodilator rescue therapy"
+ },
+ {
+  "drug": "Propranolol",
+  "drug_slug": "propranolol",
+  "interacts_with": "Clonidine",
+  "severity": "major",
+  "effect": "Severe rebound hypertension on clonidine withdrawal"
+ },
+ {
+  "drug": "Propranolol",
+  "drug_slug": "propranolol",
+  "interacts_with": "Adrenaline",
+  "severity": "major",
+  "effect": "Unopposed alpha effect causing severe hypertension and reflex bradycardia; reduces the effectiveness of adrenaline in anaphylaxis"
+ },
+ {
+  "drug": "Propranolol",
+  "drug_slug": "propranolol",
+  "interacts_with": "Rizatriptan",
+  "severity": "moderate",
+  "effect": "Propranolol raises rizatriptan levels; reduce the triptan dose"
+ },
+ {
+  "drug": "Propranolol",
+  "drug_slug": "propranolol",
+  "interacts_with": "Fluoxetine, paroxetine, bupropion, terbinafine",
+  "severity": "major",
+  "effect": "CYP2D6 inhibition raises propranolol levels"
+ },
+ {
+  "drug": "Propranolol",
+  "drug_slug": "propranolol",
+  "interacts_with": "Rifampicin and smoking",
+  "severity": "moderate",
+  "effect": "Enzyme induction reduces propranolol levels"
+ },
+ {
+  "drug": "Propranolol",
+  "drug_slug": "propranolol",
+  "interacts_with": "NSAIDs",
+  "severity": "moderate",
+  "effect": "Reduced antihypertensive effect"
+ },
+ {
+  "drug": "Propranolol",
+  "drug_slug": "propranolol",
+  "interacts_with": "Lidocaine",
+  "severity": "moderate",
+  "effect": "Reduced clearance of lidocaine"
+ },
+ {
+  "drug": "Propranolol",
+  "drug_slug": "propranolol",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "Possible increased anticoagulant effect"
+ },
+ {
+  "drug": "Carvedilol",
+  "drug_slug": "carvedilol",
+  "interacts_with": "Verapamil and diltiazem",
+  "severity": "major",
+  "effect": "Severe bradycardia, heart block and heart failure"
+ },
+ {
+  "drug": "Carvedilol",
+  "drug_slug": "carvedilol",
+  "interacts_with": "Digoxin",
+  "severity": "moderate",
+  "effect": "Carvedilol raises digoxin levels by about 15 percent and adds to atrioventricular block"
+ },
+ {
+  "drug": "Carvedilol",
+  "drug_slug": "carvedilol",
+  "interacts_with": "Amiodarone",
+  "severity": "major",
+  "effect": "Additive bradycardia and raised carvedilol levels"
+ },
+ {
+  "drug": "Carvedilol",
+  "drug_slug": "carvedilol",
+  "interacts_with": "Insulin and sulfonylureas",
+  "severity": "major",
+  "effect": "Mask hypoglycaemia symptoms; carvedilol may improve insulin sensitivity"
+ },
+ {
+  "drug": "Carvedilol",
+  "drug_slug": "carvedilol",
+  "interacts_with": "Ciclosporin",
+  "severity": "moderate",
+  "effect": "Raised ciclosporin levels; monitor"
+ },
+ {
+  "drug": "Carvedilol",
+  "drug_slug": "carvedilol",
+  "interacts_with": "Fluoxetine, paroxetine, quinidine (CYP2D6 inhibitors)",
+  "severity": "moderate",
+  "effect": "Raised carvedilol levels"
+ },
+ {
+  "drug": "Carvedilol",
+  "drug_slug": "carvedilol",
+  "interacts_with": "Rifampicin",
+  "severity": "moderate",
+  "effect": "Substantially reduces carvedilol levels"
+ },
+ {
+  "drug": "Carvedilol",
+  "drug_slug": "carvedilol",
+  "interacts_with": "Clonidine",
+  "severity": "major",
+  "effect": "Rebound hypertension on clonidine withdrawal"
+ },
+ {
+  "drug": "Carvedilol",
+  "drug_slug": "carvedilol",
+  "interacts_with": "NSAIDs",
+  "severity": "moderate",
+  "effect": "Reduced antihypertensive effect and fluid retention"
+ },
+ {
+  "drug": "Hydrochlorothiazide",
+  "drug_slug": "hydrochlorothiazide",
+  "interacts_with": "Digoxin",
+  "severity": "major",
+  "effect": "Hypokalaemia markedly increases digoxin toxicity"
+ },
+ {
+  "drug": "Hydrochlorothiazide",
+  "drug_slug": "hydrochlorothiazide",
+  "interacts_with": "Lithium",
+  "severity": "major",
+  "effect": "Reduced lithium clearance with toxicity; avoid or monitor levels closely"
+ },
+ {
+  "drug": "Hydrochlorothiazide",
+  "drug_slug": "hydrochlorothiazide",
+  "interacts_with": "NSAIDs",
+  "severity": "major",
+  "effect": "Reduced diuretic and antihypertensive effect, and with an ACE inhibitor or ARB a high risk of acute kidney injury"
+ },
+ {
+  "drug": "Hydrochlorothiazide",
+  "drug_slug": "hydrochlorothiazide",
+  "interacts_with": "Corticosteroids and amphotericin B",
+  "severity": "major",
+  "effect": "Additive potassium loss"
+ },
+ {
+  "drug": "Hydrochlorothiazide",
+  "drug_slug": "hydrochlorothiazide",
+  "interacts_with": "QT-prolonging drugs",
+  "severity": "major",
+  "effect": "Hypokalaemia increases torsades de pointes risk"
+ },
+ {
+  "drug": "Hydrochlorothiazide",
+  "drug_slug": "hydrochlorothiazide",
+  "interacts_with": "ACE inhibitors and ARBs",
+  "severity": "moderate",
+  "effect": "Combination is intentional and effective, but watch for hypotension and electrolyte shifts"
+ },
+ {
+  "drug": "Hydrochlorothiazide",
+  "drug_slug": "hydrochlorothiazide",
+  "interacts_with": "Carbamazepine and SSRIs",
+  "severity": "major",
+  "effect": "Additive risk of hyponatraemia"
+ },
+ {
+  "drug": "Hydrochlorothiazide",
+  "drug_slug": "hydrochlorothiazide",
+  "interacts_with": "Allopurinol",
+  "severity": "moderate",
+  "effect": "Thiazide raises urate and antagonises it; also increased hypersensitivity risk"
+ },
+ {
+  "drug": "Hydrochlorothiazide",
+  "drug_slug": "hydrochlorothiazide",
+  "interacts_with": "Antidiabetic drugs",
+  "severity": "moderate",
+  "effect": "Reduced glycaemic control"
+ },
+ {
+  "drug": "Hydrochlorothiazide",
+  "drug_slug": "hydrochlorothiazide",
+  "interacts_with": "Calcium and vitamin D supplements",
+  "severity": "moderate",
+  "effect": "Risk of hypercalcaemia"
+ },
+ {
+  "drug": "Furosemide (Frusemide)",
+  "drug_slug": "furosemide",
+  "interacts_with": "Aminoglycosides, vancomycin, cisplatin",
+  "severity": "major",
+  "effect": "Greatly increased ototoxicity and nephrotoxicity"
+ },
+ {
+  "drug": "Furosemide (Frusemide)",
+  "drug_slug": "furosemide",
+  "interacts_with": "Digoxin",
+  "severity": "major",
+  "effect": "Hypokalaemia and hypomagnesaemia precipitate digoxin toxicity"
+ },
+ {
+  "drug": "Furosemide (Frusemide)",
+  "drug_slug": "furosemide",
+  "interacts_with": "NSAIDs",
+  "severity": "major",
+  "effect": "Blunt the diuretic response and, with an ACE inhibitor or ARB, cause acute kidney injury"
+ },
+ {
+  "drug": "Furosemide (Frusemide)",
+  "drug_slug": "furosemide",
+  "interacts_with": "Lithium",
+  "severity": "major",
+  "effect": "Reduced clearance and toxicity"
+ },
+ {
+  "drug": "Furosemide (Frusemide)",
+  "drug_slug": "furosemide",
+  "interacts_with": "ACE inhibitors and ARBs",
+  "severity": "moderate",
+  "effect": "First-dose hypotension and additive renal risk; the combination is nonetheless standard in heart failure"
+ },
+ {
+  "drug": "Furosemide (Frusemide)",
+  "drug_slug": "furosemide",
+  "interacts_with": "Corticosteroids and amphotericin B",
+  "severity": "major",
+  "effect": "Additive potassium loss"
+ },
+ {
+  "drug": "Furosemide (Frusemide)",
+  "drug_slug": "furosemide",
+  "interacts_with": "QT-prolonging drugs",
+  "severity": "major",
+  "effect": "Hypokalaemia increases arrhythmia risk"
+ },
+ {
+  "drug": "Furosemide (Frusemide)",
+  "drug_slug": "furosemide",
+  "interacts_with": "Metformin",
+  "severity": "moderate",
+  "effect": "Volume depletion can precipitate metformin accumulation and lactic acidosis"
+ },
+ {
+  "drug": "Furosemide (Frusemide)",
+  "drug_slug": "furosemide",
+  "interacts_with": "Sucralfate",
+  "severity": "moderate",
+  "effect": "Markedly reduces furosemide absorption; separate by at least 2 hours"
+ },
+ {
+  "drug": "Furosemide (Frusemide)",
+  "drug_slug": "furosemide",
+  "interacts_with": "Antidiabetic drugs",
+  "severity": "moderate",
+  "effect": "Reduced glycaemic control"
+ },
+ {
+  "drug": "Spironolactone",
+  "drug_slug": "spironolactone",
+  "interacts_with": "ACE inhibitors, ARBs, aliskiren",
+  "severity": "major",
+  "effect": "Serious hyperkalaemia; the combination is used deliberately in heart failure but demands close monitoring"
+ },
+ {
+  "drug": "Spironolactone",
+  "drug_slug": "spironolactone",
+  "interacts_with": "Potassium supplements and potassium-based salt substitutes",
+  "severity": "major",
+  "effect": "Dangerous hyperkalaemia; avoid"
+ },
+ {
+  "drug": "Spironolactone",
+  "drug_slug": "spironolactone",
+  "interacts_with": "Trimethoprim and co-trimoxazole",
+  "severity": "major",
+  "effect": "Marked hyperkalaemia, with reported sudden deaths in older patients"
+ },
+ {
+  "drug": "Spironolactone",
+  "drug_slug": "spironolactone",
+  "interacts_with": "NSAIDs",
+  "severity": "major",
+  "effect": "Reduced effect, hyperkalaemia and acute kidney injury"
+ },
+ {
+  "drug": "Spironolactone",
+  "drug_slug": "spironolactone",
+  "interacts_with": "Digoxin",
+  "severity": "moderate",
+  "effect": "Raised digoxin levels and interference with some digoxin assays"
+ },
+ {
+  "drug": "Spironolactone",
+  "drug_slug": "spironolactone",
+  "interacts_with": "Lithium",
+  "severity": "major",
+  "effect": "Reduced clearance with toxicity"
+ },
+ {
+  "drug": "Spironolactone",
+  "drug_slug": "spironolactone",
+  "interacts_with": "Heparin and low molecular weight heparin",
+  "severity": "moderate",
+  "effect": "Additive hyperkalaemia"
+ },
+ {
+  "drug": "Spironolactone",
+  "drug_slug": "spironolactone",
+  "interacts_with": "Ciclosporin and tacrolimus",
+  "severity": "major",
+  "effect": "Additive hyperkalaemia and nephrotoxicity"
+ },
+ {
+  "drug": "Atorvastatin",
+  "drug_slug": "atorvastatin",
+  "interacts_with": "Clarithromycin and erythromycin",
+  "severity": "major",
+  "effect": "Markedly raised atorvastatin levels with myopathy risk; suspend the statin or reduce the dose during the antibiotic course"
+ },
+ {
+  "drug": "Atorvastatin",
+  "drug_slug": "atorvastatin",
+  "interacts_with": "Itraconazole, ketoconazole, voriconazole",
+  "severity": "major",
+  "effect": "Raised statin levels and myopathy risk"
+ },
+ {
+  "drug": "Atorvastatin",
+  "drug_slug": "atorvastatin",
+  "interacts_with": "Gemfibrozil",
+  "severity": "major",
+  "effect": "Substantially increased rhabdomyolysis risk; avoid the combination"
+ },
+ {
+  "drug": "Atorvastatin",
+  "drug_slug": "atorvastatin",
+  "interacts_with": "Fenofibrate",
+  "severity": "moderate",
+  "effect": "Lower risk than gemfibrozil but still additive myopathy risk; the combination is sometimes used with monitoring"
+ },
+ {
+  "drug": "Atorvastatin",
+  "drug_slug": "atorvastatin",
+  "interacts_with": "Ciclosporin",
+  "severity": "major",
+  "effect": "Greatly raised statin levels; limit atorvastatin to 10 mg daily"
+ },
+ {
+  "drug": "Atorvastatin",
+  "drug_slug": "atorvastatin",
+  "interacts_with": "HIV protease inhibitors",
+  "severity": "major",
+  "effect": "Raised statin levels; dose limits apply"
+ },
+ {
+  "drug": "Atorvastatin",
+  "drug_slug": "atorvastatin",
+  "interacts_with": "Colchicine",
+  "severity": "major",
+  "effect": "Additive myopathy risk"
+ },
+ {
+  "drug": "Atorvastatin",
+  "drug_slug": "atorvastatin",
+  "interacts_with": "Grapefruit juice in large quantities",
+  "severity": "moderate",
+  "effect": "Raised statin levels"
+ },
+ {
+  "drug": "Atorvastatin",
+  "drug_slug": "atorvastatin",
+  "interacts_with": "Rifampicin",
+  "severity": "moderate",
+  "effect": "Reduces atorvastatin levels; take them simultaneously rather than apart"
+ },
+ {
+  "drug": "Atorvastatin",
+  "drug_slug": "atorvastatin",
+  "interacts_with": "Digoxin",
+  "severity": "moderate",
+  "effect": "Atorvastatin raises digoxin levels about 20 percent"
+ },
+ {
+  "drug": "Atorvastatin",
+  "drug_slug": "atorvastatin",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "Possible modest INR increase; monitor when starting"
+ },
+ {
+  "drug": "Atorvastatin",
+  "drug_slug": "atorvastatin",
+  "interacts_with": "Oral contraceptives",
+  "severity": "minor",
+  "effect": "Raised hormone levels"
+ },
+ {
+  "drug": "Rosuvastatin",
+  "drug_slug": "rosuvastatin",
+  "interacts_with": "Ciclosporin",
+  "severity": "major",
+  "effect": "Raises rosuvastatin exposure sevenfold; limit to 5 mg daily or avoid"
+ },
+ {
+  "drug": "Rosuvastatin",
+  "drug_slug": "rosuvastatin",
+  "interacts_with": "Gemfibrozil",
+  "severity": "major",
+  "effect": "Substantially increased myopathy risk; limit rosuvastatin to 10 mg or avoid"
+ },
+ {
+  "drug": "Rosuvastatin",
+  "drug_slug": "rosuvastatin",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "INR may rise; monitor when starting or changing the dose"
+ },
+ {
+  "drug": "Rosuvastatin",
+  "drug_slug": "rosuvastatin",
+  "interacts_with": "Antacids containing aluminium or magnesium",
+  "severity": "moderate",
+  "effect": "Reduce absorption; take at least 2 hours apart"
+ },
+ {
+  "drug": "Rosuvastatin",
+  "drug_slug": "rosuvastatin",
+  "interacts_with": "HIV protease inhibitors",
+  "severity": "major",
+  "effect": "Raised rosuvastatin levels; dose limits apply"
+ },
+ {
+  "drug": "Rosuvastatin",
+  "drug_slug": "rosuvastatin",
+  "interacts_with": "Colchicine",
+  "severity": "major",
+  "effect": "Additive myopathy risk"
+ },
+ {
+  "drug": "Rosuvastatin",
+  "drug_slug": "rosuvastatin",
+  "interacts_with": "Fenofibrate",
+  "severity": "moderate",
+  "effect": "Additive myopathy risk"
+ },
+ {
+  "drug": "Rosuvastatin",
+  "drug_slug": "rosuvastatin",
+  "interacts_with": "Clopidogrel",
+  "severity": "minor",
+  "effect": "Modest increase in rosuvastatin levels"
+ },
+ {
+  "drug": "Clopidogrel",
+  "drug_slug": "clopidogrel",
+  "interacts_with": "Omeprazole and esomeprazole",
+  "severity": "major",
+  "effect": "Strong CYP2C19 inhibition reduces conversion to the active metabolite and may reduce antiplatelet efficacy; prefer pantoprazole or rabeprazole"
+ },
+ {
+  "drug": "Clopidogrel",
+  "drug_slug": "clopidogrel",
+  "interacts_with": "Aspirin",
+  "severity": "major",
+  "effect": "Dual antiplatelet therapy is frequently intentional but roughly doubles major bleeding risk"
+ },
+ {
+  "drug": "Clopidogrel",
+  "drug_slug": "clopidogrel",
+  "interacts_with": "Warfarin and direct oral anticoagulants",
+  "severity": "major",
+  "effect": "Substantially increased bleeding risk; triple therapy is kept as short as possible"
+ },
+ {
+  "drug": "Clopidogrel",
+  "drug_slug": "clopidogrel",
+  "interacts_with": "NSAIDs",
+  "severity": "major",
+  "effect": "Increased gastrointestinal bleeding"
+ },
+ {
+  "drug": "Clopidogrel",
+  "drug_slug": "clopidogrel",
+  "interacts_with": "SSRIs and SNRIs",
+  "severity": "moderate",
+  "effect": "Additive platelet inhibition and bleeding risk"
+ },
+ {
+  "drug": "Clopidogrel",
+  "drug_slug": "clopidogrel",
+  "interacts_with": "Fluconazole, fluoxetine, fluvoxamine (CYP2C19 inhibitors)",
+  "severity": "moderate",
+  "effect": "Reduced clopidogrel activation"
+ },
+ {
+  "drug": "Clopidogrel",
+  "drug_slug": "clopidogrel",
+  "interacts_with": "Repaglinide",
+  "severity": "major",
+  "effect": "Clopidogrel markedly raises repaglinide levels with hypoglycaemia risk"
+ },
+ {
+  "drug": "Clopidogrel",
+  "drug_slug": "clopidogrel",
+  "interacts_with": "Rifampicin",
+  "severity": "moderate",
+  "effect": "Increases clopidogrel activation and bleeding risk"
+ },
+ {
+  "drug": "Warfarin",
+  "drug_slug": "warfarin",
+  "interacts_with": "Antibiotics: co-trimoxazole, metronidazole, ciprofloxacin, macrolides, fluconazole",
+  "severity": "major",
+  "effect": "Markedly increase INR and bleeding risk; check INR within a few days of starting any antibiotic"
+ },
+ {
+  "drug": "Warfarin",
+  "drug_slug": "warfarin",
+  "interacts_with": "Amiodarone",
+  "severity": "major",
+  "effect": "Raises INR substantially and for weeks because of its long half-life; the warfarin dose usually needs reducing by a third to a half"
+ },
+ {
+  "drug": "Warfarin",
+  "drug_slug": "warfarin",
+  "interacts_with": "NSAIDs and aspirin",
+  "severity": "major",
+  "effect": "Greatly increased gastrointestinal and overall bleeding risk"
+ },
+ {
+  "drug": "Warfarin",
+  "drug_slug": "warfarin",
+  "interacts_with": "Rifampicin, carbamazepine, phenytoin, St John's wort",
+  "severity": "major",
+  "effect": "Enzyme induction markedly reduces warfarin effect and risks thrombosis"
+ },
+ {
+  "drug": "Warfarin",
+  "drug_slug": "warfarin",
+  "interacts_with": "Vitamin K rich foods: spinach, methi, coriander, cabbage, broccoli, green tea",
+  "severity": "moderate",
+  "effect": "Reduce warfarin effect; keep intake consistent rather than avoiding them"
+ },
+ {
+  "drug": "Warfarin",
+  "drug_slug": "warfarin",
+  "interacts_with": "Alcohol",
+  "severity": "major",
+  "effect": "Binge drinking raises INR; chronic heavy use lowers it"
+ },
+ {
+  "drug": "Warfarin",
+  "drug_slug": "warfarin",
+  "interacts_with": "Paracetamol in regular high doses",
+  "severity": "moderate",
+  "effect": "Can raise INR with sustained use above 2 g daily"
+ },
+ {
+  "drug": "Warfarin",
+  "drug_slug": "warfarin",
+  "interacts_with": "Tramadol",
+  "severity": "moderate",
+  "effect": "May raise INR"
+ },
+ {
+  "drug": "Warfarin",
+  "drug_slug": "warfarin",
+  "interacts_with": "Levothyroxine",
+  "severity": "moderate",
+  "effect": "Increases warfarin effect as thyroid status changes clotting factor turnover"
+ },
+ {
+  "drug": "Warfarin",
+  "drug_slug": "warfarin",
+  "interacts_with": "Statins and fibrates",
+  "severity": "moderate",
+  "effect": "May raise INR"
+ },
+ {
+  "drug": "Warfarin",
+  "drug_slug": "warfarin",
+  "interacts_with": "Ayurvedic and herbal products including ginkgo, garlic supplements, ginseng, turmeric in large doses",
+  "severity": "major",
+  "effect": "Unpredictable effects on INR and bleeding; always disclose them"
+ },
+ {
+  "drug": "Apixaban",
+  "drug_slug": "apixaban",
+  "interacts_with": "Strong dual CYP3A4 and P-glycoprotein inhibitors: ketoconazole, itraconazole, ritonavir, clarithromycin",
+  "severity": "major",
+  "effect": "Markedly raise apixaban levels and bleeding risk; avoid or halve the dose"
+ },
+ {
+  "drug": "Apixaban",
+  "drug_slug": "apixaban",
+  "interacts_with": "Strong inducers: rifampicin, carbamazepine, phenytoin, St John's wort",
+  "severity": "major",
+  "effect": "Substantially reduce apixaban levels with risk of thrombosis; avoid the combination"
+ },
+ {
+  "drug": "Apixaban",
+  "drug_slug": "apixaban",
+  "interacts_with": "Aspirin, clopidogrel and other antiplatelets",
+  "severity": "major",
+  "effect": "Additive bleeding risk; combination therapy is kept as short as clinically possible"
+ },
+ {
+  "drug": "Apixaban",
+  "drug_slug": "apixaban",
+  "interacts_with": "NSAIDs",
+  "severity": "major",
+  "effect": "Increased gastrointestinal bleeding"
+ },
+ {
+  "drug": "Apixaban",
+  "drug_slug": "apixaban",
+  "interacts_with": "Other anticoagulants including heparin and warfarin",
+  "severity": "major",
+  "effect": "Do not combine except during a carefully managed switch"
+ },
+ {
+  "drug": "Apixaban",
+  "drug_slug": "apixaban",
+  "interacts_with": "SSRIs and SNRIs",
+  "severity": "moderate",
+  "effect": "Additive bleeding risk"
+ },
+ {
+  "drug": "Glyceryl trinitrate (Nitroglycerin)",
+  "drug_slug": "nitroglycerin",
+  "interacts_with": "Sildenafil, tadalafil, vardenafil",
+  "severity": "contraindicated",
+  "effect": "Profound and potentially fatal hypotension; absolutely contraindicated together"
+ },
+ {
+  "drug": "Glyceryl trinitrate (Nitroglycerin)",
+  "drug_slug": "nitroglycerin",
+  "interacts_with": "Riociguat",
+  "severity": "contraindicated",
+  "effect": "Severe hypotension; contraindicated"
+ },
+ {
+  "drug": "Glyceryl trinitrate (Nitroglycerin)",
+  "drug_slug": "nitroglycerin",
+  "interacts_with": "Antihypertensives, alpha blockers, calcium channel blockers",
+  "severity": "major",
+  "effect": "Additive hypotension"
+ },
+ {
+  "drug": "Glyceryl trinitrate (Nitroglycerin)",
+  "drug_slug": "nitroglycerin",
+  "interacts_with": "Alcohol",
+  "severity": "major",
+  "effect": "Additive hypotension and dizziness"
+ },
+ {
+  "drug": "Glyceryl trinitrate (Nitroglycerin)",
+  "drug_slug": "nitroglycerin",
+  "interacts_with": "Heparin",
+  "severity": "moderate",
+  "effect": "Intravenous nitroglycerin may reduce the anticoagulant effect of heparin"
+ },
+ {
+  "drug": "Glyceryl trinitrate (Nitroglycerin)",
+  "drug_slug": "nitroglycerin",
+  "interacts_with": "Tricyclic antidepressants and antipsychotics",
+  "severity": "moderate",
+  "effect": "Additive postural hypotension"
+ },
+ {
+  "drug": "Glyceryl trinitrate (Nitroglycerin)",
+  "drug_slug": "nitroglycerin",
+  "interacts_with": "Ergot alkaloids",
+  "severity": "moderate",
+  "effect": "Antagonism of the antianginal effect"
+ },
+ {
+  "drug": "Digoxin",
+  "drug_slug": "digoxin",
+  "interacts_with": "Amiodarone",
+  "severity": "major",
+  "effect": "Raises digoxin levels substantially; halve the digoxin dose and monitor levels"
+ },
+ {
+  "drug": "Digoxin",
+  "drug_slug": "digoxin",
+  "interacts_with": "Verapamil and diltiazem",
+  "severity": "major",
+  "effect": "Raise digoxin levels and add atrioventricular blockade"
+ },
+ {
+  "drug": "Digoxin",
+  "drug_slug": "digoxin",
+  "interacts_with": "Clarithromycin, erythromycin, azithromycin",
+  "severity": "major",
+  "effect": "Raise digoxin levels markedly, partly through altered gut flora and P-glycoprotein inhibition"
+ },
+ {
+  "drug": "Digoxin",
+  "drug_slug": "digoxin",
+  "interacts_with": "Diuretics causing hypokalaemia and hypomagnesaemia",
+  "severity": "major",
+  "effect": "Greatly increase digoxin toxicity at any given level"
+ },
+ {
+  "drug": "Digoxin",
+  "drug_slug": "digoxin",
+  "interacts_with": "Spironolactone",
+  "severity": "major",
+  "effect": "Raises digoxin levels and interferes with some immunoassays"
+ },
+ {
+  "drug": "Digoxin",
+  "drug_slug": "digoxin",
+  "interacts_with": "Quinidine, propafenone, dronedarone",
+  "severity": "major",
+  "effect": "Raise digoxin levels"
+ },
+ {
+  "drug": "Digoxin",
+  "drug_slug": "digoxin",
+  "interacts_with": "Beta blockers",
+  "severity": "moderate",
+  "effect": "Additive bradycardia and atrioventricular block"
+ },
+ {
+  "drug": "Digoxin",
+  "drug_slug": "digoxin",
+  "interacts_with": "Calcium salts intravenously",
+  "severity": "major",
+  "effect": "Can precipitate fatal arrhythmia in digoxin toxicity"
+ },
+ {
+  "drug": "Digoxin",
+  "drug_slug": "digoxin",
+  "interacts_with": "Ciclosporin, itraconazole, ritonavir",
+  "severity": "major",
+  "effect": "Raise digoxin levels via P-glycoprotein inhibition"
+ },
+ {
+  "drug": "Digoxin",
+  "drug_slug": "digoxin",
+  "interacts_with": "Antacids, kaolin, sucralfate, metoclopramide",
+  "severity": "moderate",
+  "effect": "Reduce digoxin absorption; separate doses"
+ },
+ {
+  "drug": "Digoxin",
+  "drug_slug": "digoxin",
+  "interacts_with": "St John's wort and rifampicin",
+  "severity": "moderate",
+  "effect": "Reduce digoxin levels and effect"
+ },
+ {
+  "drug": "Digoxin",
+  "drug_slug": "digoxin",
+  "interacts_with": "Levothyroxine",
+  "severity": "moderate",
+  "effect": "Thyroid status alters digoxin requirement"
+ },
+ {
+  "drug": "Omeprazole",
+  "drug_slug": "omeprazole",
+  "interacts_with": "Clopidogrel",
+  "severity": "major",
+  "effect": "Omeprazole inhibits CYP2C19 and reduces conversion of clopidogrel to its active form, potentially reducing antiplatelet protection; use pantoprazole or rabeprazole instead"
+ },
+ {
+  "drug": "Omeprazole",
+  "drug_slug": "omeprazole",
+  "interacts_with": "Atazanavir, rilpivirine, nelfinavir",
+  "severity": "contraindicated",
+  "effect": "Markedly reduced antiretroviral absorption; contraindicated"
+ },
+ {
+  "drug": "Omeprazole",
+  "drug_slug": "omeprazole",
+  "interacts_with": "Ketoconazole and itraconazole capsules",
+  "severity": "major",
+  "effect": "Reduced absorption because they need gastric acid; treatment can fail"
+ },
+ {
+  "drug": "Omeprazole",
+  "drug_slug": "omeprazole",
+  "interacts_with": "Methotrexate",
+  "severity": "major",
+  "effect": "Reduced clearance and increased toxicity at high doses"
+ },
+ {
+  "drug": "Omeprazole",
+  "drug_slug": "omeprazole",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "INR may rise; monitor"
+ },
+ {
+  "drug": "Omeprazole",
+  "drug_slug": "omeprazole",
+  "interacts_with": "Phenytoin and diazepam",
+  "severity": "moderate",
+  "effect": "Raised levels through CYP2C19 inhibition"
+ },
+ {
+  "drug": "Omeprazole",
+  "drug_slug": "omeprazole",
+  "interacts_with": "Iron and vitamin B12",
+  "severity": "moderate",
+  "effect": "Reduced absorption over the long term"
+ },
+ {
+  "drug": "Omeprazole",
+  "drug_slug": "omeprazole",
+  "interacts_with": "Digoxin",
+  "severity": "moderate",
+  "effect": "Modestly raised digoxin levels"
+ },
+ {
+  "drug": "Omeprazole",
+  "drug_slug": "omeprazole",
+  "interacts_with": "Citalopram and escitalopram",
+  "severity": "moderate",
+  "effect": "Raised levels and QT risk"
+ },
+ {
+  "drug": "Pantoprazole",
+  "drug_slug": "pantoprazole",
+  "interacts_with": "Atazanavir and rilpivirine",
+  "severity": "contraindicated",
+  "effect": "Markedly reduced absorption; contraindicated"
+ },
+ {
+  "drug": "Pantoprazole",
+  "drug_slug": "pantoprazole",
+  "interacts_with": "Ketoconazole and itraconazole capsules",
+  "severity": "major",
+  "effect": "Reduced absorption and possible treatment failure"
+ },
+ {
+  "drug": "Pantoprazole",
+  "drug_slug": "pantoprazole",
+  "interacts_with": "Methotrexate",
+  "severity": "major",
+  "effect": "Reduced clearance at high doses"
+ },
+ {
+  "drug": "Pantoprazole",
+  "drug_slug": "pantoprazole",
+  "interacts_with": "Clopidogrel",
+  "severity": "minor",
+  "effect": "Minimal interaction, which is why pantoprazole is preferred in these patients"
+ },
+ {
+  "drug": "Pantoprazole",
+  "drug_slug": "pantoprazole",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "Occasional INR change; monitor"
+ },
+ {
+  "drug": "Pantoprazole",
+  "drug_slug": "pantoprazole",
+  "interacts_with": "Iron and vitamin B12",
+  "severity": "moderate",
+  "effect": "Reduced long-term absorption"
+ },
+ {
+  "drug": "Pantoprazole",
+  "drug_slug": "pantoprazole",
+  "interacts_with": "Mycophenolate",
+  "severity": "moderate",
+  "effect": "Reduced absorption"
+ },
+ {
+  "drug": "Domperidone",
+  "drug_slug": "domperidone",
+  "interacts_with": "QT-prolonging drugs: azithromycin, fluoroquinolones, ondansetron, antipsychotics, amiodarone, hydroxychloroquine",
+  "severity": "major",
+  "effect": "Additive QT prolongation and risk of torsades de pointes"
+ },
+ {
+  "drug": "Domperidone",
+  "drug_slug": "domperidone",
+  "interacts_with": "Strong CYP3A4 inhibitors: ketoconazole, itraconazole, clarithromycin, erythromycin, ritonavir",
+  "severity": "contraindicated",
+  "effect": "Markedly raise domperidone levels and QT risk; contraindicated"
+ },
+ {
+  "drug": "Domperidone",
+  "drug_slug": "domperidone",
+  "interacts_with": "Diuretics causing hypokalaemia",
+  "severity": "major",
+  "effect": "Hypokalaemia increases arrhythmia risk"
+ },
+ {
+  "drug": "Domperidone",
+  "drug_slug": "domperidone",
+  "interacts_with": "Levodopa",
+  "severity": "minor",
+  "effect": "Domperidone usefully blocks peripheral nausea without reducing central levodopa effect"
+ },
+ {
+  "drug": "Domperidone",
+  "drug_slug": "domperidone",
+  "interacts_with": "Anticholinergics and opioids",
+  "severity": "moderate",
+  "effect": "Antagonise the prokinetic effect"
+ },
+ {
+  "drug": "Domperidone",
+  "drug_slug": "domperidone",
+  "interacts_with": "Antacids and proton pump inhibitors",
+  "severity": "moderate",
+  "effect": "Reduce domperidone absorption if taken together; take domperidone before meals and the antacid after"
+ },
+ {
+  "drug": "Ondansetron",
+  "drug_slug": "ondansetron",
+  "interacts_with": "Apomorphine",
+  "severity": "contraindicated",
+  "effect": "Profound hypotension and loss of consciousness; contraindicated"
+ },
+ {
+  "drug": "Ondansetron",
+  "drug_slug": "ondansetron",
+  "interacts_with": "QT-prolonging drugs: azithromycin, fluoroquinolones, antipsychotics, amiodarone, domperidone, hydroxychloroquine",
+  "severity": "major",
+  "effect": "Additive QT prolongation"
+ },
+ {
+  "drug": "Ondansetron",
+  "drug_slug": "ondansetron",
+  "interacts_with": "SSRIs, SNRIs, tramadol, linezolid",
+  "severity": "moderate",
+  "effect": "Risk of serotonin syndrome"
+ },
+ {
+  "drug": "Ondansetron",
+  "drug_slug": "ondansetron",
+  "interacts_with": "Tramadol",
+  "severity": "moderate",
+  "effect": "Ondansetron may reduce tramadol's analgesic effect"
+ },
+ {
+  "drug": "Ondansetron",
+  "drug_slug": "ondansetron",
+  "interacts_with": "Rifampicin, carbamazepine, phenytoin",
+  "severity": "moderate",
+  "effect": "Enzyme induction reduces ondansetron levels"
+ },
+ {
+  "drug": "Ondansetron",
+  "drug_slug": "ondansetron",
+  "interacts_with": "Opioids",
+  "severity": "moderate",
+  "effect": "Additive constipation"
+ },
+ {
+  "drug": "Salbutamol (Albuterol)",
+  "drug_slug": "salbutamol",
+  "interacts_with": "Non-selective beta blockers such as propranolol",
+  "severity": "major",
+  "effect": "Block the bronchodilator effect and can precipitate severe bronchospasm; a critical interaction"
+ },
+ {
+  "drug": "Salbutamol (Albuterol)",
+  "drug_slug": "salbutamol",
+  "interacts_with": "Diuretics, corticosteroids, theophylline",
+  "severity": "major",
+  "effect": "Additive hypokalaemia, particularly with nebulised salbutamol in acute attacks"
+ },
+ {
+  "drug": "Salbutamol (Albuterol)",
+  "drug_slug": "salbutamol",
+  "interacts_with": "Digoxin",
+  "severity": "major",
+  "effect": "Hypokalaemia increases digoxin toxicity"
+ },
+ {
+  "drug": "Salbutamol (Albuterol)",
+  "drug_slug": "salbutamol",
+  "interacts_with": "Tricyclic antidepressants and MAO inhibitors",
+  "severity": "moderate",
+  "effect": "Enhanced cardiovascular effects"
+ },
+ {
+  "drug": "Salbutamol (Albuterol)",
+  "drug_slug": "salbutamol",
+  "interacts_with": "Other sympathomimetics",
+  "severity": "moderate",
+  "effect": "Additive tachycardia and tremor"
+ },
+ {
+  "drug": "Salbutamol (Albuterol)",
+  "drug_slug": "salbutamol",
+  "interacts_with": "Antidiabetic drugs",
+  "severity": "moderate",
+  "effect": "Hyperglycaemia reduces glycaemic control"
+ },
+ {
+  "drug": "Budesonide + Formoterol",
+  "drug_slug": "budesonide_formoterol",
+  "interacts_with": "Non-selective beta blockers",
+  "severity": "major",
+  "effect": "Antagonise the bronchodilator effect and can cause severe bronchospasm"
+ },
+ {
+  "drug": "Budesonide + Formoterol",
+  "drug_slug": "budesonide_formoterol",
+  "interacts_with": "Strong CYP3A4 inhibitors: ketoconazole, itraconazole, ritonavir, clarithromycin",
+  "severity": "major",
+  "effect": "Raise budesonide levels with risk of systemic steroid effects including Cushing syndrome and adrenal suppression"
+ },
+ {
+  "drug": "Budesonide + Formoterol",
+  "drug_slug": "budesonide_formoterol",
+  "interacts_with": "QT-prolonging drugs",
+  "severity": "moderate",
+  "effect": "Formoterol adds to QT risk"
+ },
+ {
+  "drug": "Budesonide + Formoterol",
+  "drug_slug": "budesonide_formoterol",
+  "interacts_with": "Diuretics, theophylline, systemic steroids",
+  "severity": "moderate",
+  "effect": "Additive hypokalaemia"
+ },
+ {
+  "drug": "Budesonide + Formoterol",
+  "drug_slug": "budesonide_formoterol",
+  "interacts_with": "Tricyclic antidepressants and MAO inhibitors",
+  "severity": "moderate",
+  "effect": "Enhanced cardiovascular effects of formoterol"
+ },
+ {
+  "drug": "Montelukast",
+  "drug_slug": "montelukast",
+  "interacts_with": "Phenobarbital, rifampicin, carbamazepine, phenytoin",
+  "severity": "moderate",
+  "effect": "Enzyme induction reduces montelukast levels"
+ },
+ {
+  "drug": "Montelukast",
+  "drug_slug": "montelukast",
+  "interacts_with": "Gemfibrozil",
+  "severity": "moderate",
+  "effect": "Raises montelukast levels"
+ },
+ {
+  "drug": "Montelukast",
+  "drug_slug": "montelukast",
+  "interacts_with": "Warfarin",
+  "severity": "minor",
+  "effect": "Occasional INR change; monitor"
+ },
+ {
+  "drug": "Cetirizine",
+  "drug_slug": "cetirizine",
+  "interacts_with": "Alcohol and CNS depressants",
+  "severity": "moderate",
+  "effect": "Additive sedation"
+ },
+ {
+  "drug": "Cetirizine",
+  "drug_slug": "cetirizine",
+  "interacts_with": "Other sedating antihistamines",
+  "severity": "moderate",
+  "effect": "Additive sedation and anticholinergic effects"
+ },
+ {
+  "drug": "Cetirizine",
+  "drug_slug": "cetirizine",
+  "interacts_with": "Theophylline",
+  "severity": "minor",
+  "effect": "Slightly reduced cetirizine clearance"
+ },
+ {
+  "drug": "Cetirizine",
+  "drug_slug": "cetirizine",
+  "interacts_with": "Ritonavir",
+  "severity": "minor",
+  "effect": "Raised cetirizine levels"
+ },
+ {
+  "drug": "Levocetirizine",
+  "drug_slug": "levocetirizine",
+  "interacts_with": "Alcohol and CNS depressants",
+  "severity": "moderate",
+  "effect": "Additive sedation"
+ },
+ {
+  "drug": "Levocetirizine",
+  "drug_slug": "levocetirizine",
+  "interacts_with": "Other antihistamines",
+  "severity": "moderate",
+  "effect": "Additive sedation and anticholinergic burden"
+ },
+ {
+  "drug": "Levocetirizine",
+  "drug_slug": "levocetirizine",
+  "interacts_with": "Theophylline and ritonavir",
+  "severity": "minor",
+  "effect": "Minor increases in levocetirizine levels"
+ },
+ {
+  "drug": "Fexofenadine",
+  "drug_slug": "fexofenadine",
+  "interacts_with": "Fruit juices: grapefruit, orange, apple",
+  "severity": "moderate",
+  "effect": "Inhibit intestinal uptake transporters and substantially reduce absorption; take with water"
+ },
+ {
+  "drug": "Fexofenadine",
+  "drug_slug": "fexofenadine",
+  "interacts_with": "Antacids containing aluminium or magnesium",
+  "severity": "moderate",
+  "effect": "Reduce absorption; separate by at least 2 hours"
+ },
+ {
+  "drug": "Fexofenadine",
+  "drug_slug": "fexofenadine",
+  "interacts_with": "Erythromycin and ketoconazole",
+  "severity": "minor",
+  "effect": "Raise fexofenadine levels, but without clinical consequence as there is no cardiac risk"
+ },
+ {
+  "drug": "Fexofenadine",
+  "drug_slug": "fexofenadine",
+  "interacts_with": "Rifampicin",
+  "severity": "moderate",
+  "effect": "Reduces fexofenadine levels"
+ },
+ {
+  "drug": "Chlorpheniramine maleate",
+  "drug_slug": "chlorpheniramine",
+  "interacts_with": "Alcohol, benzodiazepines, opioids, sedating antidepressants",
+  "severity": "major",
+  "effect": "Profound additive sedation and respiratory depression"
+ },
+ {
+  "drug": "Chlorpheniramine maleate",
+  "drug_slug": "chlorpheniramine",
+  "interacts_with": "MAO inhibitors",
+  "severity": "contraindicated",
+  "effect": "Prolonged and intensified anticholinergic effects; avoid"
+ },
+ {
+  "drug": "Chlorpheniramine maleate",
+  "drug_slug": "chlorpheniramine",
+  "interacts_with": "Other anticholinergics: tricyclics, oxybutynin, hyoscine",
+  "severity": "major",
+  "effect": "Additive anticholinergic toxicity with confusion, retention and ileus"
+ },
+ {
+  "drug": "Chlorpheniramine maleate",
+  "drug_slug": "chlorpheniramine",
+  "interacts_with": "Phenytoin",
+  "severity": "moderate",
+  "effect": "Chlorpheniramine may raise phenytoin levels"
+ },
+ {
+  "drug": "Chlorpheniramine maleate",
+  "drug_slug": "chlorpheniramine",
+  "interacts_with": "Betahistine",
+  "severity": "minor",
+  "effect": "Mutual antagonism"
+ },
+ {
+  "drug": "Prednisolone",
+  "drug_slug": "prednisolone",
+  "interacts_with": "NSAIDs",
+  "severity": "major",
+  "effect": "Substantially increased risk of peptic ulcer and gastrointestinal bleeding"
+ },
+ {
+  "drug": "Prednisolone",
+  "drug_slug": "prednisolone",
+  "interacts_with": "Live vaccines",
+  "severity": "contraindicated",
+  "effect": "Risk of disseminated infection during immunosuppression; avoid"
+ },
+ {
+  "drug": "Prednisolone",
+  "drug_slug": "prednisolone",
+  "interacts_with": "Rifampicin, phenytoin, carbamazepine",
+  "severity": "major",
+  "effect": "Enzyme induction markedly reduces steroid levels, risking disease flare or adrenal crisis in replacement therapy"
+ },
+ {
+  "drug": "Prednisolone",
+  "drug_slug": "prednisolone",
+  "interacts_with": "Strong CYP3A4 inhibitors: ritonavir, clarithromycin, itraconazole",
+  "severity": "major",
+  "effect": "Raise steroid levels and risk Cushing syndrome"
+ },
+ {
+  "drug": "Prednisolone",
+  "drug_slug": "prednisolone",
+  "interacts_with": "Insulin and oral hypoglycaemics",
+  "severity": "major",
+  "effect": "Steroid-induced hyperglycaemia requires dose increases"
+ },
+ {
+  "drug": "Prednisolone",
+  "drug_slug": "prednisolone",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "Variable effect on INR; monitor closely"
+ },
+ {
+  "drug": "Prednisolone",
+  "drug_slug": "prednisolone",
+  "interacts_with": "Diuretics and amphotericin B",
+  "severity": "moderate",
+  "effect": "Additive hypokalaemia"
+ },
+ {
+  "drug": "Prednisolone",
+  "drug_slug": "prednisolone",
+  "interacts_with": "Ciclosporin",
+  "severity": "moderate",
+  "effect": "Mutual increase in levels; raised seizure risk"
+ },
+ {
+  "drug": "Prednisolone",
+  "drug_slug": "prednisolone",
+  "interacts_with": "Quinolone antibiotics",
+  "severity": "major",
+  "effect": "Greatly increased risk of tendon rupture"
+ },
+ {
+  "drug": "Prednisolone",
+  "drug_slug": "prednisolone",
+  "interacts_with": "Antihypertensives",
+  "severity": "moderate",
+  "effect": "Reduced effect due to sodium and fluid retention"
+ },
+ {
+  "drug": "Sertraline",
+  "drug_slug": "sertraline",
+  "interacts_with": "Monoamine oxidase inhibitors",
+  "severity": "contraindicated",
+  "effect": "Fatal serotonin syndrome; contraindicated with a 14-day washout each way"
+ },
+ {
+  "drug": "Sertraline",
+  "drug_slug": "sertraline",
+  "interacts_with": "Linezolid and methylene blue",
+  "severity": "contraindicated",
+  "effect": "Serotonin syndrome; contraindicated"
+ },
+ {
+  "drug": "Sertraline",
+  "drug_slug": "sertraline",
+  "interacts_with": "Pimozide",
+  "severity": "contraindicated",
+  "effect": "Raised pimozide levels with QT prolongation; contraindicated"
+ },
+ {
+  "drug": "Sertraline",
+  "drug_slug": "sertraline",
+  "interacts_with": "Tramadol",
+  "severity": "major",
+  "effect": "Serotonin syndrome and increased seizure risk"
+ },
+ {
+  "drug": "Sertraline",
+  "drug_slug": "sertraline",
+  "interacts_with": "Triptans such as sumatriptan",
+  "severity": "moderate",
+  "effect": "Serotonin syndrome risk, though the combination is often used with caution"
+ },
+ {
+  "drug": "Sertraline",
+  "drug_slug": "sertraline",
+  "interacts_with": "NSAIDs, aspirin, warfarin, clopidogrel",
+  "severity": "major",
+  "effect": "Additive bleeding risk, particularly gastrointestinal"
+ },
+ {
+  "drug": "Sertraline",
+  "drug_slug": "sertraline",
+  "interacts_with": "Other serotonergic drugs: SNRIs, St John's wort, lithium, ondansetron",
+  "severity": "major",
+  "effect": "Serotonin syndrome"
+ },
+ {
+  "drug": "Sertraline",
+  "drug_slug": "sertraline",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "Modest INR increase; monitor"
+ },
+ {
+  "drug": "Sertraline",
+  "drug_slug": "sertraline",
+  "interacts_with": "Diuretics and carbamazepine",
+  "severity": "moderate",
+  "effect": "Additive hyponatraemia risk"
+ },
+ {
+  "drug": "Sertraline",
+  "drug_slug": "sertraline",
+  "interacts_with": "Pre-existing QT-prolonging drugs",
+  "severity": "moderate",
+  "effect": "Additive QT effect"
+ },
+ {
+  "drug": "Escitalopram",
+  "drug_slug": "escitalopram",
+  "interacts_with": "MAO inhibitors, linezolid, methylene blue",
+  "severity": "contraindicated",
+  "effect": "Serotonin syndrome; contraindicated"
+ },
+ {
+  "drug": "Escitalopram",
+  "drug_slug": "escitalopram",
+  "interacts_with": "Pimozide",
+  "severity": "contraindicated",
+  "effect": "QT prolongation; contraindicated"
+ },
+ {
+  "drug": "Escitalopram",
+  "drug_slug": "escitalopram",
+  "interacts_with": "QT-prolonging drugs: amiodarone, antipsychotics, macrolides, fluoroquinolones, ondansetron, hydroxychloroquine",
+  "severity": "major",
+  "effect": "Additive QT prolongation and torsades risk"
+ },
+ {
+  "drug": "Escitalopram",
+  "drug_slug": "escitalopram",
+  "interacts_with": "Tramadol",
+  "severity": "major",
+  "effect": "Serotonin syndrome and seizure risk"
+ },
+ {
+  "drug": "Escitalopram",
+  "drug_slug": "escitalopram",
+  "interacts_with": "NSAIDs, aspirin, anticoagulants",
+  "severity": "major",
+  "effect": "Increased bleeding risk"
+ },
+ {
+  "drug": "Escitalopram",
+  "drug_slug": "escitalopram",
+  "interacts_with": "Omeprazole and cimetidine",
+  "severity": "moderate",
+  "effect": "Raise escitalopram levels through CYP2C19 inhibition"
+ },
+ {
+  "drug": "Escitalopram",
+  "drug_slug": "escitalopram",
+  "interacts_with": "Diuretics",
+  "severity": "moderate",
+  "effect": "Additive hyponatraemia"
+ },
+ {
+  "drug": "Escitalopram",
+  "drug_slug": "escitalopram",
+  "interacts_with": "Triptans and other serotonergic drugs",
+  "severity": "major",
+  "effect": "Serotonin syndrome"
+ },
+ {
+  "drug": "Amitriptyline",
+  "drug_slug": "amitriptyline",
+  "interacts_with": "MAO inhibitors",
+  "severity": "contraindicated",
+  "effect": "Hyperpyrexia, convulsions and death; contraindicated with 14-day washout"
+ },
+ {
+  "drug": "Amitriptyline",
+  "drug_slug": "amitriptyline",
+  "interacts_with": "SSRIs, SNRIs, tramadol, linezolid",
+  "severity": "major",
+  "effect": "Serotonin syndrome and raised tricyclic levels"
+ },
+ {
+  "drug": "Amitriptyline",
+  "drug_slug": "amitriptyline",
+  "interacts_with": "QT-prolonging drugs",
+  "severity": "major",
+  "effect": "Additive arrhythmia risk"
+ },
+ {
+  "drug": "Amitriptyline",
+  "drug_slug": "amitriptyline",
+  "interacts_with": "Anticholinergics: oxybutynin, hyoscine, antihistamines, antipsychotics",
+  "severity": "major",
+  "effect": "Additive anticholinergic toxicity with delirium, retention and ileus"
+ },
+ {
+  "drug": "Amitriptyline",
+  "drug_slug": "amitriptyline",
+  "interacts_with": "Alcohol, benzodiazepines, opioids",
+  "severity": "major",
+  "effect": "Profound additive sedation"
+ },
+ {
+  "drug": "Amitriptyline",
+  "drug_slug": "amitriptyline",
+  "interacts_with": "Fluoxetine, paroxetine, bupropion, terbinafine (CYP2D6 inhibitors)",
+  "severity": "major",
+  "effect": "Markedly raise amitriptyline levels and toxicity"
+ },
+ {
+  "drug": "Amitriptyline",
+  "drug_slug": "amitriptyline",
+  "interacts_with": "Antihypertensives",
+  "severity": "moderate",
+  "effect": "Additive postural hypotension"
+ },
+ {
+  "drug": "Amitriptyline",
+  "drug_slug": "amitriptyline",
+  "interacts_with": "Adrenaline and noradrenaline",
+  "severity": "moderate",
+  "effect": "Enhanced pressor response"
+ },
+ {
+  "drug": "Amitriptyline",
+  "drug_slug": "amitriptyline",
+  "interacts_with": "Carbamazepine and rifampicin",
+  "severity": "moderate",
+  "effect": "Reduce amitriptyline levels"
+ },
+ {
+  "drug": "Alprazolam",
+  "drug_slug": "alprazolam",
+  "interacts_with": "Opioids",
+  "severity": "major",
+  "effect": "Profound sedation, respiratory depression and death; avoid the combination"
+ },
+ {
+  "drug": "Alprazolam",
+  "drug_slug": "alprazolam",
+  "interacts_with": "Alcohol",
+  "severity": "major",
+  "effect": "Severe additive CNS and respiratory depression"
+ },
+ {
+  "drug": "Alprazolam",
+  "drug_slug": "alprazolam",
+  "interacts_with": "Strong CYP3A4 inhibitors: ketoconazole, itraconazole, clarithromycin, ritonavir",
+  "severity": "major",
+  "effect": "Markedly raise alprazolam levels; contraindicated or require dose reduction"
+ },
+ {
+  "drug": "Alprazolam",
+  "drug_slug": "alprazolam",
+  "interacts_with": "Other sedatives: antihistamines, antipsychotics, Z-drugs, gabapentinoids",
+  "severity": "major",
+  "effect": "Additive sedation and respiratory depression"
+ },
+ {
+  "drug": "Alprazolam",
+  "drug_slug": "alprazolam",
+  "interacts_with": "Carbamazepine, rifampicin, St John's wort",
+  "severity": "moderate",
+  "effect": "Reduce alprazolam levels and may precipitate withdrawal"
+ },
+ {
+  "drug": "Alprazolam",
+  "drug_slug": "alprazolam",
+  "interacts_with": "Fluvoxamine and fluoxetine",
+  "severity": "moderate",
+  "effect": "Raise alprazolam levels"
+ },
+ {
+  "drug": "Alprazolam",
+  "drug_slug": "alprazolam",
+  "interacts_with": "Grapefruit juice",
+  "severity": "moderate",
+  "effect": "Raises alprazolam levels"
+ },
+ {
+  "drug": "Clonazepam",
+  "drug_slug": "clonazepam",
+  "interacts_with": "Opioids",
+  "severity": "major",
+  "effect": "Profound sedation, respiratory depression and death"
+ },
+ {
+  "drug": "Clonazepam",
+  "drug_slug": "clonazepam",
+  "interacts_with": "Alcohol",
+  "severity": "major",
+  "effect": "Severe additive CNS depression"
+ },
+ {
+  "drug": "Clonazepam",
+  "drug_slug": "clonazepam",
+  "interacts_with": "Other sedatives, antipsychotics, antihistamines, gabapentinoids",
+  "severity": "major",
+  "effect": "Additive sedation and respiratory depression"
+ },
+ {
+  "drug": "Clonazepam",
+  "drug_slug": "clonazepam",
+  "interacts_with": "Phenytoin, carbamazepine, phenobarbital",
+  "severity": "moderate",
+  "effect": "Mutual interactions; clonazepam levels fall and phenytoin levels may change"
+ },
+ {
+  "drug": "Clonazepam",
+  "drug_slug": "clonazepam",
+  "interacts_with": "Valproate",
+  "severity": "moderate",
+  "effect": "Reported to precipitate absence status in some patients"
+ },
+ {
+  "drug": "Clonazepam",
+  "drug_slug": "clonazepam",
+  "interacts_with": "Strong CYP3A4 inhibitors",
+  "severity": "moderate",
+  "effect": "Raise clonazepam levels"
+ },
+ {
+  "drug": "Clonazepam",
+  "drug_slug": "clonazepam",
+  "interacts_with": "Rifampicin",
+  "severity": "moderate",
+  "effect": "Reduces clonazepam levels"
+ },
+ {
+  "drug": "Gabapentin",
+  "drug_slug": "gabapentin",
+  "interacts_with": "Opioids",
+  "severity": "major",
+  "effect": "Additive respiratory depression and sedation with increased risk of death; reduce doses and warn the patient"
+ },
+ {
+  "drug": "Gabapentin",
+  "drug_slug": "gabapentin",
+  "interacts_with": "Alcohol, benzodiazepines, other sedatives",
+  "severity": "major",
+  "effect": "Additive CNS and respiratory depression"
+ },
+ {
+  "drug": "Gabapentin",
+  "drug_slug": "gabapentin",
+  "interacts_with": "Antacids containing aluminium or magnesium",
+  "severity": "moderate",
+  "effect": "Reduce gabapentin absorption by about 20 percent; take gabapentin at least 2 hours after the antacid"
+ },
+ {
+  "drug": "Gabapentin",
+  "drug_slug": "gabapentin",
+  "interacts_with": "Morphine",
+  "severity": "major",
+  "effect": "Raises gabapentin levels as well as adding sedation"
+ },
+ {
+  "drug": "Gabapentin",
+  "drug_slug": "gabapentin",
+  "interacts_with": "Naproxen",
+  "severity": "minor",
+  "effect": "Modest increase in gabapentin absorption"
+ },
+ {
+  "drug": "Pregabalin",
+  "drug_slug": "pregabalin",
+  "interacts_with": "Opioids",
+  "severity": "major",
+  "effect": "Additive respiratory depression and sedation with increased mortality risk"
+ },
+ {
+  "drug": "Pregabalin",
+  "drug_slug": "pregabalin",
+  "interacts_with": "Alcohol, benzodiazepines, other sedatives",
+  "severity": "major",
+  "effect": "Additive CNS and respiratory depression"
+ },
+ {
+  "drug": "Pregabalin",
+  "drug_slug": "pregabalin",
+  "interacts_with": "Thiazolidinediones such as pioglitazone",
+  "severity": "moderate",
+  "effect": "Additive fluid retention and oedema"
+ },
+ {
+  "drug": "Pregabalin",
+  "drug_slug": "pregabalin",
+  "interacts_with": "ACE inhibitors",
+  "severity": "moderate",
+  "effect": "Possible additive angioedema risk"
+ },
+ {
+  "drug": "Pregabalin",
+  "drug_slug": "pregabalin",
+  "interacts_with": "Antihistamines and antipsychotics",
+  "severity": "moderate",
+  "effect": "Additive sedation"
+ },
+ {
+  "drug": "Levetiracetam",
+  "drug_slug": "levetiracetam",
+  "interacts_with": "Few clinically significant interactions, which is a major advantage",
+  "severity": "minor",
+  "effect": "Levetiracetam is not metabolised by cytochrome P450 and neither induces nor inhibits it"
+ },
+ {
+  "drug": "Levetiracetam",
+  "drug_slug": "levetiracetam",
+  "interacts_with": "Carbamazepine",
+  "severity": "moderate",
+  "effect": "Possible increased neurotoxicity in combination without level changes"
+ },
+ {
+  "drug": "Levetiracetam",
+  "drug_slug": "levetiracetam",
+  "interacts_with": "Methotrexate",
+  "severity": "moderate",
+  "effect": "Mutual reduction in clearance reported"
+ },
+ {
+  "drug": "Levetiracetam",
+  "drug_slug": "levetiracetam",
+  "interacts_with": "Alcohol and other sedatives",
+  "severity": "moderate",
+  "effect": "Additive sedation"
+ },
+ {
+  "drug": "Levetiracetam",
+  "drug_slug": "levetiracetam",
+  "interacts_with": "Oral contraceptives",
+  "severity": "minor",
+  "effect": "No significant interaction, unlike enzyme-inducing antiepileptics"
+ },
+ {
+  "drug": "Levothyroxine sodium",
+  "drug_slug": "levothyroxine",
+  "interacts_with": "Calcium carbonate, iron salts, antacids, sucralfate, cholestyramine, multivitamins, soy",
+  "severity": "major",
+  "effect": "Markedly reduce absorption; separate by at least 4 hours"
+ },
+ {
+  "drug": "Levothyroxine sodium",
+  "drug_slug": "levothyroxine",
+  "interacts_with": "Proton pump inhibitors",
+  "severity": "moderate",
+  "effect": "Reduce absorption by raising gastric pH; may require a dose increase"
+ },
+ {
+  "drug": "Levothyroxine sodium",
+  "drug_slug": "levothyroxine",
+  "interacts_with": "Rifampicin, carbamazepine, phenytoin, phenobarbital",
+  "severity": "moderate",
+  "effect": "Enzyme induction increases levothyroxine requirement"
+ },
+ {
+  "drug": "Levothyroxine sodium",
+  "drug_slug": "levothyroxine",
+  "interacts_with": "Oestrogens and oral contraceptives",
+  "severity": "moderate",
+  "effect": "Increase thyroxine-binding globulin and raise the dose requirement"
+ },
+ {
+  "drug": "Levothyroxine sodium",
+  "drug_slug": "levothyroxine",
+  "interacts_with": "Warfarin",
+  "severity": "major",
+  "effect": "Levothyroxine enhances the anticoagulant effect; INR rises as thyroid status normalises"
+ },
+ {
+  "drug": "Levothyroxine sodium",
+  "drug_slug": "levothyroxine",
+  "interacts_with": "Insulin and oral hypoglycaemics",
+  "severity": "moderate",
+  "effect": "Requirements may increase as metabolism normalises"
+ },
+ {
+  "drug": "Levothyroxine sodium",
+  "drug_slug": "levothyroxine",
+  "interacts_with": "Amiodarone",
+  "severity": "major",
+  "effect": "Complex effects; can cause either hypothyroidism or thyrotoxicosis"
+ },
+ {
+  "drug": "Levothyroxine sodium",
+  "drug_slug": "levothyroxine",
+  "interacts_with": "Digoxin",
+  "severity": "moderate",
+  "effect": "Levothyroxine reduces digoxin effect"
+ },
+ {
+  "drug": "Levothyroxine sodium",
+  "drug_slug": "levothyroxine",
+  "interacts_with": "Sertraline and tyrosine kinase inhibitors",
+  "severity": "moderate",
+  "effect": "May increase requirements"
+ },
+ {
+  "drug": "Tamsulosin",
+  "drug_slug": "tamsulosin",
+  "interacts_with": "Phosphodiesterase-5 inhibitors: sildenafil, tadalafil",
+  "severity": "major",
+  "effect": "Additive hypotension; start one at a low dose while on the other"
+ },
+ {
+  "drug": "Tamsulosin",
+  "drug_slug": "tamsulosin",
+  "interacts_with": "Other alpha blockers",
+  "severity": "major",
+  "effect": "Additive hypotension; do not combine"
+ },
+ {
+  "drug": "Tamsulosin",
+  "drug_slug": "tamsulosin",
+  "interacts_with": "Strong CYP3A4 inhibitors: ketoconazole, clarithromycin, ritonavir",
+  "severity": "major",
+  "effect": "Raise tamsulosin levels substantially; avoid or use the lower dose"
+ },
+ {
+  "drug": "Tamsulosin",
+  "drug_slug": "tamsulosin",
+  "interacts_with": "Antihypertensives",
+  "severity": "moderate",
+  "effect": "Additive blood pressure lowering"
+ },
+ {
+  "drug": "Tamsulosin",
+  "drug_slug": "tamsulosin",
+  "interacts_with": "Cimetidine",
+  "severity": "moderate",
+  "effect": "Raises tamsulosin levels"
+ },
+ {
+  "drug": "Finasteride",
+  "drug_slug": "finasteride",
+  "interacts_with": "No clinically important drug interactions",
+  "severity": "minor",
+  "effect": "Finasteride neither induces nor meaningfully inhibits cytochrome P450 enzymes"
+ },
+ {
+  "drug": "Finasteride",
+  "drug_slug": "finasteride",
+  "interacts_with": "Testosterone replacement",
+  "severity": "moderate",
+  "effect": "Opposing effects; discuss with a specialist"
+ },
+ {
+  "drug": "Sildenafil",
+  "drug_slug": "sildenafil",
+  "interacts_with": "Nitrates in any form, including glyceryl trinitrate and amyl nitrite",
+  "severity": "contraindicated",
+  "effect": "Catastrophic hypotension; absolutely contraindicated"
+ },
+ {
+  "drug": "Sildenafil",
+  "drug_slug": "sildenafil",
+  "interacts_with": "Riociguat",
+  "severity": "contraindicated",
+  "effect": "Severe hypotension; contraindicated"
+ },
+ {
+  "drug": "Sildenafil",
+  "drug_slug": "sildenafil",
+  "interacts_with": "Alpha blockers such as tamsulosin",
+  "severity": "major",
+  "effect": "Additive hypotension; start one at the lowest dose while on the other and separate dosing"
+ },
+ {
+  "drug": "Sildenafil",
+  "drug_slug": "sildenafil",
+  "interacts_with": "Strong CYP3A4 inhibitors: ritonavir, ketoconazole, itraconazole, clarithromycin",
+  "severity": "major",
+  "effect": "Markedly raise sildenafil levels; use 25 mg and limit frequency, or avoid"
+ },
+ {
+  "drug": "Sildenafil",
+  "drug_slug": "sildenafil",
+  "interacts_with": "Rifampicin and other inducers",
+  "severity": "moderate",
+  "effect": "Substantially reduce sildenafil effect"
+ },
+ {
+  "drug": "Sildenafil",
+  "drug_slug": "sildenafil",
+  "interacts_with": "Other antihypertensives",
+  "severity": "moderate",
+  "effect": "Additive blood pressure lowering"
+ },
+ {
+  "drug": "Sildenafil",
+  "drug_slug": "sildenafil",
+  "interacts_with": "Grapefruit juice",
+  "severity": "moderate",
+  "effect": "Raises sildenafil levels"
+ },
+ {
+  "drug": "Sildenafil",
+  "drug_slug": "sildenafil",
+  "interacts_with": "Other PDE5 inhibitors",
+  "severity": "major",
+  "effect": "Do not combine"
+ },
+ {
+  "drug": "Allopurinol",
+  "drug_slug": "allopurinol",
+  "interacts_with": "Azathioprine and mercaptopurine",
+  "severity": "major",
+  "effect": "Allopurinol blocks their inactivation causing severe, potentially fatal myelosuppression; reduce the thiopurine to 25 percent of the dose or avoid the combination"
+ },
+ {
+  "drug": "Allopurinol",
+  "drug_slug": "allopurinol",
+  "interacts_with": "Warfarin",
+  "severity": "moderate",
+  "effect": "May enhance the anticoagulant effect; monitor INR"
+ },
+ {
+  "drug": "Allopurinol",
+  "drug_slug": "allopurinol",
+  "interacts_with": "ACE inhibitors and thiazide diuretics",
+  "severity": "moderate",
+  "effect": "Increased risk of hypersensitivity reactions, and thiazides raise urate"
+ },
+ {
+  "drug": "Allopurinol",
+  "drug_slug": "allopurinol",
+  "interacts_with": "Amoxicillin and ampicillin",
+  "severity": "moderate",
+  "effect": "Increased frequency of rash"
+ },
+ {
+  "drug": "Allopurinol",
+  "drug_slug": "allopurinol",
+  "interacts_with": "Ciclosporin",
+  "severity": "moderate",
+  "effect": "Raised ciclosporin levels"
+ },
+ {
+  "drug": "Allopurinol",
+  "drug_slug": "allopurinol",
+  "interacts_with": "Theophylline",
+  "severity": "moderate",
+  "effect": "Raised theophylline levels at high allopurinol doses"
+ },
+ {
+  "drug": "Allopurinol",
+  "drug_slug": "allopurinol",
+  "interacts_with": "Capecitabine",
+  "severity": "major",
+  "effect": "Reduced efficacy; avoid"
+ },
+ {
+  "drug": "Colchicine",
+  "drug_slug": "colchicine",
+  "interacts_with": "Clarithromycin and erythromycin",
+  "severity": "contraindicated",
+  "effect": "Potentially fatal colchicine toxicity, especially in renal impairment; avoid the combination"
+ },
+ {
+  "drug": "Colchicine",
+  "drug_slug": "colchicine",
+  "interacts_with": "Ketoconazole, itraconazole, ritonavir",
+  "severity": "contraindicated",
+  "effect": "Markedly raise colchicine levels and risk fatal toxicity"
+ },
+ {
+  "drug": "Colchicine",
+  "drug_slug": "colchicine",
+  "interacts_with": "Ciclosporin",
+  "severity": "major",
+  "effect": "Raises colchicine levels and adds nephrotoxicity and myopathy risk"
+ },
+ {
+  "drug": "Colchicine",
+  "drug_slug": "colchicine",
+  "interacts_with": "Statins",
+  "severity": "major",
+  "effect": "Additive myopathy and rhabdomyolysis risk"
+ },
+ {
+  "drug": "Colchicine",
+  "drug_slug": "colchicine",
+  "interacts_with": "Verapamil and diltiazem",
+  "severity": "major",
+  "effect": "Raise colchicine levels"
+ },
+ {
+  "drug": "Colchicine",
+  "drug_slug": "colchicine",
+  "interacts_with": "Grapefruit juice",
+  "severity": "moderate",
+  "effect": "Raises colchicine levels"
+ },
+ {
+  "drug": "Colchicine",
+  "drug_slug": "colchicine",
+  "interacts_with": "Digoxin",
+  "severity": "moderate",
+  "effect": "Additive myopathy risk"
+ },
+ {
+  "drug": "Colchicine",
+  "drug_slug": "colchicine",
+  "interacts_with": "Fibrates",
+  "severity": "moderate",
+  "effect": "Additive myopathy risk"
+ },
+ {
+  "drug": "Ferrous sulfate (Iron supplement)",
+  "drug_slug": "ferrous_sulfate",
+  "interacts_with": "Levothyroxine",
+  "severity": "major",
+  "effect": "Iron markedly reduces levothyroxine absorption; separate by at least 4 hours"
+ },
+ {
+  "drug": "Ferrous sulfate (Iron supplement)",
+  "drug_slug": "ferrous_sulfate",
+  "interacts_with": "Tetracyclines and fluoroquinolones",
+  "severity": "major",
+  "effect": "Mutual chelation abolishes absorption of both; separate by at least 2 to 3 hours"
+ },
+ {
+  "drug": "Ferrous sulfate (Iron supplement)",
+  "drug_slug": "ferrous_sulfate",
+  "interacts_with": "Antacids, proton pump inhibitors, H2 blockers",
+  "severity": "moderate",
+  "effect": "Raise gastric pH and reduce iron absorption"
+ },
+ {
+  "drug": "Ferrous sulfate (Iron supplement)",
+  "drug_slug": "ferrous_sulfate",
+  "interacts_with": "Calcium supplements and dairy",
+  "severity": "moderate",
+  "effect": "Reduce iron absorption; separate doses"
+ },
+ {
+  "drug": "Ferrous sulfate (Iron supplement)",
+  "drug_slug": "ferrous_sulfate",
+  "interacts_with": "Tea, coffee and tannin-rich drinks",
+  "severity": "major",
+  "effect": "Can reduce absorption by more than half; avoid within an hour of the dose"
+ },
+ {
+  "drug": "Ferrous sulfate (Iron supplement)",
+  "drug_slug": "ferrous_sulfate",
+  "interacts_with": "Vitamin C",
+  "severity": "minor",
+  "effect": "Enhances absorption; often co-formulated deliberately"
+ },
+ {
+  "drug": "Ferrous sulfate (Iron supplement)",
+  "drug_slug": "ferrous_sulfate",
+  "interacts_with": "Methyldopa, penicillamine, bisphosphonates, carbidopa-levodopa",
+  "severity": "moderate",
+  "effect": "Reduced absorption of these drugs"
+ },
+ {
+  "drug": "Ferrous sulfate (Iron supplement)",
+  "drug_slug": "ferrous_sulfate",
+  "interacts_with": "Zinc supplements",
+  "severity": "moderate",
+  "effect": "Mutual interference with absorption"
+ },
+ {
+  "drug": "Cholecalciferol (Vitamin D3)",
+  "drug_slug": "cholecalciferol",
+  "interacts_with": "Thiazide diuretics",
+  "severity": "moderate",
+  "effect": "Reduce urinary calcium excretion and increase the risk of hypercalcaemia"
+ },
+ {
+  "drug": "Cholecalciferol (Vitamin D3)",
+  "drug_slug": "cholecalciferol",
+  "interacts_with": "Digoxin",
+  "severity": "major",
+  "effect": "Hypercalcaemia increases digoxin toxicity"
+ },
+ {
+  "drug": "Cholecalciferol (Vitamin D3)",
+  "drug_slug": "cholecalciferol",
+  "interacts_with": "Orlistat, cholestyramine, mineral oil",
+  "severity": "moderate",
+  "effect": "Reduce absorption of fat-soluble vitamin D"
+ },
+ {
+  "drug": "Cholecalciferol (Vitamin D3)",
+  "drug_slug": "cholecalciferol",
+  "interacts_with": "Phenytoin, carbamazepine, rifampicin, phenobarbital",
+  "severity": "moderate",
+  "effect": "Enzyme induction increases vitamin D catabolism and raises requirements"
+ },
+ {
+  "drug": "Cholecalciferol (Vitamin D3)",
+  "drug_slug": "cholecalciferol",
+  "interacts_with": "Corticosteroids",
+  "severity": "moderate",
+  "effect": "Reduce calcium absorption and antagonise vitamin D"
+ },
+ {
+  "drug": "Cholecalciferol (Vitamin D3)",
+  "drug_slug": "cholecalciferol",
+  "interacts_with": "Calcium supplements",
+  "severity": "moderate",
+  "effect": "Additive risk of hypercalcaemia at high doses; usually combined deliberately"
+ },
+ {
+  "drug": "Cholecalciferol (Vitamin D3)",
+  "drug_slug": "cholecalciferol",
+  "interacts_with": "Ketoconazole",
+  "severity": "moderate",
+  "effect": "Inhibits activation of vitamin D"
+ },
+ {
+  "drug": "Mupirocin",
+  "drug_slug": "mupirocin",
+  "interacts_with": "Other topical preparations on the same site",
+  "severity": "minor",
+  "effect": "Dilution and reduced effect; apply separately"
+ },
+ {
+  "drug": "Mupirocin",
+  "drug_slug": "mupirocin",
+  "interacts_with": "Chloramphenicol eye preparations",
+  "severity": "moderate",
+  "effect": "Antagonism reported; do not combine on the same site"
+ },
+ {
+  "drug": "Betamethasone (topical corticosteroid)",
+  "drug_slug": "betamethasone_topical",
+  "interacts_with": "Topical antifungals in fixed-dose combination",
+  "severity": "major",
+  "effect": "The steroid worsens fungal infection; plain antifungal should be used for ringworm"
+ },
+ {
+  "drug": "Betamethasone (topical corticosteroid)",
+  "drug_slug": "betamethasone_topical",
+  "interacts_with": "Occlusive dressings",
+  "severity": "major",
+  "effect": "Greatly increase absorption and the risk of local and systemic effects"
+ },
+ {
+  "drug": "Betamethasone (topical corticosteroid)",
+  "drug_slug": "betamethasone_topical",
+  "interacts_with": "Other topical steroids",
+  "severity": "moderate",
+  "effect": "Additive effect and risk; do not layer products"
+ },
+ {
+  "drug": "Betamethasone (topical corticosteroid)",
+  "drug_slug": "betamethasone_topical",
+  "interacts_with": "Ritonavir and itraconazole",
+  "severity": "moderate",
+  "effect": "Can raise systemic steroid levels with extensive use"
+ },
+ {
+  "drug": "Adrenaline (Epinephrine)",
+  "drug_slug": "adrenaline",
+  "interacts_with": "Non-selective beta blockers such as propranolol",
+  "severity": "major",
+  "effect": "Blunt the response to adrenaline and can cause unopposed alpha-mediated severe hypertension and reflex bradycardia; larger adrenaline doses and glucagon may be needed"
+ },
+ {
+  "drug": "Adrenaline (Epinephrine)",
+  "drug_slug": "adrenaline",
+  "interacts_with": "Tricyclic antidepressants and MAO inhibitors",
+  "severity": "major",
+  "effect": "Markedly enhanced pressor response and arrhythmia risk"
+ },
+ {
+  "drug": "Adrenaline (Epinephrine)",
+  "drug_slug": "adrenaline",
+  "interacts_with": "Alpha blockers",
+  "severity": "moderate",
+  "effect": "Blunt the vasoconstrictor response"
+ },
+ {
+  "drug": "Adrenaline (Epinephrine)",
+  "drug_slug": "adrenaline",
+  "interacts_with": "Digoxin and other proarrhythmic drugs",
+  "severity": "moderate",
+  "effect": "Increased arrhythmia risk"
+ },
+ {
+  "drug": "Adrenaline (Epinephrine)",
+  "drug_slug": "adrenaline",
+  "interacts_with": "Volatile anaesthetics",
+  "severity": "moderate",
+  "effect": "Increased arrhythmia risk"
+ },
+ {
+  "drug": "Adrenaline (Epinephrine)",
+  "drug_slug": "adrenaline",
+  "interacts_with": "Antidiabetic drugs",
+  "severity": "moderate",
+  "effect": "Adrenaline raises blood glucose"
+ },
+ {
+  "drug": "Tranexamic acid",
+  "drug_slug": "tranexamic_acid",
+  "interacts_with": "Combined hormonal contraceptives",
+  "severity": "major",
+  "effect": "Additive thrombotic risk; use with caution and consider alternatives"
+ },
+ {
+  "drug": "Tranexamic acid",
+  "drug_slug": "tranexamic_acid",
+  "interacts_with": "Factor IX complex and anti-inhibitor coagulant concentrates",
+  "severity": "major",
+  "effect": "Increased thrombotic risk"
+ },
+ {
+  "drug": "Tranexamic acid",
+  "drug_slug": "tranexamic_acid",
+  "interacts_with": "Tretinoin (all-trans retinoic acid)",
+  "severity": "major",
+  "effect": "Increased thrombotic risk"
+ },
+ {
+  "drug": "Tranexamic acid",
+  "drug_slug": "tranexamic_acid",
+  "interacts_with": "Hormone replacement therapy",
+  "severity": "moderate",
+  "effect": "Additive thrombotic risk"
+ },
+ {
+  "drug": "Tranexamic acid",
+  "drug_slug": "tranexamic_acid",
+  "interacts_with": "Anticoagulants",
+  "severity": "moderate",
+  "effect": "Opposing effects; combination needs specialist assessment"
+ },
+ {
+  "drug": "Levonorgestrel (Emergency contraceptive pill)",
+  "drug_slug": "levonorgestrel_ec",
+  "interacts_with": "Enzyme-inducing drugs: rifampicin, carbamazepine, phenytoin, efavirenz, St John's wort",
+  "severity": "major",
+  "effect": "Substantially reduce levonorgestrel levels and efficacy; a copper intrauterine device is preferred, or a double 3 mg dose if not"
+ },
+ {
+  "drug": "Levonorgestrel (Emergency contraceptive pill)",
+  "drug_slug": "levonorgestrel_ec",
+  "interacts_with": "Ulipristal acetate",
+  "severity": "major",
+  "effect": "Each reduces the effectiveness of the other; do not use both, and do not start progestogen contraception for 5 days after ulipristal"
+ },
+ {
+  "drug": "Levonorgestrel (Emergency contraceptive pill)",
+  "drug_slug": "levonorgestrel_ec",
+  "interacts_with": "Ciclosporin",
+  "severity": "moderate",
+  "effect": "Levonorgestrel may raise ciclosporin levels"
+ },
+ {
+  "drug": "Levonorgestrel (Emergency contraceptive pill)",
+  "drug_slug": "levonorgestrel_ec",
+  "interacts_with": "Hormonal contraception started afterwards",
+  "severity": "minor",
+  "effect": "Can be started immediately after levonorgestrel, with 7 days of additional barrier precautions"
+ },
+ {
+  "drug": "N-acetylcysteine (Acetylcysteine)",
+  "drug_slug": "n_acetylcysteine",
+  "interacts_with": "Activated charcoal",
+  "severity": "moderate",
+  "effect": "May adsorb oral acetylcysteine; intravenous administration avoids this issue"
+ },
+ {
+  "drug": "N-acetylcysteine (Acetylcysteine)",
+  "drug_slug": "n_acetylcysteine",
+  "interacts_with": "Nitroglycerin",
+  "severity": "moderate",
+  "effect": "Enhanced hypotension and headache"
+ },
+ {
+  "drug": "N-acetylcysteine (Acetylcysteine)",
+  "drug_slug": "n_acetylcysteine",
+  "interacts_with": "Carbamazepine",
+  "severity": "minor",
+  "effect": "Acetylcysteine may reduce its levels"
+ },
+ {
+  "drug": "Zinc (Zinc sulfate / gluconate / acetate)",
+  "drug_slug": "zinc_sulfate",
+  "interacts_with": "Tetracyclines and fluoroquinolones",
+  "severity": "major",
+  "effect": "Mutual chelation reduces absorption of both; separate by at least 2 hours"
+ },
+ {
+  "drug": "Zinc (Zinc sulfate / gluconate / acetate)",
+  "drug_slug": "zinc_sulfate",
+  "interacts_with": "Iron supplements",
+  "severity": "moderate",
+  "effect": "Mutual interference with absorption; separate doses"
+ },
+ {
+  "drug": "Zinc (Zinc sulfate / gluconate / acetate)",
+  "drug_slug": "zinc_sulfate",
+  "interacts_with": "Calcium and phytate-rich foods",
+  "severity": "moderate",
+  "effect": "Reduce zinc absorption"
+ },
+ {
+  "drug": "Zinc (Zinc sulfate / gluconate / acetate)",
+  "drug_slug": "zinc_sulfate",
+  "interacts_with": "Copper",
+  "severity": "moderate",
+  "effect": "Zinc reduces copper absorption, which is therapeutic in Wilson disease and a hazard otherwise"
+ },
+ {
+  "drug": "Zinc (Zinc sulfate / gluconate / acetate)",
+  "drug_slug": "zinc_sulfate",
+  "interacts_with": "Penicillamine",
+  "severity": "moderate",
+  "effect": "Reduced absorption of both; separate doses"
+ },
+ {
+  "drug": "Zinc (Zinc sulfate / gluconate / acetate)",
+  "drug_slug": "zinc_sulfate",
+  "interacts_with": "Thiazide diuretics",
+  "severity": "minor",
+  "effect": "Increase urinary zinc loss"
+ }
+]

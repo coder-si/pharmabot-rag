@@ -1,0 +1,35 @@
+PharmaBot dataset build report
+==================================================
+medicines           : 110
+total sections      : 2450
+total words         : 93,775
+distinct conditions : 540
+interaction pairs   : 754
+brand names (India) : 470
+
+Section completeness (how many of the records carry each section):
+  Adult dosage (label)                110/110  100.0%
+  Approximate price (India)           110/110  100.0%
+  Boxed warning                        30/110   27.3%
+  Breastfeeding                       110/110  100.0%
+  Common side effects                 110/110  100.0%
+  Conditions treated                  110/110  100.0%
+  Contraindications                   110/110  100.0%
+  Dosage forms and strengths          110/110  100.0%
+  Drug class                          110/110  100.0%
+  Drug interactions                   110/110  100.0%
+  Food and alcohol interactions       110/110  100.0%
+  Kidney / liver adjustment           110/110  100.0%
+  Maximum daily dose                  110/110  100.0%
+  Mechanism of action                 110/110  100.0%
+  Monitoring                          110/110  100.0%
+  Overdose and antidote               110/110  100.0%
+  Paediatric dosage (label)           110/110  100.0%
+  Patient counselling                 110/110  100.0%
+  Pregnancy                           110/110  100.0%
+  Serious side effects                110/110  100.0%
+  Storage                             110/110  100.0%
+  Uses (indications)                  110/110  100.0%
+  Warnings and precautions            110/110  100.0%
+
+Validation: all records carry every required field.

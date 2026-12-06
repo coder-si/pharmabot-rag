@@ -1,0 +1,28 @@
+{
+ "medicines": 110,
+ "chunks": 2486,
+ "clinical_chunks": 2466,
+ "store_chunks": 20,
+ "chunk_words": 160,
+ "chunk_overlap_words": 32,
+ "avg_chunk_words": 38,
+ "max_chunk_words": 160,
+ "vocabulary_terms": 5961,
+ "char_ngram_features": 6690,
+ "rankers": [
+  "BM25",
+  "char-trigram tf-idf",
+  "dense: lsa + FAISS IndexFlatIP"
+ ],
+ "vector_store": {
+  "backend": "lsa",
+  "model": "LSA-256 (tf-idf + SVD, trained on this corpus)",
+  "dim": 256,
+  "store": "FAISS IndexFlatIP",
+  "vectors": 2486,
+  "build_seconds": 3.75,
+  "metric": "cosine"
+ },
+ "dense_notes": [],
+ "build_seconds": 5.03
+}

@@ -1,0 +1,205 @@
+[
+ {
+  "id": "H01",
+  "source": "heldout",
+  "type": "answerable",
+  "question": "does losartan make your potassium go up",
+  "gold_drug": "losartan",
+  "gold_section": "Common side effects",
+  "keywords": [
+   "potassium"
+  ],
+  "expect_status": "answered",
+  "note": "held-out paraphrase written after the section-intent classifier"
+ },
+ {
+  "id": "H02",
+  "source": "heldout",
+  "type": "answerable",
+  "question": "is cetirizine going to make me drowsy at work",
+  "gold_drug": "cetirizine",
+  "gold_section": "Common side effects",
+  "keywords": [
+   "drows",
+   "sleep"
+  ],
+  "expect_status": "answered",
+  "note": "held-out paraphrase written after the section-intent classifier"
+ },
+ {
+  "id": "H03",
+  "source": "heldout",
+  "type": "answerable",
+  "question": "in what way does amlodipine bring down blood pressure",
+  "gold_drug": "amlodipine",
+  "gold_section": "Mechanism of action",
+  "keywords": [
+   "calcium"
+  ],
+  "expect_status": "answered",
+  "note": "held-out paraphrase written after the section-intent classifier"
+ },
+ {
+  "id": "H04",
+  "source": "heldout",
+  "type": "answerable",
+  "question": "what's the fix if a child eats a bunch of iron tablets",
+  "gold_drug": "ferrous_sulfate",
+  "gold_section": "Overdose and antidote",
+  "keywords": [
+   "deferoxamine",
+   "desferrioxamine"
+  ],
+  "expect_status": "answered",
+  "note": "held-out paraphrase written after the section-intent classifier"
+ },
+ {
+  "id": "H05",
+  "source": "heldout",
+  "type": "answerable",
+  "question": "can someone with a sulfa allergy have co-trimoxazole",
+  "gold_drug": "cotrimoxazole",
+  "gold_section": "Contraindications",
+  "keywords": [
+   "sulfonamide",
+   "hypersensitivity"
+  ],
+  "expect_status": "answered",
+  "note": "held-out paraphrase written after the section-intent classifier"
+ },
+ {
+  "id": "H06",
+  "source": "heldout",
+  "type": "answerable",
+  "question": "does azithromycin mess with the heart rhythm",
+  "gold_drug": "azithromycin",
+  "gold_section": "Serious side effects",
+  "keywords": [
+   "qt"
+  ],
+  "expect_status": "answered",
+  "note": "held-out paraphrase written after the section-intent classifier"
+ },
+ {
+  "id": "H07",
+  "source": "heldout",
+  "type": "answerable",
+  "question": "how cold does an insulin pen need to be stored",
+  "gold_drug": "insulin_regular",
+  "gold_section": "Storage",
+  "keywords": [
+   "refrigerat"
+  ],
+  "expect_status": "answered",
+  "note": "held-out paraphrase written after the section-intent classifier"
+ },
+ {
+  "id": "H08",
+  "source": "heldout",
+  "type": "answerable",
+  "question": "what lab values matter for a patient on warfarin",
+  "gold_drug": "warfarin",
+  "gold_section": "Monitoring",
+  "keywords": [
+   "inr"
+  ],
+  "expect_status": "answered",
+  "note": "held-out paraphrase written after the section-intent classifier"
+ },
+ {
+  "id": "H09",
+  "source": "heldout",
+  "type": "answerable",
+  "question": "atorvastatin muscle pain is that serious",
+  "gold_drug": "atorvastatin",
+  "gold_section": "Serious side effects",
+  "keywords": [
+   "rhabdomyolysis",
+   "myopathy"
+  ],
+  "expect_status": "answered",
+  "note": "held-out paraphrase written after the section-intent classifier"
+ },
+ {
+  "id": "H10",
+  "source": "heldout",
+  "type": "answerable",
+  "question": "should the metformin dose change if kidney function drops",
+  "gold_drug": "metformin",
+  "gold_section": "Kidney / liver adjustment",
+  "keywords": [
+   "egfr"
+  ],
+  "expect_status": "answered",
+  "note": "held-out paraphrase written after the section-intent classifier"
+ },
+ {
+  "id": "H11",
+  "source": "heldout",
+  "type": "answerable",
+  "question": "what conditions is prednisolone given for",
+  "gold_drug": "prednisolone",
+  "gold_section": "Uses (indications)",
+  "keywords": [
+   "asthma",
+   "inflammat"
+  ],
+  "expect_status": "answered",
+  "note": "held-out paraphrase written after the section-intent classifier"
+ },
+ {
+  "id": "H12",
+  "source": "heldout",
+  "type": "answerable",
+  "question": "can a mom who is feeding her newborn take ibuprofen",
+  "gold_drug": "ibuprofen",
+  "gold_section": "Breastfeeding",
+  "keywords": [
+   "milk",
+   "breast"
+  ],
+  "expect_status": "answered",
+  "note": "held-out paraphrase written after the section-intent classifier"
+ },
+ {
+  "id": "H13",
+  "source": "heldout",
+  "type": "answerable",
+  "question": "what forms does salbutamol come in",
+  "gold_drug": "salbutamol",
+  "gold_section": "Dosage forms and strengths",
+  "keywords": [
+   "inhaler"
+  ],
+  "expect_status": "answered",
+  "note": "held-out paraphrase written after the section-intent classifier"
+ },
+ {
+  "id": "H14",
+  "source": "heldout",
+  "type": "answerable",
+  "question": "is doxycycline okay to take with milk",
+  "gold_drug": "doxycycline",
+  "gold_section": "Food and alcohol interactions",
+  "keywords": [
+   "milk",
+   "dairy",
+   "calcium"
+  ],
+  "expect_status": "answered",
+  "note": "held-out paraphrase written after the section-intent classifier"
+ },
+ {
+  "id": "H15",
+  "source": "heldout",
+  "type": "answerable",
+  "question": "which drug family does omeprazole belong to",
+  "gold_drug": "omeprazole",
+  "gold_section": "Drug class",
+  "keywords": [
+   "proton pump"
+  ],
+  "expect_status": "answered",
+  "note": "held-out paraphrase written after the section-intent classifier"
+ }
+]

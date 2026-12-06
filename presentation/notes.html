@@ -1,0 +1,50 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;background:#fff;color:#16202e}
+.pg{width:794px;height:1123px;padding:40px 46px;page-break-after:always;break-after:page;
+ display:flex;flex-direction:column}
+h1{font-size:25px;letter-spacing:-.6px;margin-bottom:3px}
+.lede{font-size:12px;color:#5d6b80;margin-bottom:16px;line-height:1.45}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.09em;color:#0d7a5f;margin:14px 0 7px;
+ padding-bottom:4px;border-bottom:1.5px solid #cfe5dd}
+.who{background:#f3f7f5;border:1px solid #dfe8e5;border-radius:8px;padding:10px 13px;margin-bottom:8px}
+.who b{font-size:13px;display:block;margin-bottom:3px}
+.who .sl{font-size:10.5px;color:#0d7a5f;font-weight:700;text-transform:uppercase;letter-spacing:.07em}
+.who p{font-size:11.5px;color:#3d4a5c;line-height:1.5;margin-top:4px}
+.who em{font-style:normal;color:#16202e;font-weight:600}
+.qa{display:grid;gap:7px}
+.qa div{border-left:2.5px solid #d8e0ea;padding-left:10px}
+.qa .q{font-size:11.5px;font-weight:700}
+.qa .a{font-size:11px;color:#3d4a5c;line-height:1.45;margin-top:2px}
+.foot{margin-top:auto;padding-top:10px;border-top:1px solid #e3e8ef;font-size:10px;color:#8995a6;
+ display:flex;justify-content:space-between}
+.mono{font-family:Menlo,Consolas,monospace;font-size:10.5px}
+.warn{background:#fff7e8;border:1px solid #f0d9a8;border-radius:8px;padding:9px 12px;font-size:11px;
+ color:#5c4a22;line-height:1.5;margin-top:8px}
+</style></head><body>
+<div class="pg"><h1>PharmaBot &mdash; presenter notes</h1>
+<div class="lede">One slide each. Seven slides, about eight minutes. Keep the deck's own text for the
+judges to read - say the things below instead of reading the slide aloud.</div>
+<div class="who"><span class="sl">Slide 2</span><b>Presenter 1 &mdash; The problem, and what we built</b><p>Open with the <em>problem</em>, not the product: "Every chatbot answers a medicine question. That is the problem, not the feature." Then the pitch: it answers from one curated dataset and shows the source behind every sentence. Set up the demo - a cited answer, a misspelling and Hinglish, an interaction that can kill, and three refusals.</p></div><div class="who"><span class="sl">Slide 3</span><b>Presenter 2 &mdash; The data</b><p>Lead with provenance <em>unprompted</em> - saying it first is far stronger than being asked. "A curated educational dataset compiled from standard pharmacology references and published package-insert content. Not scraped, not a copy of an approved label." Then make it concrete: 110 medicines, 23 sections, 93,775 words, 470 Indian brands. Land the India point: "high blood pressure" and "hypertension" share no words at all.</p></div><div class="who"><span class="sl">Slide 4</span><b>Presenter 3 &mdash; How it works</b><p>Do <em>not</em> read the seven stages aloud - point at them, then spend your time on the two interesting things. One: "BM25 scores are unbounded, cosine caps at 1; adding them lets the bigger number win by accident, so we fuse by rank." Two, and pause after it: <em>"The default answer path has no generative step. It cannot invent a drug fact, because there is no mechanism by which it could."</em></p></div><div class="who"><span class="sl">Slide 5</span><b>Presenter 4 &mdash; Safety</b><p>This is the section that wins it - slow down. Tell semaglutide as a story: we left a real, well-known drug out on purpose, asked about it, and it answered confidently from an unrelated record. Then the gate, then 67% to zero. Then <em>volunteer</em> the over-refusing failure - admitting it is what makes the 100% believable.</p></div><div class="who"><span class="sl">Slides 6-7</span><b>Presenter 5 &mdash; Results, limits, close</b><p>Pre-empt the circularity question: "We generate the gold <em>label</em>, not the answer. It would be circular if we wrote the answers and marked our own work." Give the ablation honestly - BM25 alone matches on the easy half. State the weakest metric before anyone asks: keyword matching is a proxy. Close by inviting attack.</p></div>
+<div class="warn"><b>Emergency numbers, in case a judge asks what a crisis question returns:</b>
+Tele-MANAS 14416 &bull; KIRAN 1800-599-0019 &bull; AASRA +91-9820466726 &bull; emergency 112 &bull;
+ambulance 108. Show it live rather than describing it.</div>
+<div class="foot"><span>Team name &middot; College name</span><span>1 / 2</span></div></div>
+
+<div class="pg"><h1>Questions judges actually ask</h1>
+<div class="lede">Short answers. If you only remember three: provenance, the semaglutide story, and
+that the default path has no generative step.</div>
+<div class="qa"><div><div class="q">Where exactly did the data come from?</div><div class="a">A curated dataset we wrote and reviewed: an educational summary of textbook-level drug information from standard pharmacology references and published package-insert content, with an India layer. Not scraped. We ship a verifier that spot-checks against the FDA label API.</div></div><div><div class="q">Is this really RAG, or just keyword search?</div><div class="a">RAG with a symbolic front end. Three rankers over 2,466 chunks fused by reciprocal rank fusion, with metadata boosts. The router handles questions that are lookups rather than similarity searches.</div></div><div><div class="q">Where is the LLM? Isn't RAG supposed to end in one?</div><div class="a">One is available behind a config flag. The default path has no generative step, so a drug fact cannot be fabricated. Every number we quote was measured with it off.</div></div><div><div class="q">How do you know it's accurate?</div><div class="a">146 test questions. Recall@5 100%, MRR 0.9482, citations 100%, correct refusals 100%, false answers 0%, median 22.5 ms. Run python eval/run_eval.py.</div></div><div><div class="q">Isn't generating tests from your own dataset circular?</div><div class="a">Not for retrieval metrics - we generate the gold label, not the answer. It does make those easier than reality, which is why 42 are hand-written and reported separately.</div></div><div><div class="q">What if I ask about a medicine you don't have?</div><div class="a">It tells you. That wasn't true in the first version - semaglutide was answered from an unrelated record. The coverage gate took false answers from 67% to zero. Try it live.</div></div><div><div class="q">Doesn't all that refusing make it useless?</div><div class="a">That risk is real and it happened to us. So we measure both directions: 100% correct refusals alongside 100% of answerable questions answered.</div></div><div><div class="q">Does the hybrid retrieval actually help?</div><div class="a">We measured it. On generated questions BM25 alone matches. On the hand-written subset - typos, brands, Hinglish - the hybrid has the best MRR (0.8725 vs 0.8517). We claim no more than that.</div></div><div><div class="q">Why does it need nothing installed?</div><div class="a">Deliberate. A demo that needs internet, an API key or a model download can fail in the room. Python standard library only; Flask, embeddings and an LLM are optional and auto-detected.</div></div><div><div class="q">How is the hosted web version the same system?</div><div class="a">The engine was ported to JavaScript and its maps are exported from the Python source rather than retyped. All 146 questions run through both, every decision compared: 146/146. node tests/verify_js_parity.js proves it.</div></div><div><div class="q">What's the single biggest weakness?</div><div class="a">The dataset is 110 medicines, and answer correctness is keyword matching rather than a real judgement. We'd rather say that than have it found.</div></div><div><div class="q">Could this be used in a real pharmacy?</div><div class="a">Not yet, and we wouldn't claim otherwise. It needs a qualified pharmacist to review the content and a larger dataset. The architecture is ready; the content needs sign-off.</div></div></div>
+<h2>If something goes wrong</h2>
+<div class="qa"><div><div class="q">The demo</div><div class="a">
+Browser won't open: go to http://127.0.0.1:7860 by hand. Port busy: run.py finds the next free one
+and prints it. Looks stale: <span class="mono">python scripts/build_dataset.py &amp;&amp; python
+scripts/build_index.py</span>. No Python on the machine: use the hosted link. No internet: use the
+local app. Neither needs the other.</div></div>
+<div><div class="q">Safe questions to hand a judge</div><div class="a">
+Any medicine or Indian brand from the Dataset tab &bull; any condition from the Conditions list
+&bull; paracetamol vs ibuprofen &bull; is azithromycin safe in pregnancy &bull; amoxicillin dose for
+children &bull; how should insulin glargine be stored. <b>If it declines something they ask, that is
+a feature</b> - say so, and show them the Dataset tab.</div></div></div>
+<div class="foot"><span>https://claude.ai/artifact/XscRQD3MoWdA7tXb1RxNNW</span><span>2 / 2</span></div></div>
+</body></html>

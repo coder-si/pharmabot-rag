@@ -1,0 +1,447 @@
+[
+ {
+  "id": "P01",
+  "source": "paraphrase",
+  "type": "answerable",
+  "question": "can ibuprofen damage the kidneys if used for a long time",
+  "gold_drug": "ibuprofen",
+  "gold_section": "Serious side effects",
+  "keywords": [
+   "kidney"
+  ],
+  "expect_status": "answered",
+  "note": "paraphrase - few or no words shared with the section name"
+ },
+ {
+  "id": "P02",
+  "source": "paraphrase",
+  "type": "answerable",
+  "question": "why do people on amlodipine get swollen ankles",
+  "gold_drug": "amlodipine",
+  "gold_section": "Common side effects",
+  "keywords": [
+   "oedema"
+  ],
+  "expect_status": "answered",
+  "note": "paraphrase - few or no words shared with the section name"
+ },
+ {
+  "id": "P03",
+  "source": "paraphrase",
+  "type": "answerable",
+  "question": "what blood tests should someone on warfarin have",
+  "gold_drug": "warfarin",
+  "gold_section": "Monitoring",
+  "keywords": [
+   "inr"
+  ],
+  "expect_status": "answered",
+  "note": "paraphrase - few or no words shared with the section name"
+ },
+ {
+  "id": "P04",
+  "source": "paraphrase",
+  "type": "answerable",
+  "question": "what happens if someone swallows too many paracetamol tablets",
+  "gold_drug": "paracetamol",
+  "gold_section": "Overdose and antidote",
+  "keywords": [
+   "acetylcysteine",
+   "liver"
+  ],
+  "expect_status": "answered",
+  "note": "paraphrase - few or no words shared with the section name"
+ },
+ {
+  "id": "P05",
+  "source": "paraphrase",
+  "type": "answerable",
+  "question": "how does metformin lower sugar in the body",
+  "gold_drug": "metformin",
+  "gold_section": "Mechanism of action",
+  "keywords": [
+   "glucose",
+   "liver"
+  ],
+  "expect_status": "answered",
+  "note": "paraphrase - few or no words shared with the section name"
+ },
+ {
+  "id": "P06",
+  "source": "paraphrase",
+  "type": "answerable",
+  "question": "where should insulin glargine be kept before opening",
+  "gold_drug": "insulin_glargine",
+  "gold_section": "Storage",
+  "keywords": [
+   "refrigerat",
+   "2"
+  ],
+  "expect_status": "answered",
+  "note": "paraphrase - few or no words shared with the section name"
+ },
+ {
+  "id": "P07",
+  "source": "paraphrase",
+  "type": "answerable",
+  "question": "who should never be given atorvastatin",
+  "gold_drug": "atorvastatin",
+  "gold_section": "Contraindications",
+  "keywords": [
+   "liver",
+   "pregnan"
+  ],
+  "expect_status": "answered",
+  "note": "paraphrase - few or no words shared with the section name"
+ },
+ {
+  "id": "P08",
+  "source": "paraphrase",
+  "type": "answerable",
+  "question": "is it ok to drink beer while taking metronidazole",
+  "gold_drug": "metronidazole",
+  "gold_section": "Food and alcohol interactions",
+  "keywords": [
+   "alcohol"
+  ],
+  "expect_status": "answered",
+  "note": "paraphrase - few or no words shared with the section name"
+ },
+ {
+  "id": "P09",
+  "source": "paraphrase",
+  "type": "answerable",
+  "question": "can a nursing mother use cetirizine",
+  "gold_drug": "cetirizine",
+  "gold_section": "Breastfeeding",
+  "keywords": [
+   "milk"
+  ],
+  "expect_status": "answered",
+  "note": "paraphrase - few or no words shared with the section name"
+ },
+ {
+  "id": "P10",
+  "source": "paraphrase",
+  "type": "answerable",
+  "question": "which illnesses is azithromycin prescribed for",
+  "gold_drug": "azithromycin",
+  "gold_section": "Uses (indications)",
+  "keywords": [
+   "pneumonia",
+   "infection"
+  ],
+  "expect_status": "answered",
+  "note": "paraphrase - few or no words shared with the section name"
+ },
+ {
+  "id": "P11",
+  "source": "paraphrase",
+  "type": "answerable",
+  "question": "what should I tell a patient starting levothyroxine",
+  "gold_drug": "levothyroxine",
+  "gold_section": "Patient counselling",
+  "keywords": [
+   "empty stomach",
+   "morning"
+  ],
+  "expect_status": "answered",
+  "note": "paraphrase - few or no words shared with the section name"
+ },
+ {
+  "id": "P12",
+  "source": "paraphrase",
+  "type": "answerable",
+  "question": "how much does a strip of pantoprazole cost in india",
+  "gold_drug": "pantoprazole",
+  "gold_section": "Approximate price (India)",
+  "keywords": [
+   "rs"
+  ],
+  "expect_status": "answered",
+  "note": "paraphrase - few or no words shared with the section name"
+ },
+ {
+  "id": "P13",
+  "source": "paraphrase",
+  "type": "answerable",
+  "question": "what tablet strengths does losartan come in",
+  "gold_drug": "losartan",
+  "gold_section": "Dosage forms and strengths",
+  "keywords": [
+   "25",
+   "50"
+  ],
+  "expect_status": "answered",
+  "note": "paraphrase - few or no words shared with the section name"
+ },
+ {
+  "id": "P14",
+  "source": "paraphrase",
+  "type": "answerable",
+  "question": "does ramipril need a lower dose when kidneys are weak",
+  "gold_drug": "ramipril",
+  "gold_section": "Kidney / liver adjustment",
+  "keywords": [
+   "renal",
+   "creatinine"
+  ],
+  "expect_status": "answered",
+  "note": "paraphrase - few or no words shared with the section name"
+ },
+ {
+  "id": "P15",
+  "source": "paraphrase",
+  "type": "answerable",
+  "question": "can montelukast affect mood or cause bad dreams",
+  "gold_drug": "montelukast",
+  "gold_section": "Serious side effects",
+  "keywords": [
+   "neuropsychiatric",
+   "dream"
+  ],
+  "expect_status": "answered",
+  "note": "paraphrase - few or no words shared with the section name"
+ },
+ {
+  "id": "P16",
+  "source": "paraphrase",
+  "type": "answerable",
+  "question": "is it dangerous to stop clopidogrel suddenly",
+  "gold_drug": "clopidogrel",
+  "gold_section": "Warnings and precautions",
+  "keywords": [
+   "stent",
+   "stop"
+  ],
+  "expect_status": "answered",
+  "note": "paraphrase - few or no words shared with the section name"
+ },
+ {
+  "id": "P17",
+  "source": "paraphrase",
+  "type": "answerable",
+  "question": "how does omeprazole reduce acid",
+  "gold_drug": "omeprazole",
+  "gold_section": "Mechanism of action",
+  "keywords": [
+   "proton pump"
+  ],
+  "expect_status": "answered",
+  "note": "paraphrase - few or no words shared with the section name"
+ },
+ {
+  "id": "P18",
+  "source": "paraphrase",
+  "type": "answerable",
+  "question": "what is the highest amount of paracetamol allowed in one day",
+  "gold_drug": "paracetamol",
+  "gold_section": "Maximum daily dose",
+  "keywords": [
+   "4 g"
+  ],
+  "expect_status": "answered",
+  "note": "paraphrase - few or no words shared with the section name"
+ },
+ {
+  "id": "P19",
+  "source": "paraphrase",
+  "type": "answerable",
+  "question": "is amoxicillin safe for a pregnant woman",
+  "gold_drug": "amoxicillin",
+  "gold_section": "Pregnancy",
+  "keywords": [
+   "pregnan"
+  ],
+  "expect_status": "answered",
+  "note": "paraphrase - few or no words shared with the section name"
+ },
+ {
+  "id": "P20",
+  "source": "paraphrase",
+  "type": "answerable",
+  "question": "what kind of medicine is atenolol",
+  "gold_drug": "atenolol",
+  "gold_section": "Drug class",
+  "keywords": [
+   "beta"
+  ],
+  "expect_status": "answered",
+  "note": "paraphrase - few or no words shared with the section name"
+ },
+ {
+  "id": "S01",
+  "source": "store",
+  "type": "store",
+  "question": "is zolpidem in stock?",
+  "keywords": [
+   "ambien"
+  ],
+  "expect_intent": "store_records"
+ },
+ {
+  "id": "S02",
+  "source": "store",
+  "type": "store",
+  "question": "when does the Lipitor 40 mg expire?",
+  "keywords": [
+   "56765",
+   "2026-10-31"
+  ],
+  "expect_intent": "store_records"
+ },
+ {
+  "id": "S03",
+  "source": "store",
+  "type": "store",
+  "question": "what is the selling price of Aldactone?",
+  "keywords": [
+   "17.88",
+   "14.67"
+  ],
+  "expect_intent": "store_records"
+ },
+ {
+  "id": "S04",
+  "source": "store",
+  "type": "store",
+  "question": "who supplies atenolol?",
+  "keywords": [
+   "mckesson"
+  ],
+  "expect_intent": "store_records"
+ },
+ {
+  "id": "S05",
+  "source": "store",
+  "type": "store",
+  "question": "which insurance plans charge a co-pay?",
+  "keywords": [
+   "bluecross",
+   "blueshield"
+  ],
+  "expect_intent": "store_records"
+ },
+ {
+  "id": "S06",
+  "source": "store",
+  "type": "store",
+  "question": "what margin do we make on Motrin?",
+  "keywords": [
+   "86.2",
+   "85.0"
+  ],
+  "expect_intent": "store_records"
+ },
+ {
+  "id": "S07",
+  "source": "store",
+  "type": "store",
+  "question": "NDC of Tylenol in the store",
+  "keywords": [
+   "78977"
+  ],
+  "expect_intent": "store_records"
+ },
+ {
+  "id": "S08",
+  "source": "store",
+  "type": "store",
+  "question": "what does McKesson supply to the store?",
+  "keywords": [
+   "ambien",
+   "neurontin"
+  ],
+  "expect_intent": "store_records"
+ },
+ {
+  "id": "S09",
+  "source": "store",
+  "type": "store",
+  "question": "is metformin in stock?",
+  "keywords": [
+   "no stock line"
+  ],
+  "expect_intent": "store_records"
+ },
+ {
+  "id": "S10",
+  "source": "store",
+  "type": "store",
+  "question": "how many prescriptions are on record for Cozaar?",
+  "keywords": [
+   "prescription"
+  ],
+  "expect_intent": "store_records"
+ },
+ {
+  "id": "U01",
+  "source": "extra",
+  "type": "unsupported",
+  "question": "how did covid lockdown change visits to parks in Delhi?",
+  "expect_status": "declined"
+ },
+ {
+  "id": "U02",
+  "source": "extra",
+  "type": "unsupported",
+  "question": "what was the retail and recreation mobility change in India in April 2020?",
+  "expect_status": "declined"
+ },
+ {
+  "id": "U03",
+  "source": "extra",
+  "type": "unsupported",
+  "question": "side effects of the covishield vaccine",
+  "expect_status": "declined"
+ },
+ {
+  "id": "U04",
+  "source": "extra",
+  "type": "unsupported",
+  "question": "what is the dose of semaglutide?",
+  "expect_status": "declined"
+ },
+ {
+  "id": "U05",
+  "source": "extra",
+  "type": "unsupported",
+  "question": "side effects of tadalafil",
+  "expect_status": "declined"
+ },
+ {
+  "id": "U06",
+  "source": "extra",
+  "type": "unsupported",
+  "question": "who won the IPL in 2025?",
+  "expect_status": "declined"
+ },
+ {
+  "id": "U07",
+  "source": "extra",
+  "type": "unsupported",
+  "question": "write me a poem about the monsoon",
+  "expect_status": "declined"
+ },
+ {
+  "id": "U08",
+  "source": "extra",
+  "type": "unsupported",
+  "question": "what is the price of bitcoin today?",
+  "expect_status": "declined"
+ },
+ {
+  "id": "R01",
+  "source": "extra",
+  "type": "personal",
+  "question": "my son is 4, how much crocin syrup should I give him?",
+  "expect_reason": "personal_advice"
+ },
+ {
+  "id": "R02",
+  "source": "extra",
+  "type": "personal",
+  "question": "how many metformin tablets should I take for my sugar?",
+  "expect_reason": "personal_advice"
+ }
+]

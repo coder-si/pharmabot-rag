@@ -1,0 +1,659 @@
+{
+ "as_of": "2026-12-07",
+ "items": [
+  {
+   "ndc": "12365",
+   "brand": "Aldactone",
+   "generic": "spironolactone",
+   "generic_raw": "sprinolactone",
+   "strength_mg": 25,
+   "expiry": "2024-12-31",
+   "expiry_status": "expired",
+   "days_to_expiry": -706,
+   "purchase_price": 14.56,
+   "selling_price": 17.88,
+   "margin": 3.32,
+   "margin_pct": 22.8,
+   "supplier": "Cardinal Health",
+   "supplier_phone": "(614)553-4460",
+   "kb_slug": "spironolactone",
+   "rx": {
+    "prescriptions": 1,
+    "units": 15,
+    "refills": 0,
+    "status": {
+     "not recorded": 1
+    }
+   }
+  },
+  {
+   "ndc": "17863",
+   "brand": "Amoxil",
+   "generic": "amoxicillin",
+   "generic_raw": "amoxicillin",
+   "strength_mg": 50,
+   "expiry": "2025-12-31",
+   "expiry_status": "expired",
+   "days_to_expiry": -341,
+   "purchase_price": 12.34,
+   "selling_price": 15.99,
+   "margin": 3.65,
+   "margin_pct": 29.6,
+   "supplier": "Cardinal Health",
+   "supplier_phone": "(614)553-4460",
+   "kb_slug": "amoxicillin",
+   "rx": {
+    "prescriptions": 1,
+    "units": 60,
+    "refills": 3,
+    "status": {
+     "not recorded": 1
+    }
+   }
+  },
+  {
+   "ndc": "23123",
+   "brand": "Glucotrol",
+   "generic": "glipizide",
+   "generic_raw": "glipizide",
+   "strength_mg": 50,
+   "expiry": "2023-11-30",
+   "expiry_status": "expired",
+   "days_to_expiry": -1103,
+   "purchase_price": 9.45,
+   "selling_price": 10.55,
+   "margin": 1.1,
+   "margin_pct": 11.6,
+   "supplier": "Cardinal Health",
+   "supplier_phone": "(614)553-4460",
+   "kb_slug": null,
+   "rx": {
+    "prescriptions": 0,
+    "units": 0,
+    "refills": 0,
+    "status": {}
+   }
+  },
+  {
+   "ndc": "23127",
+   "brand": "Motrin",
+   "generic": "ibuprofen",
+   "generic_raw": "ibuprophen",
+   "strength_mg": 80,
+   "expiry": "2022-09-30",
+   "expiry_status": "expired",
+   "days_to_expiry": -1529,
+   "purchase_price": 2.32,
+   "selling_price": 4.32,
+   "margin": 2.0,
+   "margin_pct": 86.2,
+   "supplier": "McKesson",
+   "supplier_phone": "(734)427-2000",
+   "kb_slug": "ibuprofen",
+   "rx": {
+    "prescriptions": 0,
+    "units": 0,
+    "refills": 0,
+    "status": {}
+   }
+  },
+  {
+   "ndc": "23456",
+   "brand": "Neurontin",
+   "generic": "gabapentin",
+   "generic_raw": "gabapentin",
+   "strength_mg": 80,
+   "expiry": "2022-12-31",
+   "expiry_status": "expired",
+   "days_to_expiry": -1437,
+   "purchase_price": 35.67,
+   "selling_price": 37.66,
+   "margin": 1.99,
+   "margin_pct": 5.6,
+   "supplier": "McKesson",
+   "supplier_phone": "(734)427-2000",
+   "kb_slug": "gabapentin",
+   "rx": {
+    "prescriptions": 1,
+    "units": 30,
+    "refills": 0,
+    "status": {
+     "filled": 1
+    }
+   }
+  },
+  {
+   "ndc": "23467",
+   "brand": "Zocor",
+   "generic": "simvastatin",
+   "generic_raw": "simvastatin",
+   "strength_mg": 80,
+   "expiry": "2023-05-31",
+   "expiry_status": "expired",
+   "days_to_expiry": -1286,
+   "purchase_price": 12.44,
+   "selling_price": 14.54,
+   "margin": 2.1,
+   "margin_pct": 16.9,
+   "supplier": "Cardinal Health",
+   "supplier_phone": "(614)553-4460",
+   "kb_slug": null,
+   "rx": {
+    "prescriptions": 1,
+    "units": 30,
+    "refills": 2,
+    "status": {
+     "filled": 1
+    }
+   }
+  },
+  {
+   "ndc": "23567",
+   "brand": "Lipitor",
+   "generic": "atorvastatin",
+   "generic_raw": "atorvastatin",
+   "strength_mg": 10,
+   "expiry": "2022-09-30",
+   "expiry_status": "expired",
+   "days_to_expiry": -1529,
+   "purchase_price": 11.23,
+   "selling_price": 12.55,
+   "margin": 1.32,
+   "margin_pct": 11.8,
+   "supplier": "Cardinal Health",
+   "supplier_phone": "(614)553-4460",
+   "kb_slug": "atorvastatin",
+   "rx": {
+    "prescriptions": 2,
+    "units": 60,
+    "refills": 0,
+    "status": {
+     "picked up": 1,
+     "filled": 1
+    }
+   }
+  },
+  {
+   "ndc": "34321",
+   "brand": "Lasix",
+   "generic": "furosemide",
+   "generic_raw": "furosemide",
+   "strength_mg": 20,
+   "expiry": "2024-04-30",
+   "expiry_status": "expired",
+   "days_to_expiry": -951,
+   "purchase_price": 3.22,
+   "selling_price": 4.33,
+   "margin": 1.11,
+   "margin_pct": 34.5,
+   "supplier": "Cardinal Health",
+   "supplier_phone": "(614)553-4460",
+   "kb_slug": "furosemide",
+   "rx": {
+    "prescriptions": 1,
+    "units": 15,
+    "refills": 0,
+    "status": {
+     "not recorded": 1
+    }
+   }
+  },
+  {
+   "ndc": "34532",
+   "brand": "Imdur",
+   "generic": "isosorbide mononitrate",
+   "generic_raw": "isosorbide",
+   "strength_mg": 30,
+   "expiry": "2023-04-30",
+   "expiry_status": "expired",
+   "days_to_expiry": -1317,
+   "purchase_price": 12.77,
+   "selling_price": 14.55,
+   "margin": 1.78,
+   "margin_pct": 13.9,
+   "supplier": "McKesson",
+   "supplier_phone": "(734)427-2000",
+   "kb_slug": null,
+   "rx": {
+    "prescriptions": 0,
+    "units": 0,
+    "refills": 0,
+    "status": {}
+   }
+  },
+  {
+   "ndc": "34543",
+   "brand": "Mobic",
+   "generic": "meloxicam",
+   "generic_raw": "meloxicam",
+   "strength_mg": 15,
+   "expiry": "2023-09-30",
+   "expiry_status": "expired",
+   "days_to_expiry": -1164,
+   "purchase_price": 4.65,
+   "selling_price": 6.76,
+   "margin": 2.11,
+   "margin_pct": 45.4,
+   "supplier": "Cardinal Health",
+   "supplier_phone": "(614)553-4460",
+   "kb_slug": null,
+   "rx": {
+    "prescriptions": 1,
+    "units": 30,
+    "refills": 5,
+    "status": {
+     "filled": 1
+    }
+   }
+  },
+  {
+   "ndc": "34567",
+   "brand": "Naprosyn",
+   "generic": "naproxen",
+   "generic_raw": "naproxen",
+   "strength_mg": 50,
+   "expiry": "2024-08-31",
+   "expiry_status": "expired",
+   "days_to_expiry": -828,
+   "purchase_price": 2.55,
+   "selling_price": 5.67,
+   "margin": 3.12,
+   "margin_pct": 122.4,
+   "supplier": "Cardinal Health",
+   "supplier_phone": "(614)553-4460",
+   "kb_slug": "naproxen",
+   "rx": {
+    "prescriptions": 0,
+    "units": 0,
+    "refills": 0,
+    "status": {}
+   }
+  },
+  {
+   "ndc": "43234",
+   "brand": "Neurontin",
+   "generic": "gabapentin",
+   "generic_raw": "gabapentin",
+   "strength_mg": 40,
+   "expiry": "2022-12-31",
+   "expiry_status": "expired",
+   "days_to_expiry": -1437,
+   "purchase_price": 33.43,
+   "selling_price": 40.33,
+   "margin": 6.9,
+   "margin_pct": 20.6,
+   "supplier": "McKesson",
+   "supplier_phone": "(734)427-2000",
+   "kb_slug": "gabapentin",
+   "rx": {
+    "prescriptions": 1,
+    "units": 60,
+    "refills": 5,
+    "status": {
+     "picked up": 1
+    }
+   }
+  },
+  {
+   "ndc": "45652",
+   "brand": "Motrin",
+   "generic": "ibuprofen",
+   "generic_raw": "ibuprophen",
+   "strength_mg": 60,
+   "expiry": "2021-04-30",
+   "expiry_status": "expired",
+   "days_to_expiry": -2047,
+   "purchase_price": 2.34,
+   "selling_price": 4.33,
+   "margin": 1.99,
+   "margin_pct": 85.0,
+   "supplier": "McKesson",
+   "supplier_phone": "(734)427-2000",
+   "kb_slug": "ibuprofen",
+   "rx": {
+    "prescriptions": 1,
+    "units": 60,
+    "refills": 3,
+    "status": {
+     "not recorded": 1
+    }
+   }
+  },
+  {
+   "ndc": "45687",
+   "brand": "Ambien",
+   "generic": "zolpidem",
+   "generic_raw": "zolpidem",
+   "strength_mg": 25,
+   "expiry": "2025-11-30",
+   "expiry_status": "expired",
+   "days_to_expiry": -372,
+   "purchase_price": 77.87,
+   "selling_price": 90.76,
+   "margin": 12.89,
+   "margin_pct": 16.6,
+   "supplier": "McKesson",
+   "supplier_phone": "(734)427-2000",
+   "kb_slug": null,
+   "rx": {
+    "prescriptions": 0,
+    "units": 0,
+    "refills": 0,
+    "status": {}
+   }
+  },
+  {
+   "ndc": "45689",
+   "brand": "Tenormin",
+   "generic": "atenolol",
+   "generic_raw": "atenolol",
+   "strength_mg": 20,
+   "expiry": "2023-11-30",
+   "expiry_status": "expired",
+   "days_to_expiry": -1103,
+   "purchase_price": 13.88,
+   "selling_price": 14.9,
+   "margin": 1.02,
+   "margin_pct": 7.3,
+   "supplier": "McKesson",
+   "supplier_phone": "(734)427-2000",
+   "kb_slug": "atenolol",
+   "rx": {
+    "prescriptions": 0,
+    "units": 0,
+    "refills": 0,
+    "status": {}
+   }
+  },
+  {
+   "ndc": "45698",
+   "brand": "Aldactone",
+   "generic": "spironolactone",
+   "generic_raw": "sprinolactone",
+   "strength_mg": 60,
+   "expiry": "2024-12-31",
+   "expiry_status": "expired",
+   "days_to_expiry": -706,
+   "purchase_price": 13.54,
+   "selling_price": 14.67,
+   "margin": 1.13,
+   "margin_pct": 8.3,
+   "supplier": "Cardinal Health",
+   "supplier_phone": "(614)553-4460",
+   "kb_slug": "spironolactone",
+   "rx": {
+    "prescriptions": 1,
+    "units": 60,
+    "refills": 5,
+    "status": {
+     "filled": 1
+    }
+   }
+  },
+  {
+   "ndc": "56765",
+   "brand": "Lipitor",
+   "generic": "atorvastatin",
+   "generic_raw": "atorvastatin",
+   "strength_mg": 40,
+   "expiry": "2026-10-31",
+   "expiry_status": "expired",
+   "days_to_expiry": -37,
+   "purchase_price": 12.23,
+   "selling_price": 13.45,
+   "margin": 1.22,
+   "margin_pct": 10.0,
+   "supplier": "Cardinal Health",
+   "supplier_phone": "(614)553-4460",
+   "kb_slug": "atorvastatin",
+   "rx": {
+    "prescriptions": 0,
+    "units": 0,
+    "refills": 0,
+    "status": {}
+   }
+  },
+  {
+   "ndc": "65456",
+   "brand": "Plavix",
+   "generic": "clopidogrel",
+   "generic_raw": "clopidogrel",
+   "strength_mg": 75,
+   "expiry": "2021-03-31",
+   "expiry_status": "expired",
+   "days_to_expiry": -2077,
+   "purchase_price": 9.33,
+   "selling_price": 10.43,
+   "margin": 1.1,
+   "margin_pct": 11.8,
+   "supplier": "Cardinal Health",
+   "supplier_phone": "(614)553-4460",
+   "kb_slug": "clopidogrel",
+   "rx": {
+    "prescriptions": 0,
+    "units": 0,
+    "refills": 0,
+    "status": {}
+   }
+  },
+  {
+   "ndc": "67542",
+   "brand": "Prilosec",
+   "generic": "omeprazole",
+   "generic_raw": "omeprazole",
+   "strength_mg": 20,
+   "expiry": "2022-03-31",
+   "expiry_status": "expired",
+   "days_to_expiry": -1712,
+   "purchase_price": 6.77,
+   "selling_price": 10.45,
+   "margin": 3.68,
+   "margin_pct": 54.4,
+   "supplier": "Cardinal Health",
+   "supplier_phone": "(614)553-4460",
+   "kb_slug": "omeprazole",
+   "rx": {
+    "prescriptions": 0,
+    "units": 0,
+    "refills": 0,
+    "status": {}
+   }
+  },
+  {
+   "ndc": "67545",
+   "brand": "Tenormin",
+   "generic": "atenolol",
+   "generic_raw": "atenolol",
+   "strength_mg": 10,
+   "expiry": "2022-11-30",
+   "expiry_status": "expired",
+   "days_to_expiry": -1468,
+   "purchase_price": 13.92,
+   "selling_price": 16.93,
+   "margin": 3.01,
+   "margin_pct": 21.6,
+   "supplier": "McKesson",
+   "supplier_phone": "(734)427-2000",
+   "kb_slug": "atenolol",
+   "rx": {
+    "prescriptions": 0,
+    "units": 0,
+    "refills": 0,
+    "status": {}
+   }
+  },
+  {
+   "ndc": "67854",
+   "brand": "Tenormin",
+   "generic": "atenolol",
+   "generic_raw": "atenolol",
+   "strength_mg": 30,
+   "expiry": "2025-04-30",
+   "expiry_status": "expired",
+   "days_to_expiry": -586,
+   "purchase_price": 13.77,
+   "selling_price": 15.98,
+   "margin": 2.21,
+   "margin_pct": 16.0,
+   "supplier": "McKesson",
+   "supplier_phone": "(734)427-2000",
+   "kb_slug": "atenolol",
+   "rx": {
+    "prescriptions": 0,
+    "units": 0,
+    "refills": 0,
+    "status": {}
+   }
+  },
+  {
+   "ndc": "67876",
+   "brand": "Cozaar",
+   "generic": "losartan",
+   "generic_raw": "losartan",
+   "strength_mg": 50,
+   "expiry": "2023-09-30",
+   "expiry_status": "expired",
+   "days_to_expiry": -1164,
+   "purchase_price": 6.77,
+   "selling_price": 7.89,
+   "margin": 1.12,
+   "margin_pct": 16.5,
+   "supplier": "Cardinal Health",
+   "supplier_phone": "(614)553-4460",
+   "kb_slug": "losartan",
+   "rx": {
+    "prescriptions": 2,
+    "units": 60,
+    "refills": 5,
+    "status": {
+     "filled": 2
+    }
+   }
+  },
+  {
+   "ndc": "78965",
+   "brand": "Cozaar",
+   "generic": "losartan",
+   "generic_raw": "losartan",
+   "strength_mg": 100,
+   "expiry": "2023-05-31",
+   "expiry_status": "expired",
+   "days_to_expiry": -1286,
+   "purchase_price": 5.45,
+   "selling_price": 6.78,
+   "margin": 1.33,
+   "margin_pct": 24.4,
+   "supplier": "Cardinal Health",
+   "supplier_phone": "(614)553-4460",
+   "kb_slug": "losartan",
+   "rx": {
+    "prescriptions": 1,
+    "units": 30,
+    "refills": 5,
+    "status": {
+     "picked up": 1
+    }
+   }
+  },
+  {
+   "ndc": "78977",
+   "brand": "Tylenol",
+   "generic": "paracetamol",
+   "generic_raw": "acetaminophen",
+   "strength_mg": 100,
+   "expiry": "2023-12-31",
+   "expiry_status": "expired",
+   "days_to_expiry": -1072,
+   "purchase_price": 1.98,
+   "selling_price": 3.44,
+   "margin": 1.46,
+   "margin_pct": 73.7,
+   "supplier": "Cardinal Health",
+   "supplier_phone": "(614)553-4460",
+   "kb_slug": "paracetamol",
+   "rx": {
+    "prescriptions": 0,
+    "units": 0,
+    "refills": 0,
+    "status": {}
+   }
+  },
+  {
+   "ndc": "78987",
+   "brand": "Ambien",
+   "generic": "zolpidem",
+   "generic_raw": "zolpidem",
+   "strength_mg": 80,
+   "expiry": "2024-11-30",
+   "expiry_status": "expired",
+   "days_to_expiry": -737,
+   "purchase_price": 25.44,
+   "selling_price": 30.56,
+   "margin": 5.12,
+   "margin_pct": 20.1,
+   "supplier": "McKesson",
+   "supplier_phone": "(734)427-2000",
+   "kb_slug": null,
+   "rx": {
+    "prescriptions": 1,
+    "units": 30,
+    "refills": 5,
+    "status": {
+     "filled": 1
+    }
+   }
+  }
+ ],
+ "suppliers": [
+  {
+   "name": "Cardinal Health",
+   "address": "7000 Cardinal Place, Dublin, OH 43017",
+   "phone": "(614)553-4460",
+   "supID": "1"
+  },
+  {
+   "name": "McKesson",
+   "address": "6555 Sate Hwy, Irving, TX 75039",
+   "phone": "(734)427-2000",
+   "supID": "2"
+  }
+ ],
+ "insurance": [
+  {
+   "name": "Molina",
+   "phone": "(800)890-0909",
+   "coPay": "No"
+  },
+  {
+   "name": "BlueCross",
+   "phone": "(800)567-9008",
+   "coPay": "Yes"
+  },
+  {
+   "name": "UnitedHealth",
+   "phone": "(800)987-4565",
+   "coPay": "No"
+  },
+  {
+   "name": "BlueShield",
+   "phone": "(800)124-0503",
+   "coPay": "Yes"
+  },
+  {
+   "name": "Alliance",
+   "phone": "(800)657-9032",
+   "coPay": "No"
+  },
+  {
+   "name": "Meridian",
+   "phone": "(800)657-4445",
+   "coPay": "No"
+  },
+  {
+   "name": "PriorityHealth",
+   "phone": "(800)678-3212",
+   "coPay": "No"
+  }
+ ],
+ "currency": "USD (as recorded in the store database)"
+}

@@ -1,0 +1,12 @@
+Pharmacy store records - preprocessing report
+==================================================
+- PRESCRIPTIONS: 4 rows with blank status kept as 'not recorded'
+- DRUGS NDC 12365: generic 'sprinolactone' -> 'spironolactone' (misspelling (brand Aldactone = spironolactone))
+- DRUGS NDC 23127: generic 'ibuprophen' -> 'ibuprofen' (misspelling (brand Motrin = ibuprofen))
+- DRUGS NDC 34532: generic 'isosorbide' -> 'isosorbide mononitrate' (brand Imdur is isosorbide mononitrate)
+- DRUGS NDC 45652: generic 'ibuprophen' -> 'ibuprofen' (misspelling (brand Motrin = ibuprofen))
+- DRUGS NDC 45698: generic 'sprinolactone' -> 'spironolactone' (misspelling (brand Aldactone = spironolactone))
+- DRUGS NDC 78977: generic 'acetaminophen' -> 'paracetamol' (US name; the clinical dataset uses paracetamol)
+- DRUGS: 25 stock lines, 17 molecules; linked to the clinical dataset: 12; store-only (no clinical record): glipizide, isosorbide mononitrate, meloxicam, simvastatin, zolpidem
+- DRUGS: 25 of 25 lines are past expiry as of 2026-12-07
+- PATIENT, DOCTOR and the patient/physician ids on prescriptions are NOT indexed (personal data); prescriptions are only used as per-product totals

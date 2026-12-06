@@ -1,0 +1,12 @@
+# PharmaBot - Streamlit app and RAG pipeline
+streamlit>=1.40
+numpy>=1.26
+scikit-learn>=1.4          # LSA fallback embeddings and the section-intent classifier
+faiss-cpu>=1.8             # vector store
+fastembed>=0.4             # all-MiniLM-L6-v2 via ONNX runtime (no PyTorch needed)
+
+# Optional
+# flask>=3.0               # only for the older HTML interface (python run.py)
+# python-dotenv>=1.0       # read LLM keys from a .env file when running locally
+# sentence-transformers    # alternative MiniLM backend (pulls in PyTorch, ~800 MB)
+# openpyxl>=3.1            # scripts/make_model_sheet.py

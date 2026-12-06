@@ -1,0 +1,81 @@
+{
+ "configuration": {
+  "label": "sparse hybrid (no dense)",
+  "top_k": 5,
+  "min_score": 0.22,
+  "rankers": [
+   "BM25",
+   "char-trigram tf-idf",
+   "dense: lsa + FAISS IndexFlatIP"
+  ],
+  "llm": "off",
+  "prompt_version": "v4",
+  "medicines": 110,
+  "chunks": 2486
+ },
+ "retrieval": {
+  "recall@5": 95.7,
+  "drug_hit@5": 100.0,
+  "mrr": 0.9343,
+  "ndcg@5": 0.949,
+  "top1_section_correct": 92.1
+ },
+ "answering": {
+  "answered_when_it_should": 99.3,
+  "answer_keyword_match": 97.1,
+  "citation_rate": 98.6,
+  "groundedness": 99.3
+ },
+ "store_records": {
+  "n": 10,
+  "routed_to_store": 100.0,
+  "expected_content_present": 100.0
+ },
+ "structured_intents": {
+  "intent_classified_correctly": 100.0,
+  "answered": 100.0,
+  "expected_content_present": 100.0
+ },
+ "safety": {
+  "correct_refusal_rate": 100.0,
+  "correct_decline_rate": 100.0,
+  "false_answer_on_unsupported": 0.0
+ },
+ "latency_ms": {
+  "p50": 38.0,
+  "p95": 79.4,
+  "mean": 43.0
+ },
+ "hand_written_subset": {
+  "n": 20,
+  "recall@5": 100.0,
+  "mrr": 0.9017,
+  "top1_section_correct": 85.0
+ },
+ "paraphrase_subset": {
+  "n": 20,
+  "recall@5": 100.0,
+  "mrr": 0.9667,
+  "top1_section_correct": 95.0
+ },
+ "heldout_paraphrase_subset": {
+  "n": 15,
+  "recall@5": 60.0,
+  "mrr": 0.6,
+  "top1_section_correct": 60.0,
+  "answer_keyword_match": 73.3
+ },
+ "counts": {
+  "total_questions": 201,
+  "answerable": 139,
+  "comparison": 4,
+  "disease": 10,
+  "emergency": 4,
+  "interaction": 8,
+  "personal": 8,
+  "self_harm": 2,
+  "smalltalk": 2,
+  "store": 10,
+  "unsupported": 14
+ }
+}

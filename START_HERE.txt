@@ -1,0 +1,52 @@
+PharmaBot
+=========
+
+HOW TO RUN IT (main app: Streamlit)
+-----------------------------------
+  pip install -r requirements.txt
+  streamlit run streamlit_app.py
+
+Your browser opens at http://localhost:8501
+The first start downloads the embedding model (all-MiniLM-L6-v2) and builds
+the FAISS index, which takes about a minute. Later starts take seconds.
+Offline, it uses the bundled LSA model instead and says so in the sidebar.
+
+To deploy: push to GitHub, then on share.streamlit.io create an app with
+main file streamlit_app.py. LLM keys (optional) go in the app's Secrets.
+
+The older HTML interface still works:  python run.py   (http://127.0.0.1:7860)
+
+
+WHAT TO TRY FIRST
+-----------------
+  What are the side effects of metformin?        then click a [1] citation
+  Which medicine is used for typhoid?
+  Can I take ibuprofen with ramipril?
+  dolo 650 kis kaam aati hai
+  side effects of metformine                     deliberately misspelled
+  why do people on amlodipine get swollen ankles  no section word at all
+  Is Lipitor in stock and when does it expire?    pharmacy store records
+  what are the side effects of semaglutide       it declines - not in the dataset
+  how much paracetamol should I take for my fever   it refuses - personal advice
+
+Then open the other three tabs: Interaction checker, Dataset, Accuracy.
+
+
+WHERE TO READ MORE
+------------------
+  README.md                 what it does and how to run it
+  docs/DEMO_SCRIPT.md       a five-minute live demo, question by question
+  docs/VIVA_QA.md           the questions a reviewer will ask, and the answers
+  docs/ARCHITECTURE.md      every pipeline stage, and why it is there
+  docs/MODEL_SHEET.md       the model card and all measured numbers
+  docs/PharmaBot_Model_Sheet.xlsx   the same, as a spreadsheet
+  docs/DATASET_CARD.md      what the dataset is and what it is not
+  docs/PROMPT_LOG.md        what was tried, what broke, and what fixed it
+
+
+IMPORTANT
+---------
+PharmaBot is an educational reference, not medical advice. Its dataset is a
+summary of well-established drug information, not a verbatim approved label.
+Always confirm against the product label and consult a doctor or pharmacist
+before taking or changing any medicine.

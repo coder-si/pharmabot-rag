@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PharmaBot</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%232fd4a7'/><text x='32' y='45' font-size='36' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='%2304121a'>Rx</text></svg>">
+<link rel="stylesheet" href="app.css">
+<style>
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- the engine is built in the browser, so the first second is honest about it -->
+<div class="loader" id="loader">
+  <div class="in">
+    <div class="rx">Rx</div>
+    <h1>PharmaBot</h1>
+    <p>Building the retrieval index in your browser</p>
+    <div class="ldbar"><i></i></div>
+    <div class="ldmsg" id="ldmsg">Starting</div>
+    <div class="ldnote">110 medicines &middot; 2,466 citable sections &middot; no server, no API key.
+      Everything runs on your device from three data files.</div>
+  </div>
+</div>
+
+<div class="app">
+
+  <div class="top">
+    <div class="brand" style="gap:10px">
+      <div class="rx" style="width:32px;height:32px;font-size:14px">Rx</div>
+      <div><b style="font-size:16px">PharmaBot</b></div>
+    </div>
+    <nav class="tabs">
+      <button class="tab on" data-view="chat">Chat</button>
+      <button class="tab" data-view="interactions">Interaction checker</button>
+      <button class="tab" data-view="dataset">Dataset</button>
+      <button class="tab" data-view="accuracy">Accuracy</button>
+    </nav>
+    <div class="topright">
+      <span class="chip" id="chip-rank">&mdash;</span>
+      <span class="chip" id="chip-built">&mdash;</span>
+      <button class="tab" id="clear" title="Clear the conversation">Clear</button>
+    </div>
+  </div>
+
+  <!-- ============================== CHAT ============================== -->
+  <div class="main" id="view-chat">
+    <div class="pane" id="pane">
+
+      <div class="empty" id="empty">
+        <div class="rx" style="margin:0 auto;width:52px;height:52px;font-size:23px">Rx</div>
+        <h2>What would you like to know?</h2>
+        <p>Ask about any of the <b id="n-med">110</b> medicines in the dataset: uses, how it works,
+           label doses, side effects, warnings, contraindications, interactions, pregnancy and
+           breastfeeding, kidney and liver adjustment, storage, overdose or price.</p>
+
+        <div class="hero-strip">
+          <div class="rx">Rx</div>
+          <div>Every answer is quoted from the dataset and carries a citation you can open &mdash;
+            <b>click any <span class="cite" style="cursor:default">1</span> to see the exact source
+            text</b>. There is no generative step in this path, so a drug fact cannot be invented.
+            Ask something it can't support and it declines instead of guessing.</div>
+        </div>
+
+        <div class="grp">
+          <h4>Try a question</h4>
+          <div class="chips" id="examples"></div>
+        </div>
+        <div class="grp">
+          <h4>It also handles misspellings, Indian brands, Hinglish &mdash; and knows when to refuse</h4>
+          <div class="chips" id="examples2"></div>
+        </div>
+      </div>
+
+      <div class="thread" id="thread"></div>
+
+      <div class="composer">
+        <div class="cbox">
+          <textarea id="q" rows="1" placeholder="Ask about a medicine, a condition, or two medicines together..."></textarea>
+          <button class="send" id="send" title="Send">&#10148;</button>
+        </div>
+        <div class="hint">PharmaBot answers only from its dataset and cites every section. It will
+          not tell you what you personally should take. Educational reference, not medical advice.</div>
+      </div>
+    </div>
+
+    <aside class="side">
+      <div class="sblock">
+        <h4 class="sh">Pipeline for this answer</h4>
+        <div class="flow" id="flow">
+          <div class="step skip"><i class="ix">1</i><span>Ask a question to see the pipeline run.</span></div>
+        </div>
+      </div>
+      <div class="sblock" id="blk-detect" style="display:none">
+        <h4 class="sh">What the router detected</h4>
+        <div class="detect" id="detect"></div>
+      </div>
+      <div class="sblock" id="blk-conf" style="display:none">
+        <h4 class="sh">Confidence</h4>
+        <div class="gauge"><i id="confbar"></i></div>
+        <div class="kv"><span id="conflabel">&mdash;</span><b id="confval">&mdash;</b></div>
+      </div>
+      <div class="sblock" id="blk-rank" style="display:none">
+        <h4 class="sh">Top hit per ranker</h4>
+        <div id="rankers"></div>
+      </div>
+      <div class="sblock">
+        <h4 class="sh">Dataset</h4>
+        <div id="sidestats"></div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ====================== INTERACTION CHECKER ======================= -->
+  <div class="main wide hidden" id="view-interactions">
+    <div class="pane">
+      <div class="toolbar">
+        <input class="inp" id="ix-input" placeholder="Medicines separated by commas - e.g. warfarin, clarithromycin, ibuprofen">
+        <button class="btn btn-main" id="ix-go" style="padding:11px 22px;font-size:14px">Check</button>
+      </div>
+      <div class="chips" style="max-width:1100px;margin:0 auto 18px" id="ix-examples"></div>
+      <div class="ixgrid" id="ix-out"></div>
+      <div class="foot">Every pair is checked against the dataset's structured interaction table,
+        graded minor through to do-not-combine. An empty result means the dataset lists no
+        interaction for that pair, which is <b>not</b> the same as proving the combination is safe.</div>
+    </div>
+  </div>
+
+  <!-- ========================= DATASET EXPLORER ======================= -->
+  <div class="main wide hidden" id="view-dataset">
+    <div class="pane">
+      <div class="toolbar">
+        <input class="inp" id="ex-q" placeholder="Search medicines, brands, classes or conditions...">
+        <select class="sel" id="ex-mode">
+          <option value="drugs">Medicines</option>
+          <option value="conditions">Conditions</option>
+        </select>
+        <span class="chip" id="ex-count">&mdash;</span>
+      </div>
+      <div class="tblwrap"><div style="max-height:calc(100vh - 190px);overflow:auto">
+        <table class="dt" id="ex-table"></table>
+      </div></div>
+      <div class="foot" id="ex-prov"></div>
+    </div>
+  </div>
+
+  <!-- ============================= ACCURACY =========================== -->
+  <div class="main wide hidden" id="view-accuracy">
+    <div class="pane">
+      <div class="metrics" id="m-grid"></div>
+
+      <div style="max-width:1100px;margin:0 auto">
+        <h4 class="sh">Measured accuracy</h4>
+        <div id="m-eval"></div>
+
+        <h4 class="sh" style="margin:26px 0 9px">Does the hybrid retrieval earn its place?</h4>
+        <div class="tblwrap"><table class="dt" id="m-abl"></table></div>
+        <p class="mini" style="margin-top:11px">The generated questions spell every medicine
+          correctly, which is exactly where BM25 alone is already strong, so the aggregate columns
+          barely move. The hybrid's advantage shows on the hand-written subset &mdash; the
+          misspellings, Indian brand names and Hinglish &mdash; which is the subset the character
+          n-gram ranker was added for. Reporting one pooled number would have hidden that.</p>
+
+        <h4 class="sh" style="margin:26px 0 9px">How it works</h4>
+        <div class="flow">
+          <div class="step done"><i class="ix">1</i><span><b>Normalise</b><br><span class="mini">Lower-case, de-accent, then expand Hinglish and lay terms: <em>bukhar</em> &rarr; fever, <em>loose motion</em> &rarr; acute diarrhoea, <em>high blood pressure</em> &rarr; hypertension. Matched on whole words only &mdash; plain substring replacement rewrote "hyper<b>tension</b>" into an anxiety disorder and sent blood-pressure questions to antidepressants.</span></span></div>
+          <div class="step done"><i class="ix">2</i><span><b>Route</b><br><span class="mini">Link the medicine (generic, 470 Indian brands, aliases, fuzzy match for typos), detect which label section is being asked about, and classify the question into one of eleven intents.</span></span></div>
+          <div class="step done"><i class="ix">3</i><span><b>Safety gates</b><br><span class="mini">Self-harm, emergency and personal-advice questions are refused <em>before</em> retrieval, so they never touch the pipeline.</span></span></div>
+          <div class="step done"><i class="ix">4</i><span><b>Hybrid retrieve</b><br><span class="mini">BM25 for precision plus a character-trigram tf-idf index for typo tolerance, over 2,466 (medicine, section) chunks.</span></span></div>
+          <div class="step done"><i class="ix">5</i><span><b>Fuse and boost</b><br><span class="mini">Weighted reciprocal rank fusion &mdash; rank-based, because BM25 scores and cosine similarities don't share a scale. Then boost the detected medicine and section, and demote everything else.</span></span></div>
+          <div class="step done"><i class="ix">6</i><span><b>Relevance and coverage gates</b><br><span class="mini">Below the confidence threshold it declines. And if the question is clearly about one medicine but none was linked, the medicine isn't in the dataset &mdash; so it says so rather than answering from a different drug's record.</span></span></div>
+          <div class="step done"><i class="ix">7</i><span><b>Compose and cite</b><br><span class="mini">An extractive composer quotes the dataset and attaches a citation to every fact. No generative step, so a drug fact cannot be fabricated.</span></span></div>
+        </div>
+
+        <h4 class="sh" style="margin:26px 0 9px">Honest limitations</h4>
+        <ul style="color:var(--mut);font-size:13.4px;padding-left:20px;line-height:1.7">
+          <li><b id="n-med2">110</b> medicines, and <b id="n-sec">2,466</b> sections. A user will
+            find gaps; the coverage gate turns a gap into a refusal rather than a wrong answer, but
+            it is still a gap.</li>
+          <li>The dataset is an <b>educational summary</b> of well-established drug information,
+            not a verbatim approved label and not a regulatory document.</li>
+          <li>The answer-correctness metric is <b>keyword matching</b> &mdash; a proxy, not a
+            judgement. A graded assessment of all 146 answers is the first thing I would add.</li>
+          <li>No multi-turn memory: "and in pregnancy?" as a follow-up starts fresh.</li>
+          <li>No paediatric dose calculation, deliberately. It states the label's weight-based rule
+            and tells you to confirm with a pharmacist.</li>
+        </ul>
+        <div class="foot">Educational reference only &middot; not medical advice &middot; always
+          confirm against the current product label and consult a doctor or pharmacist.</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="engine.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

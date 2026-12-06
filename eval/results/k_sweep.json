@@ -1,0 +1,32 @@
+{
+ "1": {
+  "recall": 93.5,
+  "mrr": 0.9353,
+  "heldout_recall": 60.0,
+  "p50_ms": 40.3
+ },
+ "3": {
+  "recall": 95.0,
+  "mrr": 0.9412,
+  "heldout_recall": 60.0,
+  "p50_ms": 46.2
+ },
+ "5": {
+  "recall": 97.1,
+  "mrr": 0.9463,
+  "heldout_recall": 73.3,
+  "p50_ms": 39.6
+ },
+ "8": {
+  "recall": 97.8,
+  "mrr": 0.9473,
+  "heldout_recall": 80.0,
+  "p50_ms": 41.7
+ },
+ "10": {
+  "recall": 97.8,
+  "mrr": 0.9473,
+  "heldout_recall": 80.0,
+  "p50_ms": 39.6
+ }
+}

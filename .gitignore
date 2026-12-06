@@ -1,0 +1,7 @@
+.model_cache/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+data/index/lsa_model.pkl
+data/index/vectors_*
